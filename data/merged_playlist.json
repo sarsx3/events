@@ -1,15 +1,52 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:49 AM 03-12-2026",
+    "LastUpdate": "05:50 AM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 266
+    "LiveCount": 2,
+    "UpcomingCount": 265
   },
   "Matches": [
+    {
+      "EntityId": 3481,
+      "VideoName": "Revolution vs Philadelphia Union",
+      "CategoryName": "MLS",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-03 06:00:00",
+      "Description": "Watch Revolution vs Philadelphia Union — MLS. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2511/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9252,
+      "UrlSlug": "mls",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-18.flv?auth_key=3000001796246573-0-0-dddb482add15dabeec7b4152f5ba3d59",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Revolution",
+      "Team2Name": "Philadelphia Union",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/39833/image"
+    },
     {
       "EntityId": 3469,
       "VideoName": "FC Barcelona vs Atl. Madrid",
@@ -5650,43 +5687,6 @@
       "Team2Name": "Chapecoense",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/5981/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/21845/image"
-    },
-    {
-      "EntityId": 3481,
-      "VideoName": "Revolution vs Philadelphia Union",
-      "CategoryName": "MLS",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-03 06:00:00",
-      "Description": "Watch Revolution vs Philadelphia Union — MLS. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2511/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9252,
-      "UrlSlug": "mls",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-18.flv?auth_key=3000001796246573-0-0-dddb482add15dabeec7b4152f5ba3d59",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Revolution",
-      "Team2Name": "Philadelphia Union",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/39833/image"
     }
   ]
 }
