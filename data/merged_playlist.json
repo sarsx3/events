@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:10 PM 02-12-2026",
+    "LastUpdate": "09:21 PM 02-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 1,
     "UpcomingCount": 140
   },
   "Matches": [
@@ -88,23 +88,6 @@
       "Team2Name": "MI Emirates",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M4.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
-    },
-    {
-      "EntityId": 20469,
-      "VideoName": "Port FC (THA) vs Kashima Antlers (JPN)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-02 18:15:00",
-      "Description": "Watch Port FC vs Kashima Antlers live online on tapmad. The AFC Champions League Elite Port FC vs Kashima Antlers match is scheduled to take place on 02-Dec,  at 06:15 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795761338540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795761338540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Port FC vs Kashima Antlers",
-      "stream_url": [
-        "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
-      ]
     },
     {
       "EntityId": 20686,
