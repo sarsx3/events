@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:26 AM 03-12-2026",
+    "LastUpdate": "03:27 AM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -297,6 +297,21 @@
           "label": "Server - 10",
           "url": "https://pull.niur.live/live/stream-532081_lhd.m3u8?txSecret=c8d8d7ff638e25fff35cfe59cd5d1575&txTime=6b10cb4a",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "FUBO SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1vi3wqjtqr/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd?|drmScheme=clearkey&drmLicense=aff6ac203de4d7d146f50b17aed9ba9b:a68d7270e688efeac7ccb630bd041c71",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "FASTER TV",
+          "url": "https://live-pull.aisports.mobi/moviebox/1617263176641300328/playlist.m3u8?sign=2b23305c1908f23fdf2e71f56373de7c&t=1796243487",
+          "headers": {
+            "Referer": "https://sportslivenow.top/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
