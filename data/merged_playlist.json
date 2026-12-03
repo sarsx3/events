@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:32 PM 03-12-2026",
+    "LastUpdate": "05:33 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -2424,6 +2424,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2831/image"
     },
     {
+      "EntityId": 20660,
+      "VideoName": "Marseille vs Nice",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-07 01:45:00",
+      "Description": "Watch Marseille vs Nice live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Marseille vs Nice match will take place on 07-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111280540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796111280540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "marseille-vs-nice-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3617,
       "VideoName": "Marseille vs OGC Nice",
       "CategoryName": "Ligue 1",
@@ -2462,6 +2478,22 @@
       "Team2Name": "Parma",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2692/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2690/image"
+    },
+    {
+      "EntityId": 20731,
+      "VideoName": "CT Race 2 - Tamanique - El Salvador",
+      "CategoryName": "World Downhill Skateboarding Championship (WDSC) 2026",
+      "StageName": "Race 2",
+      "EventStartDate": "2026-12-07 01:00:00",
+      "Description": "Watch CT Race 2 - Tamanique - El Salvador the World Downhill Skateboarding Championship 2026 live on tapmad and experience the thrill of the world's premier downhill skateboarding competition. Featuring elite riders, breathtaking speeds, and challenging downhill courses from around the globe, every event delivers nonstop action and adrenaline-fueled competition. From daring overtakes and technical turns to championship-defining runs, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796129012540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796129012540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 465,
+      "UrlSlug": "CT-Race2-Tamanique-El-Salvador-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3616,
@@ -5270,38 +5302,6 @@
       "Team2Name": "Gulf Giants",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M3.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M5.png"
-    },
-    {
-      "EntityId": 20582,
-      "VideoName": "Phnom Penh Crown FC (CAM) vs Gangwon FC (KOR)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 18:15:00",
-      "Description": "Watch Phnom Penh Crown FC vs Gangwon FC live online on tapmad. The AFC Champions League Two Phnom Penh Crown FC vs Gangwon FC match is scheduled to take place on 03-Dec,  at 06:15 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796025795540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796025795540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20577,
-      "VideoName": "Kitchee SC (HKG) vs Kuching City FC (MAS)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 18:15:00",
-      "Description": "Watch Kitchee SC vs Kuching City FC live online on tapmad. The AFC Champions League Two Kitchee SC vs Kuching City FC match is scheduled to take place on 03-Dec,  at 06:15 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796025214540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796025214540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3442,
