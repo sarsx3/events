@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:59 PM 03-12-2026",
+    "LastUpdate": "02:00 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
-    "UpcomingCount": 252
+    "LiveCount": 3,
+    "UpcomingCount": 251
   },
   "Matches": [
     {
@@ -26,6 +26,34 @@
       "stream_url": [
         "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
       ]
+    },
+    {
+      "EntityId": 3485,
+      "VideoName": "Perth Scorchers Women vs Brisbane Heat Women",
+      "CategoryName": "Women's Big Bash League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-03 14:10:00",
+      "Description": "Watch Perth Scorchers Women vs Brisbane Heat Women — Women's Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/274890/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "women-s-big-bash-league",
+      "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+      "sources": [
+        {
+          "label": "WILLOW Sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Perth Scorchers Women",
+      "Team2Name": "Brisbane Heat Women",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/274890/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/274884/image"
     },
     {
       "EntityId": 20627,
@@ -4973,34 +5001,6 @@
       "Team2Name": "Tai Po FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3041/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/40662/image"
-    },
-    {
-      "EntityId": 3485,
-      "VideoName": "Perth Scorchers Women vs Brisbane Heat Women",
-      "CategoryName": "Women's Big Bash League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-03 14:10:00",
-      "Description": "Watch Perth Scorchers Women vs Brisbane Heat Women — Women's Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/274890/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "women-s-big-bash-league",
-      "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-      "sources": [
-        {
-          "label": "WILLOW Sports - aq",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Perth Scorchers Women",
-      "Team2Name": "Brisbane Heat Women",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/274890/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/274884/image"
     }
   ]
 }
