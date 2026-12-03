@@ -671,6 +671,76 @@ def convert_firebase_to_tapmad_schema(events_data) -> list:
 
 
 # --------------------------------------------------------------------------
+# Conversion: Tapmad Matches[] -> normalised Matches[] (same shape as others)
+# --------------------------------------------------------------------------
+def _tapmad_collect_urls(value) -> list:
+    """
+    Tapmad's `stream_url` is NOT stable: it used to be a plain string, but the
+    live feed now sends a LIST (["https://...main.m3u8"]). The app does
+    str(list) on it, which yields "[https://...]" (with brackets) and the
+    player fails. Accept string / list / dict / nested combos and return a
+    clean, de-duplicated list of http(s) URLs.
+    """
+    urls = []
+
+    def add(u):
+        if not isinstance(u, str):
+            return
+        u = u.strip().strip("[]\"' ").strip()
+        if u.lower().startswith(("http://", "https://")) and u not in urls:
+            urls.append(u)
+
+    def walk(v):
+        if isinstance(v, str):
+            add(v)
+        elif isinstance(v, (list, tuple)):
+            for x in v:
+                walk(x)
+        elif isinstance(v, dict):
+            walk(v.get("url") or v.get("stream_url") or v.get("link")
+                 or v.get("src") or "")
+
+    walk(value)
+    return urls
+
+
+def convert_tapmad_to_standard_schema(tapmad_matches: list) -> list:
+    """
+    Make Tapmad rows look EXACTLY like SonyLiv / Events rows:
+      stream_url -> always a plain STRING (first playable URL, or "")
+      sources    -> always a list of {"label", "url"} (empty for Upcoming)
+    All other Tapmad fields are kept untouched.
+    """
+    out = []
+    for m in tapmad_matches or []:
+        if not isinstance(m, dict):
+            continue
+        m = dict(m)
+
+        urls = []
+        # 1) an existing `sources` list (if Tapmad ever sends one)
+        for key in ("sources", "streams"):
+            for u in _tapmad_collect_urls(m.get(key)):
+                if u not in urls:
+                    urls.append(u)
+        # 2) the main `stream_url` (string OR list)
+        for u in _tapmad_collect_urls(m.get("stream_url")):
+            if u not in urls:
+                urls.append(u)
+
+        if len(urls) == 1:
+            sources = [{"label": "Tapmad", "url": urls[0]}]
+        else:
+            sources = [{"label": f"Tapmad {i}", "url": u}
+                       for i, u in enumerate(urls, 1)]
+
+        m["stream_url"] = urls[0] if urls else ""
+        m["sources"] = sources
+        out.append(m)
+    return out
+
+
+# --------------------------------------------------------------------------
 # Merge + sort
 # --------------------------------------------------------------------------
 STATUS_PRIORITY = {"Live": 0, "Upcoming": 1}
@@ -684,7 +754,8 @@ def sort_key(match: dict):
 
 
 def merge(tapmad_data: dict, sonyliv_matches: list, firebase_matches: list) -> dict:
-    tapmad_matches = tapmad_data.get("Matches", [])
+    tapmad_matches = convert_tapmad_to_standard_schema(
+        tapmad_data.get("Matches", []))
     merged_matches = tapmad_matches + sonyliv_matches + firebase_matches
     merged_matches.sort(key=sort_key)
 
