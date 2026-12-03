@@ -1,15 +1,89 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:49 PM 03-12-2026",
+    "LastUpdate": "11:50 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
-    "UpcomingCount": 241
+    "LiveCount": 5,
+    "UpcomingCount": 239
   },
   "Matches": [
+    {
+      "EntityId": 3497,
+      "VideoName": "Real Ávila vs Getafe",
+      "CategoryName": "Copa del Rey",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-04 00:00:00",
+      "Description": "Watch Real Ávila vs Getafe — Copa del Rey. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/77859/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9095,
+      "UrlSlug": "copa-del-rey",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796315187-0-0-3543c9e9e4b7cf4bbaee1474b90f22e9",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Real Ávila",
+      "Team2Name": "Getafe",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/77859/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2859/image"
+    },
+    {
+      "EntityId": 3498,
+      "VideoName": "Atlético Paso vs Sevilla",
+      "CategoryName": "Copa del Rey",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-04 00:00:00",
+      "Description": "Watch Atlético Paso vs Sevilla — Copa del Rey. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/327180/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9095,
+      "UrlSlug": "copa-del-rey",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796314885-0-0-c4a48b8d28ef6416f43c5d44a807bbaf",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Atlético Paso",
+      "Team2Name": "Sevilla",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/327180/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2833/image"
+    },
     {
       "EntityId": 20670,
       "VideoName": "Al-Hilal vs Diriyah",
@@ -4906,80 +4980,6 @@
       "Team2Name": "Valencia",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/9257",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2828/image"
-    },
-    {
-      "EntityId": 3497,
-      "VideoName": "Real Ávila vs Getafe",
-      "CategoryName": "Copa del Rey",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-04 00:00:00",
-      "Description": "Watch Real Ávila vs Getafe — Copa del Rey. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/77859/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9095,
-      "UrlSlug": "copa-del-rey",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796315187-0-0-3543c9e9e4b7cf4bbaee1474b90f22e9",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Real Ávila",
-      "Team2Name": "Getafe",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/77859/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2859/image"
-    },
-    {
-      "EntityId": 3498,
-      "VideoName": "Atlético Paso vs Sevilla",
-      "CategoryName": "Copa del Rey",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-04 00:00:00",
-      "Description": "Watch Atlético Paso vs Sevilla — Copa del Rey. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/327180/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9095,
-      "UrlSlug": "copa-del-rey",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796314885-0-0-c4a48b8d28ef6416f43c5d44a807bbaf",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Atlético Paso",
-      "Team2Name": "Sevilla",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/327180/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2833/image"
     }
   ]
 }
