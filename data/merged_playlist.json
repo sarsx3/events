@@ -1,15 +1,72 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:49 AM 03-12-2026",
+    "LastUpdate": "06:50 AM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
-    "UpcomingCount": 255
+    "LiveCount": 14,
+    "UpcomingCount": 253
   },
   "Matches": [
+    {
+      "EntityId": 3482,
+      "VideoName": "Dallas vs Portland Timbers",
+      "CategoryName": "MLS",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-03 07:00:00",
+      "Description": "Watch Dallas vs Portland Timbers — MLS. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2512/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9252,
+      "UrlSlug": "mls",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Dallas",
+      "Team2Name": "Portland Timbers",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2512/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/22007/image"
+    },
+    {
+      "EntityId": 3483,
+      "VideoName": "St. Louis City vs Los Angeles FC",
+      "CategoryName": "MLS",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-03 07:00:00",
+      "Description": "Watch St. Louis City vs Los Angeles FC — MLS. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/407803/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9252,
+      "UrlSlug": "mls",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-22.flv?auth_key=3000001796246726-0-0-fc36c117a2405ad0f9d2c98eb4698131",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "St. Louis City",
+      "Team2Name": "Los Angeles FC",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/407803/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/274650/image"
+    },
     {
       "EntityId": 3444,
       "VideoName": "Remo vs Corinthians",
@@ -5630,63 +5687,6 @@
       "Team2Name": "Houston Dynamo",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/21825/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2508/image"
-    },
-    {
-      "EntityId": 3482,
-      "VideoName": "Dallas vs Portland Timbers",
-      "CategoryName": "MLS",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-03 07:00:00",
-      "Description": "Watch Dallas vs Portland Timbers — MLS. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2512/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9252,
-      "UrlSlug": "mls",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Dallas",
-      "Team2Name": "Portland Timbers",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2512/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/22007/image"
-    },
-    {
-      "EntityId": 3483,
-      "VideoName": "St. Louis City vs Los Angeles FC",
-      "CategoryName": "MLS",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-03 07:00:00",
-      "Description": "Watch St. Louis City vs Los Angeles FC — MLS. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/407803/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9252,
-      "UrlSlug": "mls",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-22.flv?auth_key=3000001796246726-0-0-fc36c117a2405ad0f9d2c98eb4698131",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "St. Louis City",
-      "Team2Name": "Los Angeles FC",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/407803/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/274650/image"
     }
   ]
 }
