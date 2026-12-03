@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:33 PM 03-12-2026",
+    "LastUpdate": "06:34 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 11,
+    "LiveCount": 6,
     "UpcomingCount": 245
   },
   "Matches": [
@@ -185,90 +185,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/338334/image"
     },
     {
-      "EntityId": 20572,
-      "VideoName": "Adelaide United FC (AUS) vs BG Pathum United (THA)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch Adelaide United FC vs BG Pathum United live online on tapmad. The AFC Champions League Two Adelaide United FC vs BG Pathum United match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024755540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024755540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20567,
-      "VideoName": "Lion City Sailors FC (SGP) vs Tai Po FC (HKG)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch Lion City Sailors FC vs Tai Po FC live online on tapmad. The AFC Champions League Two Lion City Sailors FC vs Tai Po FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024307540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024307540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20562,
-      "VideoName": "Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC live online on tapmad. The AFC Champions League Two Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796023017540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796023017540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20557,
-      "VideoName": "FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch FC Machida Zelvia vs Tampines Rovers FC live online on tapmad. The AFC Champions League Two FC Machida Zelvia vs Tampines Rovers FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796022662540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796022662540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        }
-      ]
-    },
-    {
       "EntityId": 1090557876,
       "VideoName": "Nedbank Golf Challenge - Day 1",
       "CategoryName": "Golf",
@@ -290,27 +206,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796288536
-    },
-    {
-      "EntityId": 19219,
-      "VideoName": "Perth Scorchers Women vs Brisbane Heat Women",
-      "CategoryName": "Women's Big Bash League 2026",
-      "StageName": "Challenger",
-      "EventStartDate": "2026-12-03 14:10:00",
-      "Description": "Watch Women's Big Bash League 2026 live on tapmad. The PER vs BRH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The Challenger T20 is scheduled to be played on 03-Dec-2026 at 01:10 PM . Fans can watch Women's Big Bash League 2026live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796201805540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796201805540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1247,
-      "UrlSlug": "per-vs-brh-challenger-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3485,
