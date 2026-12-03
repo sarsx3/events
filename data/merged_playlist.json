@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:00 PM 03-12-2026",
+    "LastUpdate": "01:01 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -11,27 +11,21 @@
   },
   "Matches": [
     {
-      "EntityId": 1090557875,
-      "VideoName": "Capital.com Australian Open - Day 1",
-      "CategoryName": "Golf",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-03 09:03:13",
-      "Description": "Watch Capital.com Australian Open - Day 1 live from Golf. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Golf online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796028832079818_DP-World_27_Australian-Open_Day-1_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796028832079818_DP-World_27_Australian-Open_Day-1_landscape_thumb.jpg",
+      "EntityId": 20627,
+      "VideoName": "Knockout Stage Draw",
+      "CategoryName": "AFC Women's Champions League 2026/27",
+      "StageName": "Draw",
+      "EventStartDate": "2026-12-03 13:00:00",
+      "Description": "Watch the AFC Women's Champions League 2025/26 live online on tapmad. The AFC Women's Champions League 2025/26 2026 is Asia’s premier international women’s football tournament, featuring top national teams competing for continental glory and qualification to global championships. Watch the AFC Women's Asian Cup on 03-Dec at 01:00 PM on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796026504540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796026504540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
-      "CategoryId": 9232,
-      "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796320345~acl=/*~id=43283127603036886822066290090889~hmac=f69f32504109e4d7b2e7a0c78803869a35526a95de0971a3e059e8d7bf1e5fd2",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796320345~acl=/*~id=43283127603036886822066290090889~hmac=f69f32504109e4d7b2e7a0c78803869a35526a95de0971a3e059e8d7bf1e5fd2"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796266993
+      "CategoryId": 953,
+      "UrlSlug": "AFC Women's Champions League-Knockout Stage Draw",
+      "stream_url": [
+        "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+      ]
     },
     {
       "EntityId": 3680,
