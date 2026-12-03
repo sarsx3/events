@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:01 PM 03-12-2026",
+    "LastUpdate": "09:02 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 5,
     "UpcomingCount": 242
   },
   "Matches": [
+    {
+      "EntityId": 1090557876,
+      "VideoName": "Nedbank Golf Challenge - Day 1",
+      "CategoryName": "Golf",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-03 21:02:19",
+      "Description": "Watch Nedbank Golf Challenge - Day 1 live from Golf. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Golf online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9232,
+      "UrlSlug": "golf-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796349467~acl=/*~id=78366417138980906889297419894806~hmac=ebee0dd52dc0c7901811f2dfc9ff2f196d2a037cce80c28c12bfe6628fd30766",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796349467~acl=/*~id=78366417138980906889297419894806~hmac=ebee0dd52dc0c7901811f2dfc9ff2f196d2a037cce80c28c12bfe6628fd30766"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796310139
+    },
     {
       "EntityId": 3466,
       "VideoName": "Al-Taawon vs Abha Club",
@@ -99,14 +122,6 @@
           "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?",
           "headers": {
             "Referer": "https://xlz.domainkqt.cc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "http://193.47.62.44/hls/vvvv.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
