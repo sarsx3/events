@@ -1,15 +1,83 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:50 PM 03-12-2026",
+    "LastUpdate": "03:51 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 11,
     "UpcomingCount": 247
   },
   "Matches": [
+    {
+      "EntityId": 20572,
+      "VideoName": "Adelaide United FC (AUS) vs BG Pathum United (THA)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-03 16:00:00",
+      "Description": "Watch Adelaide United FC vs BG Pathum United live online on tapmad. The AFC Champions League Two Adelaide United FC vs BG Pathum United match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024755540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024755540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": [
+        "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
+      ]
+    },
+    {
+      "EntityId": 20567,
+      "VideoName": "Lion City Sailors FC (SGP) vs Tai Po FC (HKG)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-03 16:00:00",
+      "Description": "Watch Lion City Sailors FC vs Tai Po FC live online on tapmad. The AFC Champions League Two Lion City Sailors FC vs Tai Po FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024307540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024307540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": [
+        "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
+      ]
+    },
+    {
+      "EntityId": 20562,
+      "VideoName": "Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-03 16:00:00",
+      "Description": "Watch Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC live online on tapmad. The AFC Champions League Two Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796023017540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796023017540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": [
+        "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+      ]
+    },
+    {
+      "EntityId": 20557,
+      "VideoName": "FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-03 16:00:00",
+      "Description": "Watch FC Machida Zelvia vs Tampines Rovers FC live online on tapmad. The AFC Champions League Two FC Machida Zelvia vs Tampines Rovers FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796022662540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796022662540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": [
+        "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+      ]
+    },
     {
       "EntityId": 3438,
       "VideoName": "Shanghai Shenhua vs Svay Rieng",
@@ -2564,6 +2632,20 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2677/image"
     },
     {
+      "EntityId": 20659,
+      "VideoName": "Rennes vs Brest",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-06 22:15:00",
+      "Description": "Watch Rennes vs Brest live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Brest match will take place on 06-Dec, , at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110923540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110923540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "rennes-vs-brest-ligue-one-live-match"
+    },
+    {
       "EntityId": 3572,
       "VideoName": "Rennes vs Brest",
       "CategoryName": "Ligue 1",
@@ -2664,6 +2746,20 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/36365/image"
     },
     {
+      "EntityId": 20737,
+      "VideoName": "Qualifier Leg - A Coruna (ESP)",
+      "CategoryName": "Longines FEI Jumping World Cup 2026",
+      "StageName": "Qualifier",
+      "EventStartDate": "2026-12-06 21:15:00",
+      "Description": "The Longines FEI Jumping World Cup North American League 2026 brings together elite riders and horses for high-level international show jumping competition. Featuring challenging courses, precise jumping, speed, skill, and intense competition, every event delivers exciting equestrian action. Watch Longines FEI Jumping World Cup NAL 2026 live in HD on tapmad via app, web, or Smart TV. Catch every round, jump, clear round, and thrilling finish live on tapmad.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796128278540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796128278540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 368,
+      "UrlSlug": "longines-fei-jumping-world-cup-2026"
+    },
+    {
       "EntityId": 3597,
       "VideoName": "Ath. Bilbao vs Real Madrid",
       "CategoryName": "LaLiga",
@@ -2742,6 +2838,20 @@
       "Team2Name": "Desert Vipers",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M4.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M2.png"
+    },
+    {
+      "EntityId": 20658,
+      "VideoName": "Troyes vs OL",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-06 20:00:00",
+      "Description": "Watch Troyes vs OL live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Troyes vs OL match will take place on 06-Dec, , at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111155540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796111156540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "troyes-vs-ol-ligue-one-live-match"
     },
     {
       "EntityId": 3563,
@@ -3284,6 +3394,20 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "strasbourg-vs-lorient-ligue-one-live-match"
+    },
+    {
+      "EntityId": 20654,
+      "VideoName": "Lens vs Le Havre",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-06 01:45:00",
+      "Description": "Watch Lens vs Le Havre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lens vs Le Havre match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110209540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110210540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "lens-vs-le havre-ligue-one-live-match"
     },
     {
       "EntityId": 3567,
@@ -5136,62 +5260,6 @@
       "Team2Name": "Kuching City FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/42199/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/338334/image"
-    },
-    {
-      "EntityId": 20572,
-      "VideoName": "Adelaide United FC (AUS) vs BG Pathum United (THA)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch Adelaide United FC vs BG Pathum United live online on tapmad. The AFC Champions League Two Adelaide United FC vs BG Pathum United match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024755540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024755540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two"
-    },
-    {
-      "EntityId": 20567,
-      "VideoName": "Lion City Sailors FC (SGP) vs Tai Po FC (HKG)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch Lion City Sailors FC vs Tai Po FC live online on tapmad. The AFC Champions League Two Lion City Sailors FC vs Tai Po FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024307540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024307540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two"
-    },
-    {
-      "EntityId": 20562,
-      "VideoName": "Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC live online on tapmad. The AFC Champions League Two Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796023017540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796023017540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two"
-    },
-    {
-      "EntityId": 20557,
-      "VideoName": "FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-03 16:00:00",
-      "Description": "Watch FC Machida Zelvia vs Tampines Rovers FC live online on tapmad. The AFC Champions League Two FC Machida Zelvia vs Tampines Rovers FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796022662540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796022662540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two"
     }
   ]
 }
