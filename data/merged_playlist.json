@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:30 PM 03-12-2026",
+    "LastUpdate": "12:31 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -2948,6 +2948,20 @@
       "UrlSlug": "monaco-vs-angers-ligue-one-live-match"
     },
     {
+      "EntityId": 20656,
+      "VideoName": "Paris FC vs Le Mans",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-06 01:45:00",
+      "Description": "Watch Paris FC vs Le Mans live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Paris FC vs Le Mans match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110665540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110665540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "paris fc-vs-le mans-ligue-one-live-match"
+    },
+    {
       "EntityId": 3567,
       "VideoName": "Strasbourg vs Lorient",
       "CategoryName": "Ligue 1",
@@ -4968,20 +4982,6 @@
       "Team2Name": "Brisbane Heat Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/274890/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/274884/image"
-    },
-    {
-      "EntityId": 20627,
-      "VideoName": "Knockout Stage Draw",
-      "CategoryName": "AFC Women's Champions League 2026/27",
-      "StageName": "Draw",
-      "EventStartDate": "2026-12-03 13:00:00",
-      "Description": "Watch the AFC Women's Champions League 2025/26 live online on tapmad. The AFC Women's Champions League 2025/26 2026 is Asia’s premier international women’s football tournament, featuring top national teams competing for continental glory and qualification to global championships. Watch the AFC Women's Asian Cup on 03-Dec at 01:00 PM on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796026504540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796026504540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 953,
-      "UrlSlug": "AFC Women's Champions League-Knockout Stage Draw"
     }
   ]
 }
