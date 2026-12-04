@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:47 AM 05-12-2026",
+    "LastUpdate": "12:48 AM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -3360,22 +3360,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/47321/image"
     },
     {
-      "EntityId": 20657,
-      "VideoName": "Monaco vs Angers",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 13",
-      "EventStartDate": "2026-12-06 01:45:00",
-      "Description": "Watch Monaco vs Angers live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Monaco vs Angers match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110795540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110795540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "monaco-vs-angers-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3567,
       "VideoName": "Strasbourg vs Lorient",
       "CategoryName": "Ligue 1",
@@ -4798,6 +4782,22 @@
       "Team2Name": "AS Roma",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2685/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2702/image"
+    },
+    {
+      "EntityId": 20967,
+      "VideoName": "Wimborne Town vs Bradford City",
+      "CategoryName": "FA Cup 2026/27",
+      "StageName": "2nd Round",
+      "EventStartDate": "2026-12-05 01:30:00",
+      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796387782540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796387782540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1329,
+      "UrlSlug": "wimborne town-vs-bradford city-facup-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3526,
