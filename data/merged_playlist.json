@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:49 PM 04-12-2026",
+    "LastUpdate": "12:50 PM 04-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -1834,6 +1834,22 @@
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
     },
     {
+      "EntityId": 20474,
+      "VideoName": "Pakhtakor (UZB) vs Tractor FC (IRN)",
+      "CategoryName": "AFC Champions League Elite 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-07 19:45:00",
+      "Description": "Watch Pakhtakor vs Tractor FC live online on tapmad. The AFC Champions League Elite Pakhtakor vs Tractor FC match is scheduled to take place on 07-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796196768540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796196768540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 828,
+      "UrlSlug": "afc-champions-league-elite-Pakhtakor vs Tractor FC",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3613,
       "VideoName": "Pakhtakor vs Tractor FC",
       "CategoryName": "AFC Champions League Elite",
@@ -1994,6 +2010,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2831/image"
     },
     {
+      "EntityId": 20660,
+      "VideoName": "Marseille vs Nice",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-07 01:45:00",
+      "Description": "Watch Marseille vs Nice live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Marseille vs Nice match will take place on 07-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111280540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796111280540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "marseille-vs-nice-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3617,
       "VideoName": "Marseille vs OGC Nice",
       "CategoryName": "Ligue 1",
@@ -2032,6 +2064,22 @@
       "Team2Name": "Parma",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2692/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2690/image"
+    },
+    {
+      "EntityId": 20731,
+      "VideoName": "CT Race 2 - Tamanique - El Salvador",
+      "CategoryName": "World Downhill Skateboarding Championship (WDSC) 2026",
+      "StageName": "Race 2",
+      "EventStartDate": "2026-12-07 01:00:00",
+      "Description": "Watch CT Race 2 - Tamanique - El Salvador the World Downhill Skateboarding Championship 2026 live on tapmad and experience the thrill of the world's premier downhill skateboarding competition. Featuring elite riders, breathtaking speeds, and challenging downhill courses from around the globe, every event delivers nonstop action and adrenaline-fueled competition. From daring overtakes and technical turns to championship-defining runs, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796129012540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796129012540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 465,
+      "UrlSlug": "CT-Race2-Tamanique-El-Salvador-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3616,
@@ -2252,6 +2300,22 @@
       "Team2Name": "Stuttgart",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2598/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2677/image"
+    },
+    {
+      "EntityId": 20659,
+      "VideoName": "Rennes vs Brest",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-06 22:15:00",
+      "Description": "Watch Rennes vs Brest live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Brest match will take place on 06-Dec, , at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110923540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110923540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "rennes-vs-brest-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3572,
@@ -4334,22 +4398,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2951/image"
     },
     {
-      "EntityId": 20673,
-      "VideoName": "Al-Nassr vs Al Qadsiah",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-04 23:30:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Nassr vs Al Qadsiah live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796365462540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796365462540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-nassr-vs-al-qadsiah-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3488,
       "VideoName": "Energie Cottbus vs Osnabrück",
       "CategoryName": "Bundesliga 2",
@@ -4430,22 +4478,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3064/image"
     },
     {
-      "EntityId": 20672,
-      "VideoName": "Al-Ahli vs Al-Faisaly",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-04 21:15:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Ahli vs Al-Faisaly live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796365400540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796365400540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-ahli-vs-al-faisaly-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3495,
       "VideoName": "Al Ahli vs Al Faysaly",
       "CategoryName": "Saudi League",
@@ -4520,22 +4552,6 @@
       "Team2Name": "Punjab FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/40655/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/230661/image"
-    },
-    {
-      "EntityId": 20671,
-      "VideoName": "Al-Khaleej vs Al-Ittihad",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-04 18:55:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Khaleej vs Al-Ittihad live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796365340540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796365340540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-khaleej-vs-al-ittihad-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3494,
@@ -4616,22 +4632,6 @@
       "Team2Name": "Bangladesh",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
-    },
-    {
-      "EntityId": 20376,
-      "VideoName": "Mohammedan SC Ltd vs Bangladesh Police FC",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 7",
-      "EventStartDate": "2026-12-04 14:30:00",
-      "Description": "Watch Mohammedan SC Ltd vs Bangladesh Police FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Mohammedan SC Ltd vs Bangladesh Police FC match will take place on 04-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796364354540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796364354540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2038",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
