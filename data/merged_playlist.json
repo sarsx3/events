@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:00 PM 04-12-2026",
+    "LastUpdate": "10:01 PM 04-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 9,
+    "LiveCount": 8,
     "UpcomingCount": 226
   },
   "Matches": [
@@ -167,19 +167,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         },
         {
           "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         }
       ],
       "Provider": "SonyLiv",
@@ -198,11 +198,11 @@
       "Status": "Live",
       "CategoryId": 9190,
       "UrlSlug": "boxing-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         }
       ],
       "Provider": "SonyLiv",
@@ -382,29 +382,6 @@
       "Team2Name": "Bangladesh",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
-    },
-    {
-      "EntityId": 1090557879,
-      "VideoName": "Nedbank Golf Challenge - Day 2",
-      "CategoryName": "Golf",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-04 14:02:15",
-      "Description": "Watch Nedbank Golf Challenge - Day 2 live from Golf. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Golf online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9232,
-      "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796371335
     },
     {
       "EntityId": 3680,
