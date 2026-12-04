@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:01 AM 05-12-2026",
+    "LastUpdate": "03:02 AM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 11,
     "UpcomingCount": 215
   },
   "Matches": [
+    {
+      "EntityId": 1090558134,
+      "VideoName": "Prelims & Main Card",
+      "CategoryName": "Boxing",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-05 03:02:19",
+      "Description": "Watch Prelims & Main Card live from Boxing. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Boxing online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9190,
+      "UrlSlug": "boxing-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796457346~acl=/*~id=62101588217183729482702358291519~hmac=3409796e445fd7e07ef43191293619133316fa2d0ae53f573fa8cdcf2abc962a",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796457346~acl=/*~id=62101588217183729482702358291519~hmac=3409796e445fd7e07ef43191293619133316fa2d0ae53f573fa8cdcf2abc962a"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796418139
+    },
     {
       "EntityId": 3544,
       "VideoName": "Sporting vs Maritimo",
