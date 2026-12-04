@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:18 PM 04-12-2026",
+    "LastUpdate": "08:19 PM 04-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -4564,23 +4564,23 @@
     },
     {
       "EntityId": 3558,
-      "VideoName": "Sydney Sixers Women vs TBC",
-      "CategoryName": "Women's Big Bash League",
+      "VideoName": "Sydney Sixers Women vs Perth Scorchers Women",
+      "CategoryName": "Women's Big Bash League (Final)",
       "StageName": "Upcoming",
       "EventStartDate": "2026-12-05 14:20:00",
-      "Description": "Watch Sydney Sixers Women vs TBC — Women's Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "Description": "Watch Sydney Sixers Women vs Perth Scorchers Women — Women's Big Bash League (Final). Live streaming from Cricket event. Stream via app, web, or smart TV.",
       "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/274883/image",
       "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "women-s-big-bash-league",
+      "CategoryId": 9740,
+      "UrlSlug": "women-s-big-bash-league-final",
       "stream_url": "",
       "sources": [],
       "Team1Name": "Sydney Sixers Women",
-      "Team2Name": "TBC",
+      "Team2Name": "Perth Scorchers Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/274883/image",
-      "Team2Logo": ""
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/274890/image"
     },
     {
       "EntityId": 3544,
