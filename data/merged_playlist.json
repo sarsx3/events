@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:47 AM 05-12-2026",
+    "LastUpdate": "02:48 AM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
+    "LiveCount": 11,
     "UpcomingCount": 215
   },
   "Matches": [
@@ -732,31 +732,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796392875
-    },
-    {
-      "EntityId": 20740,
-      "VideoName": "Hasanboy Dusmatov vs Roderick Bautista",
-      "CategoryName": "IBA Men's World Boxing Championships 2026",
-      "StageName": "Final",
-      "EventStartDate": "2026-12-04 20:00:00",
-      "Description": "Watch IBA Men's World Boxing Championships 2026 live on tapmad. The prestigious international boxing competition brings elite male boxers from around the world together to compete for the world championship title. Experience powerful punches, exceptional boxing skills, technical precision, and intense matchups across different weight categories. Follow every bout, knockout, and championship moment. The match is scheduled to be played on 04-Dec-2026 at 07:00 PM . Fans can watch IBA Men's World Boxing Championships 2026 live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796204509540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796204510540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1428,
-      "UrlSlug": "hasanboy-dusmatov-vs-roderick-bautista-iba-men's-world-boxing-championships-2026-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad 1",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-          "label": "Tapmad 2",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3680,
