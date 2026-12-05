@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:08 PM 05-12-2026",
+    "LastUpdate": "08:09 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -147,6 +147,14 @@
           "label": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "HD QUALITY",
+          "url": "https://chatgpt.hereisman.net/playlist/61843/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -4743,8 +4751,37 @@
       "Status": "Upcoming",
       "CategoryId": 9152,
       "UrlSlug": "ilt20-2026",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd?|drmScheme=clearkey&drmLicense=dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd?|drmScheme=clearkey&drmLicense=dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd?|drmScheme=clearkey&drmLicense=dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "TNT SPORTS FHD",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "UNITE8 HIN HD",
+          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Abu Dhabi Knight Riders",
       "Team2Name": "Gulf Giants",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M3.png",
