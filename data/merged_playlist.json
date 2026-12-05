@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:59 AM 06-12-2026",
+    "LastUpdate": "02:00 AM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 22,
+    "LiveCount": 21,
     "UpcomingCount": 253
   },
   "Matches": [
@@ -273,6 +273,14 @@
           "label": "Server - 9",
           "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=b2d12f339ca0de0a54844422f43805e3&txTime=6b14793e",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+          "headers": {
+            "Referer": "https://www.tapmad.com/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -910,27 +918,27 @@
       "Status": "Live",
       "CategoryId": 9992,
       "UrlSlug": "fight-sports-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796539768~acl=/*~id=82451987627225297393649437377452~hmac=3e3c4550f107109f35d1f8d918b4383a0d894c94a9ba35c322e00f62f68546d7",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796543409~acl=/*~id=77928939338005135102592507583075~hmac=6ca59d8eda4358210c7c904146d12ac78f142aea5b1a0d04ecfe21363abdb3fd",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796539768~acl=/*~id=82451987627225297393649437377452~hmac=3e3c4550f107109f35d1f8d918b4383a0d894c94a9ba35c322e00f62f68546d7"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796543409~acl=/*~id=77928939338005135102592507583075~hmac=6ca59d8eda4358210c7c904146d12ac78f142aea5b1a0d04ecfe21363abdb3fd"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796539768~acl=/*~id=82451987627225297393649437377452~hmac=3e3c4550f107109f35d1f8d918b4383a0d894c94a9ba35c322e00f62f68546d7"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796543409~acl=/*~id=77928939338005135102592507583075~hmac=6ca59d8eda4358210c7c904146d12ac78f142aea5b1a0d04ecfe21363abdb3fd"
         },
         {
           "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796539768~acl=/*~id=82451987627225297393649437377452~hmac=3e3c4550f107109f35d1f8d918b4383a0d894c94a9ba35c322e00f62f68546d7"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796543409~acl=/*~id=77928939338005135102592507583075~hmac=6ca59d8eda4358210c7c904146d12ac78f142aea5b1a0d04ecfe21363abdb3fd"
         },
         {
           "label": "Telugu",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796539768~acl=/*~id=82451987627225297393649437377452~hmac=3e3c4550f107109f35d1f8d918b4383a0d894c94a9ba35c322e00f62f68546d7"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796543409~acl=/*~id=77928939338005135102592507583075~hmac=6ca59d8eda4358210c7c904146d12ac78f142aea5b1a0d04ecfe21363abdb3fd"
         },
         {
           "label": "Kannada",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796539768~acl=/*~id=82451987627225297393649437377452~hmac=3e3c4550f107109f35d1f8d918b4383a0d894c94a9ba35c322e00f62f68546d7"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796543409~acl=/*~id=77928939338005135102592507583075~hmac=6ca59d8eda4358210c7c904146d12ac78f142aea5b1a0d04ecfe21363abdb3fd"
         }
       ],
       "Provider": "SonyLiv",
@@ -1011,51 +1019,6 @@
       "Team2Name": "Porto",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3011/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3002/image"
-    },
-    {
-      "EntityId": 3543,
-      "VideoName": "Sparta Rotterdam vs N.E.C.",
-      "CategoryName": "Eredivisie",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-05 23:45:00",
-      "Description": "Watch Sparta Rotterdam vs N.E.C. — Eredivisie. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2960/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9553,
-      "UrlSlug": "eredivisie",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-24.flv?auth_key=3000001796491453-0-0-a0e611af4c1b3831f6f146188f486fc8",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.41/hls/FEEEAAQAQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Sparta Rotterdam",
-      "Team2Name": "N.E.C.",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2960/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2962/image"
     },
     {
       "EntityId": 20741,
