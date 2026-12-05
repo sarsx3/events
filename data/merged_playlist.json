@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:43 PM 05-12-2026",
+    "LastUpdate": "01:44 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -4262,6 +4262,20 @@
         {
           "label": "EUROSPORT - AQ",
           "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd?|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd?|drmScheme=clearkey&drmLicense=ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd?|drmScheme=clearkey&drmLicense=ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
