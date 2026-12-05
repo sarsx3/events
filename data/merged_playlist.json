@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:17 PM 05-12-2026",
+    "LastUpdate": "10:18 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -10,31 +10,6 @@
     "UpcomingCount": 271
   },
   "Matches": [
-    {
-      "EntityId": 20653,
-      "VideoName": "LOSC vs Auxerre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 13",
-      "EventStartDate": "2026-12-05 22:15:00",
-      "Description": "Watch LOSC vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The LOSC vs Auxerre match will take place on 05-Dec, , at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796109966540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796109966540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1115,
-      "UrlSlug": "losc-vs-auxerre-ligue-one-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad 1",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-          "label": "Tapmad 2",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 3525,
       "VideoName": "Lille vs Auxerre",
@@ -1525,6 +1500,31 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796479335
+    },
+    {
+      "EntityId": 20746,
+      "VideoName": "Racing Santander vs Deportivo",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2026-12-05 19:00:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Racing Santander vs Deportivo live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367060540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367060540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--racing-santander-vs-deportivo-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad 1",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        },
+        {
+          "label": "Tapmad 2",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 3793,
@@ -5803,22 +5803,6 @@
       "sources": []
     },
     {
-      "EntityId": 20744,
-      "VideoName": "Athletic vs Real Madrid",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2026-12-06 21:15:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Athletic vs Real Madrid live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367442540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367442540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--athletic-vs-real-madrid-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3597,
       "VideoName": "Ath. Bilbao vs Real Madrid",
       "CategoryName": "LaLiga",
@@ -6885,6 +6869,22 @@
       "Team2Name": "Inter",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2697/image"
+    },
+    {
+      "EntityId": 20653,
+      "VideoName": "LOSC vs Auxerre",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-05 22:15:00",
+      "Description": "Watch LOSC vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The LOSC vs Auxerre match will take place on 05-Dec, , at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796109966540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796109966540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "losc-vs-auxerre-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
