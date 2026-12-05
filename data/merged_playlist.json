@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:54 PM 05-12-2026",
+    "LastUpdate": "10:55 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 23,
+    "LiveCount": 22,
     "UpcomingCount": 270
   },
   "Matches": [
@@ -1164,43 +1164,6 @@
       "Team2Name": "Oxford Utd",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/54/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/95/image"
-    },
-    {
-      "EntityId": 3547,
-      "VideoName": "Al Riyadh vs Al Hazm",
-      "CategoryName": "Saudi League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-05 20:40:00",
-      "Description": "Watch Al Riyadh vs Al Hazm — Saudi League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/168088/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9404,
-      "UrlSlug": "saudi-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel60.flv?wsSecret=c1757105b466f2335afd2297567b42a4&wsABSTime=1796519961",
-      "sources": [
-        {
-          "label": "hd quality",
-          "url": "https://live1.quickscoreboardz.com/live/channel60.flv?wsSecret=c1757105b466f2335afd2297567b42a4&wsABSTime=1796519961",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "low quality",
-          "url": "http://193.47.62.41/hls/Q555AAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Al Riyadh",
-      "Team2Name": "Al Hazm",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/168086/image"
     },
     {
       "EntityId": 3559,
