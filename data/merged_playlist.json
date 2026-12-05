@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:00 PM 05-12-2026",
+    "LastUpdate": "03:01 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 8,
     "UpcomingCount": 214
   },
   "Matches": [
+    {
+      "EntityId": 1090557919,
+      "VideoName": "Nedbank Golf Challenge - Day 3",
+      "CategoryName": "Golf",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-05 15:01:12",
+      "Description": "Watch Nedbank Golf Challenge - Day 3 live from Golf. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Golf online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9232,
+      "UrlSlug": "golf-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796503974~acl=/*~id=40777785501249039015345174338986~hmac=ecb4ea5d00e3eb7f210060af456d7425edc29b2cbd7bbf772552795256a74c08",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796503974~acl=/*~id=40777785501249039015345174338986~hmac=ecb4ea5d00e3eb7f210060af456d7425edc29b2cbd7bbf772552795256a74c08"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796461272
+    },
     {
       "EntityId": 20381,
       "VideoName": "Fortis FC Ltd. vs Dhaka Wanderers Club",
