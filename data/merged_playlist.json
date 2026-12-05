@@ -1,15 +1,54 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:59 PM 05-12-2026",
+    "LastUpdate": "12:00 AM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 14,
+    "LiveCount": 15,
     "UpcomingCount": 264
   },
   "Matches": [
+    {
+      "EntityId": 1090558025,
+      "VideoName": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+      "CategoryName": "Fight Sports",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-06 00:00:48",
+      "Description": "Watch UFC Fight Night - Israel Adesanya vs Roman Kopylov live from Fight Sports. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Fight Sports online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9992,
+      "UrlSlug": "fight-sports-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+        },
+        {
+          "label": "Tamil",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+        },
+        {
+          "label": "Telugu",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+        },
+        {
+          "label": "Kannada",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796493648
+    },
     {
       "EntityId": 3591,
       "VideoName": "Santa Clara vs Porto",
