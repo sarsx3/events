@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:43 PM 05-12-2026",
+    "LastUpdate": "07:44 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -4799,8 +4799,23 @@
       "Status": "Upcoming",
       "CategoryId": 9199,
       "UrlSlug": "indian-super-league",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/0pjw3fych8/out/v1/b4d865949458427bb2170bca7b1d6601/cenc.mpd?|drmScheme=clearkey&drmLicense=65e15639d3a2d5a5db4ceda057dc583a:67dd846786e7ce75870b9c592603b9d5",
+      "sources": [
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/0pjw3fych8/out/v1/b4d865949458427bb2170bca7b1d6601/cenc.mpd?|drmScheme=clearkey&drmLicense=65e15639d3a2d5a5db4ceda057dc583a:67dd846786e7ce75870b9c592603b9d5",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/0pjw3fych8/out/v1/b4d865949458427bb2170bca7b1d6601/cenc.mpd?|drmScheme=clearkey&drmLicense=65e15639d3a2d5a5db4ceda057dc583a:67dd846786e7ce75870b9c592603b9d5",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Inter Kashi",
       "Team2Name": "Mohun Bagan",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/494686/image",
@@ -4848,6 +4863,27 @@
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-13.flv?auth_key=3000001796473397-0-0-80a0a2ed1fed1d745fa280444629ce1e",
           "headers": {
             "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1796474170-0-0-1707c7bd56a5cebf2d17530e69d56913",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=8d031e242ef328b939ae78ca1eebd830&txTime=6b144a9a",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
