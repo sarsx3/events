@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:00 PM 05-12-2026",
+    "LastUpdate": "11:01 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 22,
+    "LiveCount": 21,
     "UpcomingCount": 270
   },
   "Matches": [
@@ -1213,37 +1213,6 @@
       "Team2Name": "Gulf Giants",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M3.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M5.png"
-    },
-    {
-      "EntityId": 1090557961,
-      "VideoName": "Inter Kashi vs Mohun Bagan Super Giant",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-05 20:02:15",
-      "Description": "Watch Inter Kashi vs Mohun Bagan Super Giant live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1"
-        },
-        {
-          "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1"
-        },
-        {
-          "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796479335
     },
     {
       "EntityId": 3793,
@@ -6518,8 +6487,75 @@
       "Status": "Upcoming",
       "CategoryId": 9568,
       "UrlSlug": "premier-league",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd?|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39",
+      "sources": [
+        {
+          "label": "SKY SPORT PL FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd?|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "SKY SPORTS EPL FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=3ddbd1dd18c8f40356a81d1c64673a54&wsABSTime=1796527335",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel16.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796484141-0-0-905525fdc3fcd4955cf56ded203e9666",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=9c2d643ef8544ad937f8d26dbd404889&txTime=6b1478c6",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=4a682d9b1621775ff815832563a74b0a&txTime=6b1478c6",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 7",
+          "url": "https://playback.livetl004.com/live/6a9776215126529dede9bf51.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Forest",
       "Team2Name": "Brighton",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/14/image",
