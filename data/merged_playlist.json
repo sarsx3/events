@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:02 AM 06-12-2026",
+    "LastUpdate": "04:03 AM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -1040,27 +1040,27 @@
       "Status": "Live",
       "CategoryId": 9992,
       "UrlSlug": "fight-sports-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796550682~acl=/*~id=32733473466556624044336049015036~hmac=5220a6179a38e26e8c971c756048daab6ab1e8208185e4862612e7fdc68978dc",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796547049~acl=/*~id=26294285369767057315252957700234~hmac=3d60cd92ab8b4ee94b528f2acb4502b7387421d0e1bac92f74b212a50c122bde",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796550682~acl=/*~id=32733473466556624044336049015036~hmac=5220a6179a38e26e8c971c756048daab6ab1e8208185e4862612e7fdc68978dc"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796547049~acl=/*~id=26294285369767057315252957700234~hmac=3d60cd92ab8b4ee94b528f2acb4502b7387421d0e1bac92f74b212a50c122bde"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796550682~acl=/*~id=32733473466556624044336049015036~hmac=5220a6179a38e26e8c971c756048daab6ab1e8208185e4862612e7fdc68978dc"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796547049~acl=/*~id=26294285369767057315252957700234~hmac=3d60cd92ab8b4ee94b528f2acb4502b7387421d0e1bac92f74b212a50c122bde"
         },
         {
           "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796550682~acl=/*~id=32733473466556624044336049015036~hmac=5220a6179a38e26e8c971c756048daab6ab1e8208185e4862612e7fdc68978dc"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796547049~acl=/*~id=26294285369767057315252957700234~hmac=3d60cd92ab8b4ee94b528f2acb4502b7387421d0e1bac92f74b212a50c122bde"
         },
         {
           "label": "Telugu",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796550682~acl=/*~id=32733473466556624044336049015036~hmac=5220a6179a38e26e8c971c756048daab6ab1e8208185e4862612e7fdc68978dc"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796547049~acl=/*~id=26294285369767057315252957700234~hmac=3d60cd92ab8b4ee94b528f2acb4502b7387421d0e1bac92f74b212a50c122bde"
         },
         {
           "label": "Kannada",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796550682~acl=/*~id=32733473466556624044336049015036~hmac=5220a6179a38e26e8c971c756048daab6ab1e8208185e4862612e7fdc68978dc"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796547049~acl=/*~id=26294285369767057315252957700234~hmac=3d60cd92ab8b4ee94b528f2acb4502b7387421d0e1bac92f74b212a50c122bde"
         }
       ],
       "Provider": "SonyLiv",
