@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:29 AM 07-12-2026",
+    "LastUpdate": "02:30 AM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 9,
     "UpcomingCount": 209
   },
   "Matches": [
@@ -448,43 +448,6 @@
       "Team2Name": "Palmeiras",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/5926/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/1963/image"
-    },
-    {
-      "EntityId": 3620,
-      "VideoName": "Estoril vs Guimarães",
-      "CategoryName": "Liga Portugal",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-07 00:00:00",
-      "Description": "Watch Estoril vs Guimarães — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/4500/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9861,
-      "UrlSlug": "liga-portugal",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796577663-0-0-017f907132f5e850350a3cd982257d60",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Estoril",
-      "Team2Name": "Guimarães",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/4500/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3009/image"
     },
     {
       "EntityId": 3793,
