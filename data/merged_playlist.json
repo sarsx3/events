@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:54 PM 06-12-2026",
+    "LastUpdate": "10:55 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 21,
-    "UpcomingCount": 217
+    "LiveCount": 20,
+    "UpcomingCount": 218
   },
   "Matches": [
     {
@@ -48,26 +48,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3209/image"
     },
     {
-      "EntityId": 3561,
-      "VideoName": "Rosario Central vs Boca Juniors",
-      "CategoryName": "Liga Profesional (Argentina)",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-06 23:00:00",
-      "Description": "Watch Rosario Central vs Boca Juniors — Liga Profesional (Argentina). Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3217/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9687,
-      "UrlSlug": "liga-profesional-argentina",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Rosario Central",
-      "Team2Name": "Boca Juniors",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3217/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3202/image"
-    },
-    {
       "EntityId": 3584,
       "VideoName": "Juventus vs Udinese",
       "CategoryName": "Serie A",
@@ -80,8 +60,53 @@
       "Status": "Live",
       "CategoryId": 9359,
       "UrlSlug": "serie-a",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796574154-0-0-030ed30853eb7fd73db3a2c6045d14a0",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1796575810-0-0-1066e6e17da384d0f92923cff3ebbf06",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=f0ae04e5d9a27200f9ee7e52a2a77d13&txTime=6b15d892",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=5174dda0dab919d5d31477f46a16cf0c&txTime=6b15d892",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Juventus",
       "Team2Name": "Udinese",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2687/image",
@@ -4895,6 +4920,26 @@
       "Team2Name": "Bangladesh",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
+    },
+    {
+      "EntityId": 3561,
+      "VideoName": "Rosario Central vs Boca Juniors",
+      "CategoryName": "Liga Profesional (Argentina)",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-07 07:00:00",
+      "Description": "Watch Rosario Central vs Boca Juniors — Liga Profesional (Argentina). Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3217/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9687,
+      "UrlSlug": "liga-profesional-argentina",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Rosario Central",
+      "Team2Name": "Boca Juniors",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3217/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3202/image"
     },
     {
       "EntityId": 3612,
