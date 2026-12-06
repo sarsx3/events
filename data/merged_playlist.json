@@ -1,15 +1,36 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:32 PM 06-12-2026",
+    "LastUpdate": "08:33 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 21,
+    "LiveCount": 22,
     "UpcomingCount": 230
   },
   "Matches": [
+    {
+      "EntityId": 20971,
+      "VideoName": "AFC Fylde vs Luton Town",
+      "CategoryName": "FA Cup 2026/27",
+      "StageName": "2nd Round",
+      "EventStartDate": "2026-12-06 20:30:00",
+      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388195540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388195540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1329,
+      "UrlSlug": "afc fylde-vs-luton town-facup-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3573,
       "VideoName": "Schalke 04 vs Dortmund",
@@ -4552,6 +4573,22 @@
       "sources": []
     },
     {
+      "EntityId": 20489,
+      "VideoName": "Esteghlal FC (IRN) vs PFC Neftchi (UZB)",
+      "CategoryName": "AFC Champions League Elite 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 00:15:00",
+      "Description": "Watch Esteghlal FC vs PFC Neftchi live online on tapmad. The AFC Champions League Elite Esteghlal FC vs PFC Neftchi match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796198768540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198768540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 828,
+      "UrlSlug": "afc-champions-league-elite-Esteghlal FC vs PFC Neftchi",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3632,
       "VideoName": "Esteghlal FC Tehran vs Neftchi Fargona",
       "CategoryName": "AFC Champions League Elite",
@@ -5582,22 +5619,6 @@
       "Team2Name": "Almeria",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/5067/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2858/image"
-    },
-    {
-      "EntityId": 20971,
-      "VideoName": "AFC Fylde vs Luton Town",
-      "CategoryName": "FA Cup 2026/27",
-      "StageName": "2nd Round",
-      "EventStartDate": "2026-12-06 20:30:00",
-      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388195540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388195540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1329,
-      "UrlSlug": "afc fylde-vs-luton town-facup-live-match",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
