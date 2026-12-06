@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:28 PM 06-12-2026",
+    "LastUpdate": "08:29 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -314,6 +314,20 @@
         {
           "label": "Server - 8",
           "url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796562850-0-0-6996451b8d32a1c6c6b3a181dd75d3a2",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558611_gqzm.m3u8?auth_key=1796568882-0-0-a04d698df17b9350c1bf3eb98ba4bfce&token=ddabc5ca14ba1e13&device=4&platform=rrty",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "hd quality 2",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/03881356_tsc.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
