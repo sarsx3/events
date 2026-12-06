@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:25 AM 07-12-2026",
+    "LastUpdate": "03:26 AM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 8,
-    "UpcomingCount": 209
+    "UpcomingCount": 207
   },
   "Matches": [
     {
@@ -4455,26 +4455,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     },
     {
-      "EntityId": 3561,
-      "VideoName": "Rosario Central vs Boca Juniors",
-      "CategoryName": "Liga Profesional (Argentina)",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-07 07:00:00",
-      "Description": "Watch Rosario Central vs Boca Juniors — Liga Profesional (Argentina). Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3217/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9687,
-      "UrlSlug": "liga-profesional-argentina",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Rosario Central",
-      "Team2Name": "Boca Juniors",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3217/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3202/image"
-    },
-    {
       "EntityId": 3612,
       "VideoName": "Rosario Central vs Boca Juniors",
       "CategoryName": "Liga Profesional (Argentina)",
@@ -4526,26 +4506,6 @@
           }
         }
       ],
-      "Team1Name": "River",
-      "Team2Name": "Independiente",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3211/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3209/image"
-    },
-    {
-      "EntityId": 3611,
-      "VideoName": "River vs Independiente",
-      "CategoryName": "Liga Profesional (Argentina)",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-07 04:00:00",
-      "Description": "Watch River vs Independiente — Liga Profesional (Argentina). Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3211/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9687,
-      "UrlSlug": "liga-profesional-argentina",
-      "stream_url": "",
-      "sources": [],
       "Team1Name": "River",
       "Team2Name": "Independiente",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3211/image",
