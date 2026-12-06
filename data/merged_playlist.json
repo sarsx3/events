@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:59 PM 06-12-2026",
+    "LastUpdate": "05:00 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 4,
     "UpcomingCount": 250
   },
   "Matches": [
+    {
+      "EntityId": 1090558309,
+      "VideoName": "Kerala Blasters FC vs Churchill Brothers FC",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-06 17:00:48",
+      "Description": "Watch Kerala Blasters FC vs Churchill Brothers FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
+        },
+        {
+          "label": "Malayalam",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796554848
+    },
     {
       "EntityId": 3604,
       "VideoName": "Erzurumspor FK vs Kocaelispor",
@@ -124,11 +155,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796594254~acl=/*~id=29765864396453041334678688176429~hmac=1a93763db7679a13db382775875af3f525b22aed75c20e93987d2b4faac36303",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796594254~acl=/*~id=29765864396453041334678688176429~hmac=1a93763db7679a13db382775875af3f525b22aed75c20e93987d2b4faac36303"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
         }
       ],
       "Provider": "SonyLiv",
