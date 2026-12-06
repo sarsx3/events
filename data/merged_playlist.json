@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:35 PM 06-12-2026",
+    "LastUpdate": "10:36 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -197,6 +197,27 @@
       "Team2Name": "Stuttgart",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2598/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2677/image"
+    },
+    {
+      "EntityId": 20659,
+      "VideoName": "Rennes vs Brest",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 13",
+      "EventStartDate": "2026-12-06 22:15:00",
+      "Description": "Watch Rennes vs Brest live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Brest match will take place on 06-Dec, , at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110923540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110923540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1115,
+      "UrlSlug": "rennes-vs-brest-ligue-one-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 3572,
@@ -810,27 +831,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796565735
-    },
-    {
-      "EntityId": 20658,
-      "VideoName": "Troyes vs OL",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 13",
-      "EventStartDate": "2026-12-06 20:00:00",
-      "Description": "Watch Troyes vs OL live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Troyes vs OL match will take place on 06-Dec, , at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111155540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796111156540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1115,
-      "UrlSlug": "troyes-vs-ol-ligue-one-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3793,
@@ -4233,6 +4233,22 @@
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M7.png"
     },
     {
+      "EntityId": 20978,
+      "VideoName": "FA Cup Round 2 Review Show",
+      "CategoryName": "FA Cup 2026/27",
+      "StageName": "2nd Round",
+      "EventStartDate": "2026-12-08 05:00:00",
+      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796391024540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796391024540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1329,
+      "UrlSlug": "fa cup round 2 review show-facup-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3639,
       "VideoName": "Alverca vs Moreirense",
       "CategoryName": "Liga Portugal",
@@ -5175,22 +5191,6 @@
       "Team2Name": "FC Cincinnati",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/404108/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/215167/image"
-    },
-    {
-      "EntityId": 20659,
-      "VideoName": "Rennes vs Brest",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 13",
-      "EventStartDate": "2026-12-06 22:15:00",
-      "Description": "Watch Rennes vs Brest live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Brest match will take place on 06-Dec, , at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110923540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110923540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "rennes-vs-brest-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
