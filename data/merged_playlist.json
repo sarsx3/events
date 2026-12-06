@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:02 PM 06-12-2026",
+    "LastUpdate": "12:03 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796576096~acl=/*~id=92788140926168433665166151220375~hmac=57e423d91505243e0c21257c206a5781ba513d7aadaca40a5883c81a3fc8fb56",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796579729~acl=/*~id=91885366946018052317027688495091~hmac=f27a49edf4ecc0ce649ee2847d183b9a892da53f9b7dfc7cb87a8e4bdb9f7893",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796576096~acl=/*~id=92788140926168433665166151220375~hmac=57e423d91505243e0c21257c206a5781ba513d7aadaca40a5883c81a3fc8fb56"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796579729~acl=/*~id=91885366946018052317027688495091~hmac=f27a49edf4ecc0ce649ee2847d183b9a892da53f9b7dfc7cb87a8e4bdb9f7893"
         }
       ],
       "Provider": "SonyLiv",
