@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:59 PM 06-12-2026",
+    "LastUpdate": "09:00 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 19,
+    "LiveCount": 18,
     "UpcomingCount": 230
   },
   "Matches": [
@@ -166,19 +166,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377"
         },
         {
           "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377"
         }
       ],
       "Provider": "SonyLiv",
@@ -935,29 +935,6 @@
           "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 1090558031,
-      "VideoName": "Nedbank Golf Challenge - Day 4",
-      "CategoryName": "Golf",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-06 15:00:44",
-      "Description": "Watch Nedbank Golf Challenge - Day 4 live from Golf. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Golf online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9232,
-      "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796547644
     },
     {
       "EntityId": 3793,
