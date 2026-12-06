@@ -1,15 +1,55 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:19 PM 06-12-2026",
+    "LastUpdate": "05:20 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
-    "UpcomingCount": 249
+    "LiveCount": 7,
+    "UpcomingCount": 247
   },
   "Matches": [
+    {
+      "EntityId": 3579,
+      "VideoName": "Kerala Blasters vs Churchill Brothers",
+      "CategoryName": "Indian Super League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-06 17:30:00",
+      "Description": "Watch Kerala Blasters vs Churchill Brothers — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174598/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9199,
+      "UrlSlug": "indian-super-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Kerala Blasters",
+      "Team2Name": "Churchill Brothers",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/40078/image"
+    },
+    {
+      "EntityId": 3582,
+      "VideoName": "Genoa vs Torino",
+      "CategoryName": "Serie A",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-06 17:30:00",
+      "Description": "Watch Genoa vs Torino — Serie A. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2713/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9359,
+      "UrlSlug": "serie-a",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Genoa",
+      "Team2Name": "Torino",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2713/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2696/image"
+    },
     {
       "EntityId": 3587,
       "VideoName": "Heerenveen vs Cambuur",
@@ -5089,46 +5129,6 @@
       "Team2Name": "Preston",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/6/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/21/image"
-    },
-    {
-      "EntityId": 3579,
-      "VideoName": "Kerala Blasters vs Churchill Brothers",
-      "CategoryName": "Indian Super League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-06 17:30:00",
-      "Description": "Watch Kerala Blasters vs Churchill Brothers — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174598/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9199,
-      "UrlSlug": "indian-super-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Kerala Blasters",
-      "Team2Name": "Churchill Brothers",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/40078/image"
-    },
-    {
-      "EntityId": 3582,
-      "VideoName": "Genoa vs Torino",
-      "CategoryName": "Serie A",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-06 17:30:00",
-      "Description": "Watch Genoa vs Torino — Serie A. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2713/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9359,
-      "UrlSlug": "serie-a",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Genoa",
-      "Team2Name": "Torino",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2713/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2696/image"
     }
   ]
 }
