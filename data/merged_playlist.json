@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:36 AM 07-12-2026",
+    "LastUpdate": "12:37 AM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 14,
+    "LiveCount": 12,
     "UpcomingCount": 215
   },
   "Matches": [
@@ -622,48 +622,6 @@
         {
           "label": "Tapmad",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20972,
-      "VideoName": "Crewe Alexandra vs Plymouth Argyle",
-      "CategoryName": "FA Cup 2026/27",
-      "StageName": "2nd Round",
-      "EventStartDate": "2026-12-06 21:15:00",
-      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388299540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388299540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1329,
-      "UrlSlug": "crewe alexandra-vs-plymouth argyle-facup-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20744,
-      "VideoName": "Athletic vs Real Madrid",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2026-12-06 21:15:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Athletic vs Real Madrid live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367442540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367442540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--athletic-vs-real-madrid-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
         }
       ]
     },
@@ -4025,6 +3983,22 @@
       "sources": []
     },
     {
+      "EntityId": 20587,
+      "VideoName": "Al Hussein (JOR) vs Al Seeb Club (OMA)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 22:00:00",
+      "Description": "Watch Al Hussein vs Al Seeb Club live online on tapmad. The AFC Champions League Two Al Hussein vs Al Seeb Club match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796282717540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796282717540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3635,
       "VideoName": "Al Gharafa vs Al-Nassr",
       "CategoryName": "AFC Champions League Elite",
@@ -4908,22 +4882,6 @@
       "Team2Name": "Parma",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2692/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2690/image"
-    },
-    {
-      "EntityId": 20731,
-      "VideoName": "CT Race 2 - Tamanique - El Salvador",
-      "CategoryName": "World Downhill Skateboarding Championship (WDSC) 2026",
-      "StageName": "Race 2",
-      "EventStartDate": "2026-12-07 01:00:00",
-      "Description": "Watch CT Race 2 - Tamanique - El Salvador the World Downhill Skateboarding Championship 2026 live on tapmad and experience the thrill of the world's premier downhill skateboarding competition. Featuring elite riders, breathtaking speeds, and challenging downhill courses from around the globe, every event delivers nonstop action and adrenaline-fueled competition. From daring overtakes and technical turns to championship-defining runs, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796129012540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796129012540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 465,
-      "UrlSlug": "CT-Race2-Tamanique-El-Salvador-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3616,
