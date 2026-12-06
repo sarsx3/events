@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:49 PM 06-12-2026",
+    "LastUpdate": "05:50 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
-    "UpcomingCount": 247
+    "LiveCount": 8,
+    "UpcomingCount": 246
   },
   "Matches": [
+    {
+      "EntityId": 3566,
+      "VideoName": "Burnley vs Preston",
+      "CategoryName": "Championship",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-06 18:00:00",
+      "Description": "Watch Burnley vs Preston — Championship. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9096,
+      "UrlSlug": "championship",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Burnley",
+      "Team2Name": "Preston",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/6/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/21/image"
+    },
     {
       "EntityId": 3579,
       "VideoName": "Kerala Blasters vs Churchill Brothers",
@@ -5223,26 +5243,6 @@
       "UrlSlug": "salisbury-vs-blackpool-facup-live-match",
       "stream_url": "",
       "sources": []
-    },
-    {
-      "EntityId": 3566,
-      "VideoName": "Burnley vs Preston",
-      "CategoryName": "Championship",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-06 18:00:00",
-      "Description": "Watch Burnley vs Preston — Championship. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9096,
-      "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Burnley",
-      "Team2Name": "Preston",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/6/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/21/image"
     }
   ]
 }
