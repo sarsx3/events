@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:18 AM 07-12-2026",
+    "LastUpdate": "02:19 AM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 11,
+    "LiveCount": 9,
     "UpcomingCount": 210
   },
   "Matches": [
@@ -465,48 +465,6 @@
       "Team2Name": "Guimarães",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/4500/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3009/image"
-    },
-    {
-      "EntityId": 20973,
-      "VideoName": "Plymouth Parkway vs Barnet",
-      "CategoryName": "FA Cup 2026/27",
-      "StageName": "2nd Round",
-      "EventStartDate": "2026-12-06 23:30:00",
-      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388405540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388405540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1329,
-      "UrlSlug": "plymouth parkway-vs-barnet-facup-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20750,
-      "VideoName": "Getafe vs Valencia",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2026-12-06 23:30:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Getafe vs Valencia live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367591540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367591540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--getafe-vs-valencia-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3793,
@@ -3769,22 +3727,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/263/image"
     },
     {
-      "EntityId": 20509,
-      "VideoName": "Al Ahli Saudi FC (KSA) vs Shabab Al Ahli (UAE)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 00:15:00",
-      "Description": "Watch Al Ahli Saudi FC vs Shabab Al Ahli live online on tapmad. The AFC Champions League Elite Al Ahli Saudi FC vs Shabab Al Ahli match is scheduled to take place on 09-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284560540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284560540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Ahli Saudi FC vs Shabab Al Ahli",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3653,
       "VideoName": "Al Ahli vs Shabab Al Ahly",
       "CategoryName": "AFC Champions League Elite",
@@ -4664,6 +4606,22 @@
       "Team2Name": "Viseu",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/49531/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3022/image"
+    },
+    {
+      "EntityId": 20750,
+      "VideoName": "Getafe vs Valencia",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2026-12-06 23:30:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Getafe vs Valencia live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367591540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367591540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--getafe-vs-valencia-live",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
