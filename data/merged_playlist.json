@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:59 PM 06-12-2026",
+    "LastUpdate": "07:00 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -686,19 +686,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796601533~acl=/*~id=96610067916192286549827527658815~hmac=26d18c5075a61f71960858578a7032d4d4c5672eaf80fed15fa2445921b8811f",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796605170~acl=/*~id=57909884599225113622963083183078~hmac=157922a682bd95127e6d3e1ad01df40ee0505fc121d88f6c580b7a78763683de",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796601533~acl=/*~id=96610067916192286549827527658815~hmac=26d18c5075a61f71960858578a7032d4d4c5672eaf80fed15fa2445921b8811f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796605170~acl=/*~id=57909884599225113622963083183078~hmac=157922a682bd95127e6d3e1ad01df40ee0505fc121d88f6c580b7a78763683de"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796601533~acl=/*~id=96610067916192286549827527658815~hmac=26d18c5075a61f71960858578a7032d4d4c5672eaf80fed15fa2445921b8811f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796605170~acl=/*~id=57909884599225113622963083183078~hmac=157922a682bd95127e6d3e1ad01df40ee0505fc121d88f6c580b7a78763683de"
         },
         {
           "label": "Malayalam",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796601533~acl=/*~id=96610067916192286549827527658815~hmac=26d18c5075a61f71960858578a7032d4d4c5672eaf80fed15fa2445921b8811f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796605170~acl=/*~id=57909884599225113622963083183078~hmac=157922a682bd95127e6d3e1ad01df40ee0505fc121d88f6c580b7a78763683de"
         }
       ],
       "Provider": "SonyLiv",
@@ -773,11 +773,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796601533~acl=/*~id=96610067916192286549827527658815~hmac=26d18c5075a61f71960858578a7032d4d4c5672eaf80fed15fa2445921b8811f",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796605170~acl=/*~id=57909884599225113622963083183078~hmac=157922a682bd95127e6d3e1ad01df40ee0505fc121d88f6c580b7a78763683de",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796601533~acl=/*~id=96610067916192286549827527658815~hmac=26d18c5075a61f71960858578a7032d4d4c5672eaf80fed15fa2445921b8811f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796605170~acl=/*~id=57909884599225113622963083183078~hmac=157922a682bd95127e6d3e1ad01df40ee0505fc121d88f6c580b7a78763683de"
         }
       ],
       "Provider": "SonyLiv",
