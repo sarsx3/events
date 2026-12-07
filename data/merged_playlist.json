@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:49 PM 07-12-2026",
+    "LastUpdate": "10:50 PM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 9,
-    "UpcomingCount": 272
+    "LiveCount": 10,
+    "UpcomingCount": 271
   },
   "Matches": [
+    {
+      "EntityId": 3627,
+      "VideoName": "Kasimpasa vs Goztepe",
+      "CategoryName": "Super Lig",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-07 23:00:00",
+      "Description": "Watch Kasimpasa vs Goztepe — Super Lig. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6063/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9721,
+      "UrlSlug": "super-lig",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Kasimpasa",
+      "Team2Name": "Goztepe",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3054/image"
+    },
     {
       "EntityId": 20484,
       "VideoName": "Al Wasl FC (UAE) vs Al Ittihad Club (KSA)",
@@ -5850,26 +5870,6 @@
       "Team2Name": "Las Palmas",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2850/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6577/image"
-    },
-    {
-      "EntityId": 3627,
-      "VideoName": "Kasimpasa vs Goztepe",
-      "CategoryName": "Super Lig",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-07 23:00:00",
-      "Description": "Watch Kasimpasa vs Goztepe — Super Lig. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6063/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9721,
-      "UrlSlug": "super-lig",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Kasimpasa",
-      "Team2Name": "Goztepe",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3054/image"
     }
   ]
 }
