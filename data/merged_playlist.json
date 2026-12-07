@@ -6,31 +6,10 @@
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 9,
     "UpcomingCount": 265
   },
   "Matches": [
-    {
-      "EntityId": 20745,
-      "VideoName": "Sevilla vs Malaga",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2026-12-08 02:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Sevilla vs Malaga live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367840540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367840540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--sevilla-vs-malaga-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 3638,
       "VideoName": "Fiorentina vs Cagliari",
@@ -141,18 +120,18 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2719/image"
     },
     {
-      "EntityId": 20974,
-      "VideoName": "Guiseley vs Notts County",
+      "EntityId": 20977,
+      "VideoName": "FA Cup Round 3 Draw Show",
       "CategoryName": "FA Cup 2026/27",
       "StageName": "2nd Round",
-      "EventStartDate": "2026-12-08 01:30:00",
+      "EventStartDate": "2026-12-08 00:35:00",
       "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390488540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390488540x302.jpg",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390835540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390835540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
       "CategoryId": 1329,
-      "UrlSlug": "guiseley-vs-notts county-facup-live-match",
+      "UrlSlug": "fa cup round 3 draw show-facup-live-match",
       "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
       "sources": [
         {
@@ -5101,38 +5080,6 @@
       "sources": []
     },
     {
-      "EntityId": 21072,
-      "VideoName": "Aston Villa vs Paris Saint-Germain",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 02:00:00",
-      "Description": "Watch Aston Villa vs Paris Saint-Germain live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Aston Villa vs Paris Saint-Germain match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630579540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630579540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 826,
-      "UrlSlug": "aston villa-vs-paris saint-germain-ucl-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21071,
-      "VideoName": "Bayern Munchen vs Slavia Praha",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 02:00:00",
-      "Description": "Watch Bayern Munchen vs Slavia Praha live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Bayern Munchen vs Slavia Praha match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630313540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630313540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 826,
-      "UrlSlug": "bayern munchen-vs-slavia praha-ucl-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3644,
       "VideoName": "Bayern vs SK Slavia Praha",
       "CategoryName": "UEFA Champions League",
@@ -5746,6 +5693,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3014/image"
     },
     {
+      "EntityId": 20745,
+      "VideoName": "Sevilla vs Malaga",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2026-12-08 02:00:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Sevilla vs Malaga live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367840540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367840540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--sevilla-vs-malaga-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3640,
       "VideoName": "Sevilla vs Malaga",
       "CategoryName": "LaLiga",
@@ -5853,6 +5816,22 @@
       "Team2Name": "Malaga",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2833/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2830/image"
+    },
+    {
+      "EntityId": 20974,
+      "VideoName": "Guiseley vs Notts County",
+      "CategoryName": "FA Cup 2026/27",
+      "StageName": "2nd Round",
+      "EventStartDate": "2026-12-08 01:30:00",
+      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390488540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390488540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1329,
+      "UrlSlug": "guiseley-vs-notts county-facup-live-match",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
