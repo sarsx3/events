@@ -1,15 +1,36 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:46 AM 08-12-2026",
+    "LastUpdate": "12:47 AM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
+    "LiveCount": 11,
     "UpcomingCount": 266
   },
   "Matches": [
+    {
+      "EntityId": 20977,
+      "VideoName": "FA Cup Round 3 Draw Show",
+      "CategoryName": "FA Cup 2026/27",
+      "StageName": "2nd Round",
+      "EventStartDate": "2026-12-08 00:35:00",
+      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390835540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390835540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1329,
+      "UrlSlug": "fa cup round 3 draw show-facup-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 20499,
       "VideoName": "Al Hilal SFC (KSA) vs Al Ain FC (UAE)",
@@ -479,48 +500,6 @@
       "Team2Name": "Goztepe",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3054/image"
-    },
-    {
-      "EntityId": 20484,
-      "VideoName": "Al Wasl FC (UAE) vs Al Ittihad Club (KSA)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-07 22:00:00",
-      "Description": "Watch Al Wasl FC vs Al Ittihad Club live online on tapmad. The AFC Champions League Elite Al Wasl FC vs Al Ittihad Club match is scheduled to take place on 07-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796198386540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198386540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Wasl FC vs Al Ittihad Club",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20479,
-      "VideoName": "Al Qadsiah Club (KSA) vs Al Shamal SC (QAT)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-07 22:00:00",
-      "Description": "Watch Al Qadsiah Club vs Al Shamal SC live online on tapmad. The AFC Champions League Elite Al Qadsiah Club vs Al Shamal SC match is scheduled to take place on 07-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796197963540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796197963540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Qadsiah Club vs Al Shamal SC",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3628,
@@ -5175,6 +5154,22 @@
       "sources": []
     },
     {
+      "EntityId": 21073,
+      "VideoName": "Roma vs Sporting CP",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 02:00:00",
+      "Description": "Watch Roma vs Sporting CP live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Roma vs Sporting CP match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630710540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630710540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "roma-vs-sporting cp-ucl-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3644,
       "VideoName": "Bayern vs SK Slavia Praha",
       "CategoryName": "UEFA Champions League",
@@ -5831,22 +5826,6 @@
       "Status": "Upcoming",
       "CategoryId": 1329,
       "UrlSlug": "guiseley-vs-notts county-facup-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20977,
-      "VideoName": "FA Cup Round 3 Draw Show",
-      "CategoryName": "FA Cup 2026/27",
-      "StageName": "2nd Round",
-      "EventStartDate": "2026-12-08 00:35:00",
-      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390835540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390835540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1329,
-      "UrlSlug": "fa cup round 3 draw show-facup-live-match",
       "stream_url": "",
       "sources": []
     }
