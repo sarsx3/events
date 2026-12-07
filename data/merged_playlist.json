@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:45 PM 07-12-2026",
+    "LastUpdate": "10:46 PM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 9,
     "UpcomingCount": 272
   },
   "Matches": [
@@ -422,27 +422,6 @@
       "Team2Name": "MI Emirates",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M5.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
-    },
-    {
-      "EntityId": 20474,
-      "VideoName": "Pakhtakor (UZB) vs Tractor FC (IRN)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-07 19:45:00",
-      "Description": "Watch Pakhtakor vs Tractor FC live online on tapmad. The AFC Champions League Elite Pakhtakor vs Tractor FC match is scheduled to take place on 07-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796196768540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796196768540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Pakhtakor vs Tractor FC",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3628,
