@@ -1,54 +1,33 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:46 AM 08-12-2026",
+    "LastUpdate": "04:47 AM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 1,
     "UpcomingCount": 263
   },
   "Matches": [
     {
-      "EntityId": 20745,
-      "VideoName": "Sevilla vs Malaga",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2026-12-08 02:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Sevilla vs Malaga live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367840540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367840540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--sevilla-vs-malaga-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20974,
-      "VideoName": "Guiseley vs Notts County",
+      "EntityId": 20978,
+      "VideoName": "FA Cup Round 2 Review Show",
       "CategoryName": "FA Cup 2026/27",
       "StageName": "2nd Round",
-      "EventStartDate": "2026-12-08 01:30:00",
+      "EventStartDate": "2026-12-08 05:00:00",
       "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390488540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390488540x302.jpg",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796391024540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796391024540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
       "CategoryId": 1329,
-      "UrlSlug": "guiseley-vs-notts county-facup-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+      "UrlSlug": "fa cup round 2 review show-facup-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
       "sources": [
         {
           "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         }
       ]
     },
@@ -4558,6 +4537,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/174594/image"
     },
     {
+      "EntityId": 20711,
+      "VideoName": "Australia vs New Zealand",
+      "CategoryName": "New Zealand Tour of Australia 2026/27",
+      "StageName": "1st Test",
+      "EventStartDate": "2026-12-09 08:20:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1404,
+      "UrlSlug": "aus-vs-nz-1st-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3671,
       "VideoName": "Australia vs New Zealand",
       "CategoryName": "Test",
@@ -5238,22 +5233,6 @@
       "Status": "Upcoming",
       "CategoryId": 1420,
       "UrlSlug": "afc-u20-asian-cup-china-2027-draw-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20978,
-      "VideoName": "FA Cup Round 2 Review Show",
-      "CategoryName": "FA Cup 2026/27",
-      "StageName": "2nd Round",
-      "EventStartDate": "2026-12-08 05:00:00",
-      "Description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796391024540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796391024540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1329,
-      "UrlSlug": "fa cup round 2 review show-facup-live-match",
       "stream_url": "",
       "sources": []
     }
