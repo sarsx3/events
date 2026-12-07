@@ -1,15 +1,64 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:19 PM 07-12-2026",
+    "LastUpdate": "08:20 PM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
-    "UpcomingCount": 278
+    "LiveCount": 7,
+    "UpcomingCount": 277
   },
   "Matches": [
+    {
+      "EntityId": 3629,
+      "VideoName": "Gulf Giants vs MI Emirates",
+      "CategoryName": "ILT20 2026",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-07 20:30:00",
+      "Description": "Watch Gulf Giants vs MI Emirates — ILT20 2026. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://cricketvectors.akamaized.net/Teams/M5.png",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9152,
+      "UrlSlug": "ilt20-2026",
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "TNT SPORTS - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "UNITE8 HIN HD",
+          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Gulf Giants",
+      "Team2Name": "MI Emirates",
+      "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M5.png",
+      "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
+    },
     {
       "EntityId": 3817,
       "VideoName": "Italy U17 vs Brazil U17",
@@ -5878,55 +5927,6 @@
       "Team2Name": "Senegal U17",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/4831/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/4739/image"
-    },
-    {
-      "EntityId": 3629,
-      "VideoName": "Gulf Giants vs MI Emirates",
-      "CategoryName": "ILT20 2026",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-07 20:30:00",
-      "Description": "Watch Gulf Giants vs MI Emirates — ILT20 2026. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://cricketvectors.akamaized.net/Teams/M5.png",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9152,
-      "UrlSlug": "ilt20-2026",
-      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
-      "sources": [
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "TNT SPORTS - aq",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "UNITE8 HIN HD",
-          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Gulf Giants",
-      "Team2Name": "MI Emirates",
-      "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M5.png",
-      "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
     }
   ]
 }
