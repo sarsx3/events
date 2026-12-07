@@ -1,15 +1,57 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:45 PM 07-12-2026",
+    "LastUpdate": "11:46 PM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
+    "LiveCount": 14,
     "UpcomingCount": 269
   },
   "Matches": [
+    {
+      "EntityId": 20494,
+      "VideoName": "Al Sadd SC (QAT) vs Air Force SC (IRQ)",
+      "CategoryName": "AFC Champions League Elite 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 00:15:00",
+      "Description": "Watch Al Sadd SC vs Air Force SC live online on tapmad. The AFC Champions League Elite Al Sadd SC vs Air Force SC match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796200991540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796200991540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 828,
+      "UrlSlug": "afc-champions-league-elite-Al Sadd SC vs Air Force SC",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20489,
+      "VideoName": "Esteghlal FC (IRN) vs PFC Neftchi (UZB)",
+      "CategoryName": "AFC Champions League Elite 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 00:15:00",
+      "Description": "Watch Esteghlal FC vs PFC Neftchi live online on tapmad. The AFC Champions League Elite Esteghlal FC vs PFC Neftchi match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796198768540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198768540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 828,
+      "UrlSlug": "afc-champions-league-elite-Esteghlal FC vs PFC Neftchi",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3619,
       "VideoName": "Venezia vs Sassuolo",
@@ -5227,6 +5269,54 @@
       "sources": []
     },
     {
+      "EntityId": 21076,
+      "VideoName": "AEK Athens vs Galatasaray",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 02:00:00",
+      "Description": "Watch AEK Athens vs Galatasaray live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The AEK Athens vs Galatasaray match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633398540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633398540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "aek athens-vs-galatasaray-ucl-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21075,
+      "VideoName": "Barcelona vs Manchester City",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 02:00:00",
+      "Description": "Watch Barcelona vs Manchester City live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Barcelona vs Manchester City match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630993540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630993540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "barcelona-vs-manchester city-ucl-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21074,
+      "VideoName": "Manchester United vs RB Leipzig",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 02:00:00",
+      "Description": "Watch Manchester United vs RB Leipzig live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Manchester United vs RB Leipzig match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630863540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630863540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "manchester united-vs-rb leipzig-ucl-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3644,
       "VideoName": "Bayern vs SK Slavia Praha",
       "CategoryName": "UEFA Champions League",
@@ -5899,54 +5989,6 @@
       "Status": "Upcoming",
       "CategoryId": 1329,
       "UrlSlug": "fa cup round 3 draw show-facup-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20499,
-      "VideoName": "Al Hilal SFC (KSA) vs Al Ain FC (UAE)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 00:15:00",
-      "Description": "Watch Al Hilal SFC vs Al Ain FC live online on tapmad. The AFC Champions League Elite Al Hilal SFC vs Al Ain FC match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796201311540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796201311540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Hilal SFC vs Al Ain FC",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20494,
-      "VideoName": "Al Sadd SC (QAT) vs Air Force SC (IRQ)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 00:15:00",
-      "Description": "Watch Al Sadd SC vs Air Force SC live online on tapmad. The AFC Champions League Elite Al Sadd SC vs Air Force SC match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796200991540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796200991540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Sadd SC vs Air Force SC",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20489,
-      "VideoName": "Esteghlal FC (IRN) vs PFC Neftchi (UZB)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 00:15:00",
-      "Description": "Watch Esteghlal FC vs PFC Neftchi live online on tapmad. The AFC Champions League Elite Esteghlal FC vs PFC Neftchi match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796198768540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198768540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Esteghlal FC vs PFC Neftchi",
       "stream_url": "",
       "sources": []
     },
