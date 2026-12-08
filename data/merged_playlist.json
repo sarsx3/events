@@ -1,15 +1,82 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:00 AM 09-12-2026",
+    "LastUpdate": "12:01 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
+    "LiveCount": 14,
     "UpcomingCount": 307
   },
   "Matches": [
+    {
+      "EntityId": 20509,
+      "VideoName": "Al Ahli Saudi FC (KSA) vs Shabab Al Ahli (UAE)",
+      "CategoryName": "AFC Champions League Elite 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 00:15:00",
+      "Description": "Watch Al Ahli Saudi FC vs Shabab Al Ahli live online on tapmad. The AFC Champions League Elite Al Ahli Saudi FC vs Shabab Al Ahli match is scheduled to take place on 09-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284560540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284560540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 828,
+      "UrlSlug": "afc-champions-league-elite-Al Ahli Saudi FC vs Shabab Al Ahli",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 1090558090,
+      "VideoName": "Villarreal CF vs Sabah FC",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-09 00:01:14",
+      "Description": "Watch Villarreal CF vs Sabah FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796752874
+    },
+    {
+      "EntityId": 1090558089,
+      "VideoName": "Viking FK vs Feyenoord",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-09 00:01:14",
+      "Description": "Watch Viking FK vs Feyenoord live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796752874
+    },
     {
       "EntityId": 21070,
       "VideoName": "Viking vs Feyenoord",
@@ -581,29 +648,6 @@
       "Team2Name": "East Bengal",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/61532/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/40655/image"
-    },
-    {
-      "EntityId": 1090558051,
-      "VideoName": "Bayern Munich vs SK Slavia Praha",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-08 21:03:17",
-      "Description": "Watch Bayern Munich vs SK Slavia Praha live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796791673~acl=/*~id=66144827922189787371357302193734~hmac=c881ca8e6d40988525f8591d99c4bb001a2e95763f7979d59348e76b592b95b0",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796791673~acl=/*~id=66144827922189787371357302193734~hmac=c881ca8e6d40988525f8591d99c4bb001a2e95763f7979d59348e76b592b95b0"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796742197
     },
     {
       "EntityId": 3643,
@@ -5938,6 +5982,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/58/image"
     },
     {
+      "EntityId": 21079,
+      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 23:45:00",
+      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Slovan Bratislava vs Shakhtar Donetsk match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3651,
       "VideoName": "Slovan Bratislava vs Shakhtar",
       "CategoryName": "UEFA Champions League",
@@ -6720,22 +6780,6 @@
       "Team2Name": "Norwich",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/46/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/263/image"
-    },
-    {
-      "EntityId": 20509,
-      "VideoName": "Al Ahli Saudi FC (KSA) vs Shabab Al Ahli (UAE)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 00:15:00",
-      "Description": "Watch Al Ahli Saudi FC vs Shabab Al Ahli live online on tapmad. The AFC Champions League Elite Al Ahli Saudi FC vs Shabab Al Ahli match is scheduled to take place on 09-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284560540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284560540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Ahli Saudi FC vs Shabab Al Ahli",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3653,
