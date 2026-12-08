@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:28 AM 09-12-2026",
+    "LastUpdate": "12:29 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -6585,17 +6585,8 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=105237fab9dbe12e8072915a64b7415d&wsABSTime=1796793963",
-      "sources": [
-        {
-          "label": "hd quality",
-          "url": "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=105237fab9dbe12e8072915a64b7415d&wsABSTime=1796793963",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
+      "stream_url": "",
+      "sources": [],
       "Team1Name": "Wrexham",
       "Team2Name": "Charlton",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/64/image",
@@ -6614,17 +6605,8 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel32.flv?wsSecret=1d76ccc0231c53673258684e8a5ead0e&wsABSTime=1796793932",
-      "sources": [
-        {
-          "label": "hd quality",
-          "url": "https://live1.quickscoreboardz.com/live/channel32.flv?wsSecret=1d76ccc0231c53673258684e8a5ead0e&wsABSTime=1796793932",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel32/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
+      "stream_url": "",
+      "sources": [],
       "Team1Name": "Swansea",
       "Team2Name": "Bolton",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/74/image",
