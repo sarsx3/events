@@ -1,15 +1,57 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:16 PM 08-12-2026",
+    "LastUpdate": "11:17 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 10,
     "UpcomingCount": 309
   },
   "Matches": [
+    {
+      "EntityId": 21070,
+      "VideoName": "Viking vs Feyenoord",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 23:45:00",
+      "Description": "Watch Viking vs Feyenoord live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Viking vs Feyenoord match will take place on 08-Dec, Tuesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629964540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629964540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 826,
+      "UrlSlug": "viking-vs-feyenoord-ucl-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21069,
+      "VideoName": "Villarreal vs Sabah",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 23:45:00",
+      "Description": "Watch Villarreal vs Sabah live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Villarreal vs Sabah match will take place on 08-Dec, Tuesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629834540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629834540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 826,
+      "UrlSlug": "villarreal-vs-sabah-ucl-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 20592,
       "VideoName": "Al Shorta (IRQ) vs East Bengal FC (IND)",
