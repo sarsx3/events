@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:52 PM 08-12-2026",
+    "LastUpdate": "10:53 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -3717,6 +3717,26 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2688/image"
     },
     {
+      "EntityId": 3800,
+      "VideoName": "Levante vs Alaves",
+      "CategoryName": "LaLiga",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 19:00:00",
+      "Description": "Watch Levante vs Alaves — LaLiga. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2849/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9723,
+      "UrlSlug": "laliga",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Levante",
+      "Team2Name": "Alaves",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2849/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2885/image"
+    },
+    {
       "EntityId": 3804,
       "VideoName": "Leganés vs AD Ceuta",
       "CategoryName": "LaLiga 2",
@@ -3755,26 +3775,6 @@
       "Team2Name": "Samsunspor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/6362/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3053/image"
-    },
-    {
-      "EntityId": 3800,
-      "VideoName": "Levante vs Alaves",
-      "CategoryName": "LaLiga",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 19:00:00",
-      "Description": "Watch Levante vs Alaves — LaLiga. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2849/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9723,
-      "UrlSlug": "laliga",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Levante",
-      "Team2Name": "Alaves",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2849/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2885/image"
     },
     {
       "EntityId": 3796,
