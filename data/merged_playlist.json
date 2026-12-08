@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:01 PM 08-12-2026",
+    "LastUpdate": "11:02 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -319,11 +319,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796788636~acl=/*~id=70563011266178952510926554866192~hmac=d99bc679e1d58bcfd591f2b8bdbcf0b8adbc50fb544ce5d726654ab8eeb1685c",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796791673~acl=/*~id=66144827922189787371357302193734~hmac=c881ca8e6d40988525f8591d99c4bb001a2e95763f7979d59348e76b592b95b0",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796788636~acl=/*~id=70563011266178952510926554866192~hmac=d99bc679e1d58bcfd591f2b8bdbcf0b8adbc50fb544ce5d726654ab8eeb1685c"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796791673~acl=/*~id=66144827922189787371357302193734~hmac=c881ca8e6d40988525f8591d99c4bb001a2e95763f7979d59348e76b592b95b0"
         }
       ],
       "Provider": "SonyLiv",
@@ -5754,6 +5754,38 @@
       "sources": []
     },
     {
+      "EntityId": 20612,
+      "VideoName": "Al Wahda FC (UAE) vs PFC Nasaf (UZB)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Wahda FC vs PFC Nasaf live online on tapmad. The AFC Champions League Two Al Wahda FC vs PFC Nasaf match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380797540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380797540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20607,
+      "VideoName": "Al Khaldiya SC (BHR) vs Kuwait SC (KUW)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Khaldiya SC vs Kuwait SC live online on tapmad. The AFC Champions League Two Al Khaldiya SC vs Kuwait SC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380453540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380453540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3656,
       "VideoName": "Al-Wahda vs Nasaf Qarshi",
       "CategoryName": "AFC Champions League Two",
@@ -6448,38 +6480,6 @@
       "Team2Name": "Shabab Al Ahly",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/264111/image"
-    },
-    {
-      "EntityId": 21070,
-      "VideoName": "Viking vs Feyenoord",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 23:45:00",
-      "Description": "Watch Viking vs Feyenoord live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Viking vs Feyenoord match will take place on 08-Dec, Tuesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629964540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629964540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 826,
-      "UrlSlug": "viking-vs-feyenoord-ucl-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21069,
-      "VideoName": "Villarreal vs Sabah",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 23:45:00",
-      "Description": "Watch Villarreal vs Sabah live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Villarreal vs Sabah match will take place on 08-Dec, Tuesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629834540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629834540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 826,
-      "UrlSlug": "villarreal-vs-sabah-ucl-live-match",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3630,
