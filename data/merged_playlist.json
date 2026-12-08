@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:59 AM 09-12-2026",
+    "LastUpdate": "01:00 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
+    "LiveCount": 11,
     "UpcomingCount": 306
   },
   "Matches": [
@@ -118,11 +118,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796799553~acl=/*~id=19960128386437301933102239264863~hmac=30655efa964827d8b0fe04a4c49836eb44701bbd3c3d34f4e949a22e04143ce1",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796799553~acl=/*~id=19960128386437301933102239264863~hmac=30655efa964827d8b0fe04a4c49836eb44701bbd3c3d34f4e949a22e04143ce1"
         }
       ],
       "Provider": "SonyLiv",
@@ -141,11 +141,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796799553~acl=/*~id=19960128386437301933102239264863~hmac=30655efa964827d8b0fe04a4c49836eb44701bbd3c3d34f4e949a22e04143ce1",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796795295~acl=/*~id=92256578541890897063168768616017~hmac=382b719e4a154a733651d0e369894484fb99d860f64a33e8d038522f79f99d18"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796799553~acl=/*~id=19960128386437301933102239264863~hmac=30655efa964827d8b0fe04a4c49836eb44701bbd3c3d34f4e949a22e04143ce1"
         }
       ],
       "Provider": "SonyLiv",
@@ -559,73 +559,6 @@
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 3643,
-      "VideoName": "Dubai Capitals vs Sharjah Warriorz",
-      "CategoryName": "ILT20 2026",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-08 20:30:00",
-      "Description": "Watch Dubai Capitals vs Sharjah Warriorz — ILT20 2026. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://cricketvectors.akamaized.net/Teams/M4.png",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9152,
-      "UrlSlug": "ilt20-2026",
-      "stream_url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8",
-      "sources": [
-        {
-          "label": "Server 1",
-          "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
-        },
-        {
-          "label": "TNT SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "fancode - Aq",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "UNITE8 HIN HD",
-          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd?|drmScheme=clearkey&drmLicense=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd?|drmScheme=clearkey&drmLicense=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "T SPORTS HD",
-          "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Dubai Capitals",
-      "Team2Name": "Sharjah Warriorz",
-      "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M4.png",
-      "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M7.png"
     },
     {
       "EntityId": 3934,
@@ -6273,8 +6206,16 @@
       "Status": "Upcoming",
       "CategoryId": 9267,
       "UrlSlug": "icc-test-championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+      "sources": [
+        {
+          "label": "TNT SPORTS - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Australia",
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -7067,8 +7008,32 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+      "sources": [
+        {
+          "label": "Bein Sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel23.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796754561-0-0-9794f0d768b1afc33067d1649f605e41",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "West Ham",
       "Team2Name": "Middlesbrough",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/37/image",
@@ -7087,8 +7052,25 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796754204-0-0-c58b55afbe9d1df3640937c63d395c49",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Birmingham",
       "Team2Name": "Watford",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/9/image",
