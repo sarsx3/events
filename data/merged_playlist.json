@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:46 AM 09-12-2026",
+    "LastUpdate": "01:47 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -6542,6 +6542,20 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc.mpd?|drmScheme=clearkey&drmLicense=166bae0ddb1cf5f666595af3aa7513b1:02a006b7a4976e518b4dc349eb1bcea2",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc.mpd?|drmScheme=clearkey&drmLicense=166bae0ddb1cf5f666595af3aa7513b1:02a006b7a4976e518b4dc349eb1bcea2",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Bayern",
@@ -6683,6 +6697,27 @@
         {
           "label": "Server - 15",
           "url": "https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1796735530-0-0-1a5e3808db7cc050e1efa6f23ca2e06f",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd?|drmScheme=clearkey&drmLicense=ca3a121090d4b004d2494c9ad87ea4e3:eb4741a956587355b82e16d0868a7ce3",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd?|drmScheme=clearkey&drmLicense=ca3a121090d4b004d2494c9ad87ea4e3:eb4741a956587355b82e16d0868a7ce3",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "PARAMOUNT+ FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd?|drmScheme=clearkey&drmLicense=50940476b5f7f79abd26136265bcbe77:e211fb6c1ed269e8740b4ea93b8d2cbb",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
