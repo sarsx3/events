@@ -1,75 +1,33 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:04 PM 08-12-2026",
+    "LastUpdate": "05:05 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 1,
     "UpcomingCount": 313
   },
   "Matches": [
     {
-      "EntityId": 20384,
-      "VideoName": "Chattogram City FC Fortis FC Ltd.",
-      "CategoryName": "Federation Cup 2026/27",
-      "StageName": "MATCHDAY 7",
-      "EventStartDate": "2026-12-08 14:30:00",
-      "Description": "Watch Chattogram City FC vs  Fortis FC Ltd. in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Chattogram City FC vs  Fortis FC Ltd. match will take place on 08-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796711786540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796711786540x302.jpg",
+      "EntityId": 20632,
+      "VideoName": "Draw",
+      "CategoryName": "AFC U20 Asian Cup China 2027",
+      "StageName": "Draw",
+      "EventStartDate": "2026-12-08 17:00:00",
+      "Description": "The AFC U20 Asian Cup China 2027 Draw will determine the group-stage matchups and tournament path for Asia's top U20 national teams. Discover which teams will be placed together, explore the groups, and see the potential matchups as young football talents prepare to compete for the continental title. Watch the AFC U20 Asian Cup China 2027 Draw live on tapmad via app, web, or Smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796115758540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796115758540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
-      "CategoryId": 1106,
-      "UrlSlug": "federation-cup-football-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+      "CategoryId": 1420,
+      "UrlSlug": "afc-u20-asian-cup-china-2027-draw-live",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
       "sources": [
         {
           "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20383,
-      "VideoName": "Brothers Union Ltd Abahani Ltd. Dhaka",
-      "CategoryName": "Federation Cup 2026/27",
-      "StageName": "MATCHDAY 7",
-      "EventStartDate": "2026-12-08 14:30:00",
-      "Description": "Watch Brothers Union Ltd vs  Abahani Ltd. Dhaka in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Brothers Union Ltd vs  Abahani Ltd. Dhaka match will take place on 08-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796711623540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796711623540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1106,
-      "UrlSlug": "federation-cup-football-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20382,
-      "VideoName": "Fakirerpool Young Mens Club Rahamatgonj MFS",
-      "CategoryName": "Federation Cup 2026/27",
-      "StageName": "MATCHDAY 7",
-      "EventStartDate": "2026-12-08 14:30:00",
-      "Description": "Watch Fakirerpool Young Mens Club vs  Rahamatgonj MFS in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Fakirerpool Young Mens Club vs  Rahamatgonj MFS match will take place on 08-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796711522540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796711522540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1106,
-      "UrlSlug": "federation-cup-football-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         }
       ]
     },
@@ -5519,6 +5477,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/118670/image"
     },
     {
+      "EntityId": 20602,
+      "VideoName": "FC Arkadag (TKM) vs Al Jazira Club (UAE)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 19:45:00",
+      "Description": "Watch FC Arkadag vs Al Jazira Club live online on tapmad. The AFC Champions League Two FC Arkadag vs Al Jazira Club match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379707540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379707540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3654,
       "VideoName": "Arkadag vs Jazira Abu Dhabi",
       "CategoryName": "AFC Champions League Two",
@@ -6266,22 +6240,6 @@
       "Team2Name": "Sharjah Warriorz",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M4.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M7.png"
-    },
-    {
-      "EntityId": 20632,
-      "VideoName": "Draw",
-      "CategoryName": "AFC U20 Asian Cup China 2027",
-      "StageName": "Draw",
-      "EventStartDate": "2026-12-08 17:00:00",
-      "Description": "The AFC U20 Asian Cup China 2027 Draw will determine the group-stage matchups and tournament path for Asia's top U20 national teams. Discover which teams will be placed together, explore the groups, and see the potential matchups as young football talents prepare to compete for the continental title. Watch the AFC U20 Asian Cup China 2027 Draw live on tapmad via app, web, or Smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796115758540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796115758540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1420,
-      "UrlSlug": "afc-u20-asian-cup-china-2027-draw-live",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
