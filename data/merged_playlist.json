@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:36 PM 08-12-2026",
+    "LastUpdate": "05:37 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -5571,16 +5571,16 @@
     {
       "EntityId": 3671,
       "VideoName": "Australia vs New Zealand",
-      "CategoryName": "Test",
+      "CategoryName": "ICC Test Championship",
       "StageName": "Upcoming",
       "EventStartDate": "2026-12-09 08:20:00",
-      "Description": "Watch Australia vs New Zealand — Test. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "Description": "Watch Australia vs New Zealand — ICC Test Championship. Live streaming from Cricket event. Stream via app, web, or smart TV.",
       "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187746/image",
       "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
-      "CategoryId": 9489,
-      "UrlSlug": "test",
+      "CategoryId": 9267,
+      "UrlSlug": "icc-test-championship",
       "stream_url": "",
       "sources": [],
       "Team1Name": "Australia",
