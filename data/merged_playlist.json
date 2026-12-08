@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:35 PM 08-12-2026",
+    "LastUpdate": "11:36 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -233,6 +233,28 @@
           "label": "Server - 9",
           "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=430e33be84b93263ceae06fd42d3c211&txTime=6b184802",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd?|drmScheme=clearkey&drmLicense=7a89a8222d5f825c3fdf9855bfddc5ba:3befc0ea675414fcd748b03cb64e197a",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd?|drmScheme=clearkey&drmLicense=7a89a8222d5f825c3fdf9855bfddc5ba:3befc0ea675414fcd748b03cb64e197a",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "headers": {
+            "Referer": "https://www.tapmad.com/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -3169,46 +3191,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2979/image"
     },
     {
-      "EntityId": 3802,
-      "VideoName": "Malaga vs Barcelona",
-      "CategoryName": "LaLiga",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 23:30:00",
-      "Description": "Watch Malaga vs Barcelona — LaLiga. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2830/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9723,
-      "UrlSlug": "laliga",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Malaga",
-      "Team2Name": "Barcelona",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2830/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2817/image"
-    },
-    {
-      "EntityId": 3806,
-      "VideoName": "Real Oviedo vs Real Sociedad B",
-      "CategoryName": "LaLiga 2",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 23:30:00",
-      "Description": "Watch Real Oviedo vs Real Sociedad B — LaLiga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2851/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9491,
-      "UrlSlug": "laliga-2",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Real Oviedo",
-      "Team2Name": "Real Sociedad B",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2851/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/24360/image"
-    },
-    {
       "EntityId": 3754,
       "VideoName": "Man City vs Chelsea",
       "CategoryName": "Premier League",
@@ -3267,6 +3249,46 @@
       "Team2Name": "Al Shabab",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/34313/image"
+    },
+    {
+      "EntityId": 3802,
+      "VideoName": "Malaga vs Barcelona",
+      "CategoryName": "LaLiga",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 23:30:00",
+      "Description": "Watch Malaga vs Barcelona — LaLiga. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2830/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9723,
+      "UrlSlug": "laliga",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Malaga",
+      "Team2Name": "Barcelona",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2830/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2817/image"
+    },
+    {
+      "EntityId": 3806,
+      "VideoName": "Real Oviedo vs Real Sociedad B",
+      "CategoryName": "LaLiga 2",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 23:30:00",
+      "Description": "Watch Real Oviedo vs Real Sociedad B — LaLiga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2851/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9491,
+      "UrlSlug": "laliga-2",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Real Oviedo",
+      "Team2Name": "Real Sociedad B",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2851/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/24360/image"
     },
     {
       "EntityId": 3791,
@@ -3789,26 +3811,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/71/image"
     },
     {
-      "EntityId": 3815,
-      "VideoName": "Abu Dhabi Knight Riders vs Desert Vipers",
-      "CategoryName": "ILT20 2026",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 20:30:00",
-      "Description": "Watch Abu Dhabi Knight Riders vs Desert Vipers — ILT20 2026. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://cricketvectors.akamaized.net/Teams/M3.png",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9152,
-      "UrlSlug": "ilt20-2026",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Abu Dhabi Knight Riders",
-      "Team2Name": "Desert Vipers",
-      "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M3.png",
-      "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M2.png"
-    },
-    {
       "EntityId": 3780,
       "VideoName": "SC Paderborn vs Elversberg",
       "CategoryName": "Bundesliga",
@@ -3887,6 +3889,26 @@
       "Team2Name": "Augsburg",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2673/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2600/image"
+    },
+    {
+      "EntityId": 3815,
+      "VideoName": "Abu Dhabi Knight Riders vs Desert Vipers",
+      "CategoryName": "ILT20 2026",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 20:30:00",
+      "Description": "Watch Abu Dhabi Knight Riders vs Desert Vipers — ILT20 2026. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://cricketvectors.akamaized.net/Teams/M3.png",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9152,
+      "UrlSlug": "ilt20-2026",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Abu Dhabi Knight Riders",
+      "Team2Name": "Desert Vipers",
+      "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M3.png",
+      "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M2.png"
     },
     {
       "EntityId": 3797,
@@ -4029,26 +4051,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/56021/image"
     },
     {
-      "EntityId": 3814,
-      "VideoName": "South Africa vs Bangladesh",
-      "CategoryName": "T20 International",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 18:30:00",
-      "Description": "Watch South Africa vs Bangladesh — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9267,
-      "UrlSlug": "t20-international",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "South Africa",
-      "Team2Name": "Bangladesh",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
-    },
-    {
       "EntityId": 3756,
       "VideoName": "Stoke City vs West Brom",
       "CategoryName": "Championship",
@@ -4147,6 +4149,26 @@
       "Team2Name": "Reading",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/134/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/28/image"
+    },
+    {
+      "EntityId": 3814,
+      "VideoName": "South Africa vs Bangladesh",
+      "CategoryName": "T20 International",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 18:30:00",
+      "Description": "Watch South Africa vs Bangladesh — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9267,
+      "UrlSlug": "t20-international",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "South Africa",
+      "Team2Name": "Bangladesh",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     },
     {
       "EntityId": 3785,
@@ -4409,26 +4431,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2801/image"
     },
     {
-      "EntityId": 3803,
-      "VideoName": "Almeria vs Albacete",
-      "CategoryName": "LaLiga 2",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 01:30:00",
-      "Description": "Watch Almeria vs Albacete — LaLiga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2858/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9491,
-      "UrlSlug": "laliga-2",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Almeria",
-      "Team2Name": "Albacete",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2858/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2848/image"
-    },
-    {
       "EntityId": 3779,
       "VideoName": "Hamburger SV vs Schalke 04",
       "CategoryName": "Bundesliga",
@@ -4447,6 +4449,26 @@
       "Team2Name": "Schalke 04",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2676/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2530/image"
+    },
+    {
+      "EntityId": 3803,
+      "VideoName": "Almeria vs Albacete",
+      "CategoryName": "LaLiga 2",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 01:30:00",
+      "Description": "Watch Almeria vs Albacete — LaLiga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2858/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9491,
+      "UrlSlug": "laliga-2",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Almeria",
+      "Team2Name": "Albacete",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2858/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2848/image"
     },
     {
       "EntityId": 3741,
