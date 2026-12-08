@@ -1,15 +1,78 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:02 PM 08-12-2026",
+    "LastUpdate": "10:03 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 8,
     "UpcomingCount": 309
   },
   "Matches": [
+    {
+      "EntityId": 20592,
+      "VideoName": "Al Shorta (IRQ) vs East Bengal FC (IND)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 22:00:00",
+      "Description": "Watch Al Shorta vs East Bengal FC live online on tapmad. The AFC Champions League Two Al Shorta vs East Bengal FC match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796283012540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796283012540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20587,
+      "VideoName": "Al Hussein (JOR) vs Al Seeb Club (OMA)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 22:00:00",
+      "Description": "Watch Al Hussein vs Al Seeb Club live online on tapmad. The AFC Champions League Two Al Hussein vs Al Seeb Club match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796282717540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796282717540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20504,
+      "VideoName": "Al Gharafa SC (QAT) vs Al Nassr Club (KSA)",
+      "CategoryName": "AFC Champions League Elite 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-08 22:00:00",
+      "Description": "Watch Al Gharafa SC vs Al Nassr Club live online on tapmad. The AFC Champions League Elite Al Gharafa SC vs Al Nassr Club match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796283745540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796283745540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 828,
+      "UrlSlug": "afc-champions-league-elite-Al Gharafa SC vs Al Nassr Club",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3635,
       "VideoName": "Al Gharafa vs Al-Nassr",
@@ -194,11 +257,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796784390~acl=/*~id=18787284731624210189906617246230~hmac=2bf3180796eb1e45cf70925632ad6a24acc5509fbfbaf5bb5bb77bb12c4f11cf",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796788636~acl=/*~id=70563011266178952510926554866192~hmac=d99bc679e1d58bcfd591f2b8bdbcf0b8adbc50fb544ce5d726654ab8eeb1685c",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796784390~acl=/*~id=18787284731624210189906617246230~hmac=2bf3180796eb1e45cf70925632ad6a24acc5509fbfbaf5bb5bb77bb12c4f11cf"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796788636~acl=/*~id=70563011266178952510926554866192~hmac=d99bc679e1d58bcfd591f2b8bdbcf0b8adbc50fb544ce5d726654ab8eeb1685c"
         }
       ],
       "Provider": "SonyLiv",
@@ -270,29 +333,6 @@
       "Team2Name": "Sharjah Warriorz",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M4.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M7.png"
-    },
-    {
-      "EntityId": 1090558050,
-      "VideoName": "Napoli vs Club Brugge",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-08 19:00:50",
-      "Description": "Watch Napoli vs Club Brugge live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796784390~acl=/*~id=18787284731624210189906617246230~hmac=2bf3180796eb1e45cf70925632ad6a24acc5509fbfbaf5bb5bb77bb12c4f11cf",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796784390~acl=/*~id=18787284731624210189906617246230~hmac=2bf3180796eb1e45cf70925632ad6a24acc5509fbfbaf5bb5bb77bb12c4f11cf"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796734850
     },
     {
       "EntityId": 3934,
@@ -5620,6 +5660,38 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/1931/image"
     },
     {
+      "EntityId": 20622,
+      "VideoName": "Al Rayyan SC (QAT) vs Al Taawoun FC (KSA)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Rayyan SC vs Al Taawoun FC live online on tapmad. The AFC Champions League Two Al Rayyan SC vs Al Taawoun FC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796383719540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796383719540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20617,
+      "VideoName": "Al Nahda Club (OMA) vs Al Faisaly (JOR)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Nahda Club vs Al Faisaly live online on tapmad. The AFC Champions League Two Al Nahda Club vs Al Faisaly match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796381270540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796381270540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3656,
       "VideoName": "Al-Wahda vs Nasaf Qarshi",
       "CategoryName": "AFC Champions League Two",
@@ -5748,6 +5820,22 @@
       "Description": "Watch FC Arkadag vs Al Jazira Club live online on tapmad. The AFC Champions League Two FC Arkadag vs Al Jazira Club match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
       "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379707540x302.jpg",
       "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379707540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20597,
+      "VideoName": "Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 19:45:00",
+      "Description": "Watch Golgohar Sirjan SC vs Al Muharraq SC live online on tapmad. The AFC Champions League Two Golgohar Sirjan SC vs Al Muharraq SC match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379333540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379333540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 829,
@@ -6386,54 +6474,6 @@
       "Team2Name": "Sabah FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2819/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/267828/image"
-    },
-    {
-      "EntityId": 20592,
-      "VideoName": "Al Shorta (IRQ) vs East Bengal FC (IND)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 22:00:00",
-      "Description": "Watch Al Shorta vs East Bengal FC live online on tapmad. The AFC Champions League Two Al Shorta vs East Bengal FC match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796283012540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796283012540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20587,
-      "VideoName": "Al Hussein (JOR) vs Al Seeb Club (OMA)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 22:00:00",
-      "Description": "Watch Al Hussein vs Al Seeb Club live online on tapmad. The AFC Champions League Two Al Hussein vs Al Seeb Club match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796282717540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796282717540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20504,
-      "VideoName": "Al Gharafa SC (QAT) vs Al Nassr Club (KSA)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-08 22:00:00",
-      "Description": "Watch Al Gharafa SC vs Al Nassr Club live online on tapmad. The AFC Champions League Elite Al Gharafa SC vs Al Nassr Club match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796283745540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796283745540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Gharafa SC vs Al Nassr Club",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
