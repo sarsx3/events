@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:59 PM 08-12-2026",
+    "LastUpdate": "07:00 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 1,
+    "LiveCount": 2,
     "UpcomingCount": 313
   },
   "Matches": [
+    {
+      "EntityId": 1090558050,
+      "VideoName": "Napoli vs Club Brugge",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-08 19:00:50",
+      "Description": "Watch Napoli vs Club Brugge live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796777722~acl=/*~id=83329894019251955340389261000789~hmac=2dac098dad47ee1d7756dd8005513c98a158af9ecabe46a85ff4a9e1b4358914",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796777722~acl=/*~id=83329894019251955340389261000789~hmac=2dac098dad47ee1d7756dd8005513c98a158af9ecabe46a85ff4a9e1b4358914"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796734850
+    },
     {
       "EntityId": 20632,
       "VideoName": "Draw",
