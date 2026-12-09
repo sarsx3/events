@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:15 AM 10-12-2026",
+    "LastUpdate": "05:16 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 1,
     "UpcomingCount": 358
   },
   "Matches": [
@@ -46,69 +46,6 @@
       "Team2Name": "Panama",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/4790/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/5164/image"
-    },
-    {
-      "EntityId": 21084,
-      "VideoName": "Lens vs Bodo/Glimt",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch Lens vs Bodo/Glimt live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Lens vs Bodo/Glimt match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634586540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634586540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "lens-vs-bodo/glimt-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21083,
-      "VideoName": "PSV Eindhoven vs Atletico Madrid",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch PSV Eindhoven vs Atletico Madrid live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The PSV Eindhoven vs Atletico Madrid match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634385540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634385540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "psv eindhoven-vs-atletico madrid-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21082,
-      "VideoName": "Stuttgart vs LOSC Lille",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch Stuttgart vs LOSC Lille live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Stuttgart vs LOSC Lille match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634241540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634241540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "stuttgart-vs-losc lille-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4044,
