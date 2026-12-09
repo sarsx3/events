@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:19 AM 10-12-2026",
+    "LastUpdate": "04:20 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 27,
+    "LiveCount": 23,
     "UpcomingCount": 359
   },
   "Matches": [
@@ -165,69 +165,6 @@
       "FirstSeenTs": 1796846597
     },
     {
-      "EntityId": 21085,
-      "VideoName": "Liverpool vs Porto",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch Liverpool vs Porto live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Liverpool vs Porto match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634778540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634778540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "liverpool-vs-porto-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21080,
-      "VideoName": "Arsenal vs Real Madrid",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch Arsenal vs Real Madrid live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Arsenal vs Real Madrid match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633967540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633967540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "arsenal-vs-real madrid-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21086,
-      "VideoName": "Borussia Dortmund vs Inter",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch Borussia Dortmund vs Inter live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Borussia Dortmund vs Inter match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796635029540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796635029540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "borussia dortmund-vs-inter-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        }
-      ]
-    },
-    {
       "EntityId": 21084,
       "VideoName": "Lens vs Bodo/Glimt",
       "CategoryName": "UEFA Champions League 2026/27",
@@ -287,27 +224,6 @@
         {
           "label": "Tapmad",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21081,
-      "VideoName": "LASK vs Fenerbahce",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-10 02:00:00",
-      "Description": "Watch LASK vs Fenerbahce live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The LASK vs Fenerbahce match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634093540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634093540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "lask-vs-fenerbahce-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
       ]
     },
