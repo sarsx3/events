@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:19 AM 10-12-2026",
+    "LastUpdate": "02:20 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 31,
+    "LiveCount": 29,
     "UpcomingCount": 359
   },
   "Matches": [
@@ -1412,48 +1412,6 @@
         {
           "label": "Tapmad",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21079,
-      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 23:45:00",
-      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Slovan Bratislava vs Shakhtar Donetsk match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21078,
-      "VideoName": "Real Betis vs Como",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 23:45:00",
-      "Description": "Watch Real Betis vs Como live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Real Betis vs Como match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633665540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633665540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "real betis-vs-como-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
         }
       ]
     },
@@ -7278,22 +7236,6 @@
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
     },
     {
-      "EntityId": 21091,
-      "VideoName": "Zouad vs Diani",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL MENA",
-      "EventStartDate": "2026-12-11 20:00:00",
-      "Description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Zouad-vs-Diani-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3743,
       "VideoName": "Qadisiya vs Al Fateh",
       "CategoryName": "Saudi League",
@@ -7379,66 +7321,82 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
     },
     {
-      "EntityId": 21009,
-      "VideoName": "Leverkusen vs Besiktas",
+      "EntityId": 21014,
+      "VideoName": "Milan vs Sunderland",
       "CategoryName": "UEFA Europa League 2026/27",
       "StageName": "MATCHDAY 5",
       "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch Leverkusen vs Besiktas live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796842826540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796842826540x302.jpg",
+      "Description": "Watch Milan vs Sunderland live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796844896540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796844896540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 905,
-      "UrlSlug": "leverkusen-vs-besiktas-uel-live-match",
+      "UrlSlug": "milan-vs-sunderland-uel-live-match",
       "stream_url": "",
       "sources": []
     },
     {
-      "EntityId": 21008,
-      "VideoName": "RB Salzburg vs Sparta Praha",
+      "EntityId": 21013,
+      "VideoName": "Bournemouth vs Viktoria Plzen",
       "CategoryName": "UEFA Europa League 2026/27",
       "StageName": "MATCHDAY 5",
       "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch RB Salzburg vs Sparta Praha live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796842372540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796842372540x302.jpg",
+      "Description": "Watch Bournemouth vs Viktoria Plzen live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796844672540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796844672540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 905,
-      "UrlSlug": "rb salzburg-vs-sparta praha-uel-live-match",
+      "UrlSlug": "bournemouth-vs-viktoria plzen-uel-live-match",
       "stream_url": "",
       "sources": []
     },
     {
-      "EntityId": 21007,
-      "VideoName": "OL vs Union",
+      "EntityId": 21012,
+      "VideoName": "Lech Poznan vs Ferencvaros",
       "CategoryName": "UEFA Europa League 2026/27",
       "StageName": "MATCHDAY 5",
       "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch OL vs Union live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841931540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841931540x302.jpg",
+      "Description": "Watch Lech Poznan vs Ferencvaros live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796844312540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796844312540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 905,
-      "UrlSlug": "ol-vs-union-uel-live-match",
+      "UrlSlug": "lech poznan-vs-ferencvaros-uel-live-match",
       "stream_url": "",
       "sources": []
     },
     {
-      "EntityId": 21006,
-      "VideoName": "Real Sociedad vs Torreense",
+      "EntityId": 21011,
+      "VideoName": "Levski Sofia vs Lillestrom",
       "CategoryName": "UEFA Europa League 2026/27",
       "StageName": "MATCHDAY 5",
       "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch Real Sociedad vs Torreense live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841580540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841580540x302.jpg",
+      "Description": "Watch Levski Sofia vs Lillestrom live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796843645540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796843645540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 905,
-      "UrlSlug": "real sociedad-vs-torreense-uel-live-match",
+      "UrlSlug": "levski sofia-vs-lillestrom-uel-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21010,
+      "VideoName": "Benfica vs OFI",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-11 02:00:00",
+      "Description": "Watch Benfica vs OFI live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796843160540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796843160540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 905,
+      "UrlSlug": "benfica-vs-ofi-uel-live-match",
       "stream_url": "",
       "sources": []
     },
