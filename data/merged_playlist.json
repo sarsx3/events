@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:07 PM 09-12-2026",
+    "LastUpdate": "09:08 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -148,6 +148,14 @@
           "label": "sonyliv - alt",
           "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd?|drmScheme=clearkey&drmLicense=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "http://193.47.62.50/hls/GTGTGTA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
