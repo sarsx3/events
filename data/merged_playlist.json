@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:15 PM 09-12-2026",
+    "LastUpdate": "07:16 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -4060,6 +4060,22 @@
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
     },
     {
+      "EntityId": 21091,
+      "VideoName": "Zouad vs Diani",
+      "CategoryName": "PFL 2026",
+      "StageName": "PFL MENA",
+      "EventStartDate": "2026-12-11 20:00:00",
+      "Description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 275,
+      "UrlSlug": "pfl-2026-Zouad-vs-Diani-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3743,
       "VideoName": "Qadisiya vs Al Fateh",
       "CategoryName": "Saudi League",
@@ -5065,6 +5081,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/331840/image"
     },
     {
+      "EntityId": 20711,
+      "VideoName": "Australia vs New Zealand",
+      "CategoryName": "New Zealand Tour of Australia 2026/27",
+      "StageName": "1st Test",
+      "EventStartDate": "2026-12-10 08:20:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1404,
+      "UrlSlug": "aus-vs-nz-1st-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3671,
       "VideoName": "Australia vs New Zealand",
       "CategoryName": "Trans-Tasman Trophy",
@@ -5808,38 +5840,6 @@
       "Team2Name": "Bengaluru",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/370834/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/118670/image"
-    },
-    {
-      "EntityId": 20602,
-      "VideoName": "FC Arkadag (TKM) vs Al Jazira Club (UAE)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 19:45:00",
-      "Description": "Watch FC Arkadag vs Al Jazira Club live online on tapmad. The AFC Champions League Two FC Arkadag vs Al Jazira Club match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379707540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379707540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20597,
-      "VideoName": "Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 19:45:00",
-      "Description": "Watch Golgohar Sirjan SC vs Al Muharraq SC live online on tapmad. The AFC Champions League Two Golgohar Sirjan SC vs Al Muharraq SC match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379333540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379333540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3654,
