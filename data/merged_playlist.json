@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:15 PM 09-12-2026",
+    "LastUpdate": "08:16 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -6383,22 +6383,6 @@
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
     },
     {
-      "EntityId": 21091,
-      "VideoName": "Zouad vs Diani",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL MENA",
-      "EventStartDate": "2026-12-11 20:00:00",
-      "Description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Zouad-vs-Diani-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3743,
       "VideoName": "Qadisiya vs Al Fateh",
       "CategoryName": "Saudi League",
@@ -7889,6 +7873,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/58/image"
     },
     {
+      "EntityId": 21141,
+      "VideoName": "Rayo Vallecano vs Athletic",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 8",
+      "EventStartDate": "2026-12-10 01:00:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Rayo Vallecano vs Athletic live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796821521540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796821521540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--rayo-vallecano-vs-athletic-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 21079,
       "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
       "CategoryName": "UEFA Champions League 2026/27",
@@ -8137,8 +8137,39 @@
       "Status": "Upcoming",
       "CategoryId": 9707,
       "UrlSlug": "uefa-youth-league",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796822620-0-0-f9ad351474af55b103a5423eda18bf42",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1796818630-0-0-c62239a017bcd9d13bdeb282efe1170b",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Liverpool U19",
       "Team2Name": "Porto U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
@@ -8157,8 +8188,39 @@
       "Status": "Upcoming",
       "CategoryId": 9707,
       "UrlSlug": "uefa-youth-league",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796822764-0-0-01340edd8408817de025ee202b8b26aa",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796818630-0-0-533dced24867295b57ee653c8af75b17",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "PSV U19",
       "Team2Name": "Atl. Madrid U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
