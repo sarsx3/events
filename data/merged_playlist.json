@@ -1,46 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:01 PM 09-12-2026",
+    "LastUpdate": "11:02 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 14,
+    "LiveCount": 13,
     "UpcomingCount": 375
   },
   "Matches": [
-    {
-      "EntityId": 1090558149,
-      "VideoName": "Mohun Bagan Super Giant vs Bengaluru FC",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 23:01:16",
-      "Description": "Watch Mohun Bagan Super Giant vs Bengaluru FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
-        },
-        {
-          "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
-        },
-        {
-          "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796835676
-    },
     {
       "EntityId": 3670,
       "VideoName": "Palmeiras vs Deportivo Toluca",
@@ -478,11 +447,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796878356~acl=/*~id=01043565443486311126976066173130~hmac=0fd58202ccc09ca6132e2e263138b96bce7bc4385c927096c654af6d45cca39c",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796878356~acl=/*~id=01043565443486311126976066173130~hmac=0fd58202ccc09ca6132e2e263138b96bce7bc4385c927096c654af6d45cca39c"
         }
       ],
       "Provider": "SonyLiv",
