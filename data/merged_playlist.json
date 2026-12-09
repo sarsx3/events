@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:01 PM 09-12-2026",
+    "LastUpdate": "09:02 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 16,
+    "LiveCount": 17,
     "UpcomingCount": 379
   },
   "Matches": [
+    {
+      "EntityId": 1090558167,
+      "VideoName": "PSV Eindhoven vs Atletico de Madrid",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-09 21:02:19",
+      "Description": "Watch PSV Eindhoven vs Atletico de Madrid live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796828539
+    },
     {
       "EntityId": 3964,
       "VideoName": "Liverpool U19 vs Porto U19",
@@ -181,19 +204,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
         },
         {
           "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
         }
       ],
       "Provider": "SonyLiv",
@@ -483,11 +506,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
         }
       ],
       "Provider": "SonyLiv",
