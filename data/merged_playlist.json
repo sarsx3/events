@@ -1,99 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:18 PM 09-12-2026",
+    "LastUpdate": "10:19 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 11,
     "UpcomingCount": 376
   },
   "Matches": [
-    {
-      "EntityId": 20622,
-      "VideoName": "Al Rayyan SC (QAT) vs Al Taawoun FC (KSA)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Rayyan SC vs Al Taawoun FC live online on tapmad. The AFC Champions League Two Al Rayyan SC vs Al Taawoun FC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796383719540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796383719540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20617,
-      "VideoName": "Al Nahda Club (OMA) vs Al Faisaly (JOR)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Nahda Club vs Al Faisaly live online on tapmad. The AFC Champions League Two Al Nahda Club vs Al Faisaly match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796381270540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796381270540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20612,
-      "VideoName": "Al Wahda FC (UAE) vs PFC Nasaf (UZB)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Wahda FC vs PFC Nasaf live online on tapmad. The AFC Champions League Two Al Wahda FC vs PFC Nasaf match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380797540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380797540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20607,
-      "VideoName": "Al Khaldiya SC (BHR) vs Kuwait SC (KUW)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Khaldiya SC vs Kuwait SC live online on tapmad. The AFC Champions League Two Al Khaldiya SC vs Kuwait SC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380453540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380453540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 3656,
       "VideoName": "Al-Wahda vs Nasaf Qarshi",
@@ -585,6 +501,48 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796824941
+    },
+    {
+      "EntityId": 20602,
+      "VideoName": "FC Arkadag (TKM) vs Al Jazira Club (UAE)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 19:45:00",
+      "Description": "Watch FC Arkadag vs Al Jazira Club live online on tapmad. The AFC Champions League Two FC Arkadag vs Al Jazira Club match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379707540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379707540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20597,
+      "VideoName": "Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 19:45:00",
+      "Description": "Watch Golgohar Sirjan SC vs Al Muharraq SC live online on tapmad. The AFC Champions League Two Golgohar Sirjan SC vs Al Muharraq SC match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379333540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379333540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 4044,
@@ -5147,22 +5105,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6070/image"
     },
     {
-      "EntityId": 21096,
-      "VideoName": "Boris Esperanca vs Samuel",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL Africa",
-      "EventStartDate": "2026-12-12 22:00:00",
-      "Description": "Watch Boris Esperanca vs Samuel live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Boris Esperanca vs Samuel fight will take place on 12-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796642760540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Boris-Esperanca-vs-Samuel-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3809,
       "VideoName": "Eyupspor vs Galatasaray",
       "CategoryName": "Super Lig",
@@ -6083,22 +6025,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6063/image"
     },
     {
-      "EntityId": 20815,
-      "VideoName": "Melbourne Renegades vs Perth Scorchers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-12 15:10:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The MLR vs PER brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st T20 is scheduled to be played on 12-Dec-2026 at 02:10 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796218290540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796218290540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "mlr-vs-per-1st-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3813,
       "VideoName": "Melbourne Renegades vs Perth Scorchers",
       "CategoryName": "Big Bash League",
@@ -6237,22 +6163,6 @@
       "Team2Name": "Sevilla",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2846/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2833/image"
-    },
-    {
-      "EntityId": 20661,
-      "VideoName": "Auxerre vs Toulouse",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-12 01:45:00",
-      "Description": "Watch Auxerre vs Toulouse live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Auxerre vs Toulouse match will take place on 12-Dec, Saturday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809240540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809240540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "auxerre-vs-toulouse-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3777,
@@ -6453,22 +6363,6 @@
       "Team2Name": "MI Emirates",
       "Team1Logo": "https://cricketvectors.akamaized.net/Teams/M7.png",
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M6.png"
-    },
-    {
-      "EntityId": 21091,
-      "VideoName": "Zouad vs Diani",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL MENA",
-      "EventStartDate": "2026-12-11 20:00:00",
-      "Description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Zouad-vs-Diani-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3743,
@@ -8111,6 +8005,70 @@
       "Team2Name": "Deportivo Toluca",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/1963/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/1931/image"
+    },
+    {
+      "EntityId": 20622,
+      "VideoName": "Al Rayyan SC (QAT) vs Al Taawoun FC (KSA)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Rayyan SC vs Al Taawoun FC live online on tapmad. The AFC Champions League Two Al Rayyan SC vs Al Taawoun FC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796383719540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796383719540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20617,
+      "VideoName": "Al Nahda Club (OMA) vs Al Faisaly (JOR)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Nahda Club vs Al Faisaly live online on tapmad. The AFC Champions League Two Al Nahda Club vs Al Faisaly match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796381270540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796381270540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20612,
+      "VideoName": "Al Wahda FC (UAE) vs PFC Nasaf (UZB)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Wahda FC vs PFC Nasaf live online on tapmad. The AFC Champions League Two Al Wahda FC vs PFC Nasaf match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380797540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380797540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20607,
+      "VideoName": "Al Khaldiya SC (BHR) vs Kuwait SC (KUW)",
+      "CategoryName": "AFC Champions League Two 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 22:00:00",
+      "Description": "Watch Al Khaldiya SC vs Kuwait SC live online on tapmad. The AFC Champions League Two Al Khaldiya SC vs Kuwait SC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380453540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380453540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 829,
+      "UrlSlug": "afc-champions-league-two",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
