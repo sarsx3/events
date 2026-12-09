@@ -1,15 +1,57 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:21 PM 09-12-2026",
+    "LastUpdate": "11:22 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 11,
+    "LiveCount": 13,
     "UpcomingCount": 375
   },
   "Matches": [
+    {
+      "EntityId": 21079,
+      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 23:45:00",
+      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Slovan Bratislava vs Shakhtar Donetsk match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 826,
+      "UrlSlug": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21078,
+      "VideoName": "Real Betis vs Como",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 23:45:00",
+      "Description": "Watch Real Betis vs Como live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Real Betis vs Como match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633665540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633665540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 826,
+      "UrlSlug": "real betis-vs-como-ucl-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3670,
       "VideoName": "Palmeiras vs Deportivo Toluca",
@@ -4781,6 +4823,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/24336/image"
     },
     {
+      "EntityId": 20666,
+      "VideoName": "Angers vs Strasbourg",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-13 01:45:00",
+      "Description": "Watch Angers vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Angers vs Strasbourg match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818654540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "angers-vs-strasbourg-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3825,
       "VideoName": "OGC Nice vs Lens",
       "CategoryName": "Ligue 1",
@@ -5059,6 +5117,22 @@
       "Team2Name": "Sassuolo",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2793/image"
+    },
+    {
+      "EntityId": 20662,
+      "VideoName": "PSG vs Paris FC",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-12 22:15:00",
+      "Description": "Watch PSG vs Paris FC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The PSG vs Paris FC match will take place on 12-Dec, Saturday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "psg-vs-paris fc-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3778,
@@ -7955,38 +8029,6 @@
       "sources": []
     },
     {
-      "EntityId": 21079,
-      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 23:45:00",
-      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Slovan Bratislava vs Shakhtar Donetsk match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 826,
-      "UrlSlug": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21078,
-      "VideoName": "Real Betis vs Como",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 23:45:00",
-      "Description": "Watch Real Betis vs Como live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Real Betis vs Como match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633665540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633665540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 826,
-      "UrlSlug": "real betis-vs-como-ucl-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3651,
       "VideoName": "Slovan Bratislava vs Shakhtar",
       "CategoryName": "UEFA Champions League",
@@ -7999,8 +8041,54 @@
       "Status": "Upcoming",
       "CategoryId": 9209,
       "UrlSlug": "uefa-champions-league",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=4360b1f7c6a0f85899850f9dfe9d3ef1&wsABSTime=1796876776",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=4360b1f7c6a0f85899850f9dfe9d3ef1&wsABSTime=1796876776",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796833582-0-0-39048bd43077b2042f74f694a4cf61cf",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796833582-0-0-06c1546f993a49686e94445b42d0244d",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://pull.niur.live/live/stream-511367_lhd.m3u8?txSecret=ae23c0183b7aebfd84b38b2551fb9e37&txTime=6b19be4e",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1796831290-0-0-a6d7cd025e6624541c288a8f557ab016",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Slovan Bratislava",
       "Team2Name": "Shakhtar",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2404/image",
