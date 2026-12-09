@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:00 PM 09-12-2026",
+    "LastUpdate": "10:01 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 15,
+    "LiveCount": 14,
     "UpcomingCount": 375
   },
   "Matches": [
@@ -273,11 +273,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         }
       ],
       "Provider": "SonyLiv",
@@ -484,19 +484,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         },
         {
           "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         }
       ],
       "Provider": "SonyLiv",
@@ -631,29 +631,6 @@
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 1090558158,
-      "VideoName": "Arsenal vs Real Madrid",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 19:03:14",
-      "Description": "Watch Arsenal vs Real Madrid live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796821394
     },
     {
       "EntityId": 1,
