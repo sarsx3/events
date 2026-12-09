@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:00 AM 10-12-2026",
+    "LastUpdate": "05:01 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 4,
     "UpcomingCount": 358
   },
   "Matches": [
@@ -46,160 +46,6 @@
       "Team2Name": "Panama",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/4790/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/5164/image"
-    },
-    {
-      "EntityId": 1090558279,
-      "VideoName": "Arsenal FC vs Real Madrid",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 02:03:17",
-      "Description": "Watch Arsenal FC vs Real Madrid live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        },
-        {
-          "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        },
-        {
-          "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        },
-        {
-          "label": "Telugu",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        },
-        {
-          "label": "Kannada",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796846597
-    },
-    {
-      "EntityId": 1090558290,
-      "VideoName": "Liverpool vs FC Porto",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 02:03:17",
-      "Description": "Watch Liverpool vs FC Porto live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796846597
-    },
-    {
-      "EntityId": 1090558284,
-      "VideoName": "Borussia Dortmund vs Inter Milan",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 02:03:17",
-      "Description": "Watch Borussia Dortmund vs Inter Milan live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796846597
-    },
-    {
-      "EntityId": 1090558291,
-      "VideoName": "PSV vs Atlético de Madrid",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 02:03:17",
-      "Description": "Watch PSV vs Atlético de Madrid live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796846597
-    },
-    {
-      "EntityId": 1090558285,
-      "VideoName": "LASK vs Fenerbahçe",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 02:03:17",
-      "Description": "Watch LASK vs Fenerbahçe live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796846597
-    },
-    {
-      "EntityId": 1090558293,
-      "VideoName": "Stuttgart vs LOSC Lille",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 02:03:17",
-      "Description": "Watch Stuttgart vs LOSC Lille live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796896585~acl=/*~id=12661378914907305133672255952691~hmac=78043980acc0761edc04ca9c436d0b0396e13ba41865e3ab12a720012af3ab61"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796846597
     },
     {
       "EntityId": 21084,
