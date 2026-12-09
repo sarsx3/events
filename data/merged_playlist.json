@@ -1,57 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:17 PM 09-12-2026",
+    "LastUpdate": "11:18 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 11,
     "UpcomingCount": 375
   },
   "Matches": [
-    {
-      "EntityId": 21079,
-      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 23:45:00",
-      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Slovan Bratislava vs Shakhtar Donetsk match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21078,
-      "VideoName": "Real Betis vs Como",
-      "CategoryName": "UEFA Champions League 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 23:45:00",
-      "Description": "Watch Real Betis vs Como live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Real Betis vs Como match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633665540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633665540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 826,
-      "UrlSlug": "real betis-vs-como-ucl-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 3670,
       "VideoName": "Palmeiras vs Deportivo Toluca",
@@ -4823,22 +4781,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/24336/image"
     },
     {
-      "EntityId": 20666,
-      "VideoName": "Angers vs Strasbourg",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-13 01:45:00",
-      "Description": "Watch Angers vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Angers vs Strasbourg match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818654540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "angers-vs-strasbourg-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3825,
       "VideoName": "OGC Nice vs Lens",
       "CategoryName": "Ligue 1",
@@ -5117,22 +5059,6 @@
       "Team2Name": "Sassuolo",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2793/image"
-    },
-    {
-      "EntityId": 20662,
-      "VideoName": "PSG vs Paris FC",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-12 22:15:00",
-      "Description": "Watch PSG vs Paris FC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The PSG vs Paris FC match will take place on 12-Dec, Saturday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "psg-vs-paris fc-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3778,
@@ -8025,6 +7951,38 @@
       "Status": "Upcoming",
       "CategoryId": 827,
       "UrlSlug": "laliga--rayo-vallecano-vs-athletic-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21079,
+      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 23:45:00",
+      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Slovan Bratislava vs Shakhtar Donetsk match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21078,
+      "VideoName": "Real Betis vs Como",
+      "CategoryName": "UEFA Champions League 2026/27",
+      "StageName": "MATCHDAY 6",
+      "EventStartDate": "2026-12-09 23:45:00",
+      "Description": "Watch Real Betis vs Como live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Real Betis vs Como match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633665540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633665540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 826,
+      "UrlSlug": "real betis-vs-como-ucl-live-match",
       "stream_url": "",
       "sources": []
     },
