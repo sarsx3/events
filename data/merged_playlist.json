@@ -1,15 +1,61 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:59 PM 09-12-2026",
+    "LastUpdate": "12:00 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 15,
+    "LiveCount": 16,
     "UpcomingCount": 373
   },
   "Matches": [
+    {
+      "EntityId": 1090558218,
+      "VideoName": "Real Betis vs Como",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 00:00:50",
+      "Description": "Watch Real Betis vs Como live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796881999~acl=/*~id=17484241494816095152280827906615~hmac=9befbad5a41936b4b850e4877bb26189fe819151ecd51bb6ec817df05d5ee05d",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796881999~acl=/*~id=17484241494816095152280827906615~hmac=9befbad5a41936b4b850e4877bb26189fe819151ecd51bb6ec817df05d5ee05d"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796839250
+    },
+    {
+      "EntityId": 1090558219,
+      "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 00:00:50",
+      "Description": "Watch Slovan Bratislava vs Shakhtar Donetsk live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796881999~acl=/*~id=17484241494816095152280827906615~hmac=9befbad5a41936b4b850e4877bb26189fe819151ecd51bb6ec817df05d5ee05d",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796881999~acl=/*~id=17484241494816095152280827906615~hmac=9befbad5a41936b4b850e4877bb26189fe819151ecd51bb6ec817df05d5ee05d"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796839250
+    },
     {
       "EntityId": 21079,
       "VideoName": "Slovan Bratislava vs Shakhtar Donetsk",
@@ -680,29 +726,6 @@
       "Team2Name": "Al Faisaly",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/40648/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/47482/image"
-    },
-    {
-      "EntityId": 1090558167,
-      "VideoName": "PSV Eindhoven vs Atletico de Madrid",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 21:02:19",
-      "Description": "Watch PSV Eindhoven vs Atletico de Madrid live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796878356~acl=/*~id=01043565443486311126976066173130~hmac=0fd58202ccc09ca6132e2e263138b96bce7bc4385c927096c654af6d45cca39c",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796878356~acl=/*~id=01043565443486311126976066173130~hmac=0fd58202ccc09ca6132e2e263138b96bce7bc4385c927096c654af6d45cca39c"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1796828539
     },
     {
       "EntityId": 3672,
