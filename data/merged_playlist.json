@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:37 AM 10-12-2026",
+    "LastUpdate": "02:38 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -676,6 +676,13 @@
           "url": "https://chatgpt.hereisman.net/playlist/62201/load-playlist-multi?.m3u8",
           "headers": {
             "Referer": "https://gooz.aapmains.net",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "DAZN - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd?|drmScheme=clearkey&drmLicense=e2fdb6c4949c2c229f25c78686cd9175:48bd277cb068e04d9d5786928932aabb",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
