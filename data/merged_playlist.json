@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:15 AM 10-12-2026",
+    "LastUpdate": "12:16 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 12,
+    "LiveCount": 8,
     "UpcomingCount": 373
   },
   "Matches": [
@@ -360,90 +360,6 @@
       "Team2Name": "Deportivo Toluca",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/1963/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/1931/image"
-    },
-    {
-      "EntityId": 20622,
-      "VideoName": "Al Rayyan SC (QAT) vs Al Taawoun FC (KSA)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Rayyan SC vs Al Taawoun FC live online on tapmad. The AFC Champions League Two Al Rayyan SC vs Al Taawoun FC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796383719540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796383719540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20617,
-      "VideoName": "Al Nahda Club (OMA) vs Al Faisaly (JOR)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Nahda Club vs Al Faisaly live online on tapmad. The AFC Champions League Two Al Nahda Club vs Al Faisaly match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796381270540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796381270540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20612,
-      "VideoName": "Al Wahda FC (UAE) vs PFC Nasaf (UZB)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Wahda FC vs PFC Nasaf live online on tapmad. The AFC Champions League Two Al Wahda FC vs PFC Nasaf match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380797540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380797540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20607,
-      "VideoName": "Al Khaldiya SC (BHR) vs Kuwait SC (KUW)",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "MATCHDAY 6",
-      "EventStartDate": "2026-12-09 22:00:00",
-      "Description": "Watch Al Khaldiya SC vs Kuwait SC live online on tapmad. The AFC Champions League Two Al Khaldiya SC vs Kuwait SC match is scheduled to take place on 09-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796380453540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380453540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3672,
@@ -4762,22 +4678,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/24336/image"
     },
     {
-      "EntityId": 20666,
-      "VideoName": "Angers vs Strasbourg",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-13 01:45:00",
-      "Description": "Watch Angers vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Angers vs Strasbourg match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818654540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "angers-vs-strasbourg-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3825,
       "VideoName": "OGC Nice vs Lens",
       "CategoryName": "Ligue 1",
@@ -5058,22 +4958,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2793/image"
     },
     {
-      "EntityId": 20662,
-      "VideoName": "PSG vs Paris FC",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-12 22:15:00",
-      "Description": "Watch PSG vs Paris FC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The PSG vs Paris FC match will take place on 12-Dec, Saturday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "psg-vs-paris fc-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3778,
       "VideoName": "PSG vs Paris FC",
       "CategoryName": "Ligue 1",
@@ -5092,22 +4976,6 @@
       "Team2Name": "Paris FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/1644/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6070/image"
-    },
-    {
-      "EntityId": 21096,
-      "VideoName": "Boris Esperanca vs Samuel",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL Africa",
-      "EventStartDate": "2026-12-12 22:00:00",
-      "Description": "Watch Boris Esperanca vs Samuel live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Boris Esperanca vs Samuel fight will take place on 12-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796642760540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Boris-Esperanca-vs-Samuel-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3809,
@@ -6861,6 +6729,54 @@
       "Team2Name": "Twente",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/1291/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2955/image"
+    },
+    {
+      "EntityId": 20999,
+      "VideoName": "Marseille vs Celta",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Marseille vs Celta live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796839207540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796839207540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 905,
+      "UrlSlug": "marseille-vs-celta-uel-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20998,
+      "VideoName": "Anderlecht vs Hoffenheim",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Anderlecht vs Hoffenheim live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796838959540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796838959540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 905,
+      "UrlSlug": "anderlecht-vs-hoffenheim-uel-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20997,
+      "VideoName": "Ararat-Armenia vs NEC",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Ararat-Armenia vs NEC live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796838818540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796838818540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 905,
+      "UrlSlug": "ararat-armenia-vs-nec-uel-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3680,
