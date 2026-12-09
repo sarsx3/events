@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:10 PM 09-12-2026",
+    "LastUpdate": "11:11 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 11,
     "UpcomingCount": 375
   },
   "Matches": [
@@ -456,138 +456,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796828539
-    },
-    {
-      "EntityId": 3964,
-      "VideoName": "Liverpool U19 vs Porto U19",
-      "CategoryName": "UEFA Youth League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 21:00:00",
-      "Description": "Watch Liverpool U19 vs Porto U19 — UEFA Youth League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/44/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9707,
-      "UrlSlug": "uefa-youth-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796822620-0-0-f9ad351474af55b103a5423eda18bf42",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1796818630-0-0-c62239a017bcd9d13bdeb282efe1170b",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 5",
-          "url": "http://193.47.62.50/hls/GTGTGT.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Liverpool U19",
-      "Team2Name": "Porto U19",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3002/image"
-    },
-    {
-      "EntityId": 3965,
-      "VideoName": "PSV U19 vs Atl. Madrid U19",
-      "CategoryName": "UEFA Youth League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 21:00:00",
-      "Description": "Watch PSV U19 vs Atl. Madrid U19 — UEFA Youth League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2952/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9707,
-      "UrlSlug": "uefa-youth-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796822764-0-0-01340edd8408817de025ee202b8b26aa",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796818630-0-0-533dced24867295b57ee653c8af75b17",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd?|drmScheme=clearkey&drmLicense=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd?|drmScheme=clearkey&drmLicense=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 5",
-          "url": "http://193.47.62.50/hls/GTGTGTA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "PSV U19",
-      "Team2Name": "Atl. Madrid U19",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2836/image"
     },
     {
       "EntityId": 3672,
