@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:00 AM 10-12-2026",
+    "LastUpdate": "03:01 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,27 +23,27 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         },
         {
           "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         },
         {
           "label": "Telugu",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         },
         {
           "label": "Kannada",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
@@ -62,11 +62,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
@@ -85,11 +85,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
@@ -108,11 +108,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
@@ -131,11 +131,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
@@ -154,11 +154,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
@@ -177,11 +177,11 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796892931~acl=/*~id=00742271352881476088322653983195~hmac=0402c07d65f5bc9b404a9b4647f51507d6a0f21cf6832bff96d4a1a7861279fc"
         }
       ],
       "Provider": "SonyLiv",
