@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:11 PM 09-12-2026",
+    "LastUpdate": "08:12 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 15,
+    "LiveCount": 13,
     "UpcomingCount": 382
   },
   "Matches": [
@@ -517,72 +517,6 @@
       "Team2Name": "Fenerbahçe U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2058/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3052/image"
-    },
-    {
-      "EntityId": 3957,
-      "VideoName": "Real Betis U19 vs Como U20",
-      "CategoryName": "UEFA Youth League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 18:00:00",
-      "Description": "Watch Real Betis U19 vs Como U20 — UEFA Youth League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2816/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9707,
-      "UrlSlug": "uefa-youth-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=6723bdcdf0224d42ff645c35d2995530&wsABSTime=1796855169",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=6723bdcdf0224d42ff645c35d2995530&wsABSTime=1796855169",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
-          "headers": {
-            "Referer": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Real Betis U19",
-      "Team2Name": "Como U20",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2816/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2704/image"
-    },
-    {
-      "EntityId": 3958,
-      "VideoName": "Slovan Bratislava U19 vs Shakhtar U19",
-      "CategoryName": "UEFA Youth League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-09 18:00:00",
-      "Description": "Watch Slovan Bratislava U19 vs Shakhtar U19 — UEFA Youth League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2404/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9707,
-      "UrlSlug": "uefa-youth-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=1a44aa16dced3c72dd5433f5fd381bdb&wsABSTime=1796855220",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=1a44aa16dced3c72dd5433f5fd381bdb&wsABSTime=1796855220",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Slovan Bratislava U19",
-      "Team2Name": "Shakhtar U19",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2404/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3313/image"
     },
     {
       "EntityId": 1,
