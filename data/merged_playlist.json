@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:31 AM 11-12-2026",
+    "LastUpdate": "02:32 AM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 29,
+    "LiveCount": 35,
     "UpcomingCount": 311
   },
   "Matches": [
@@ -156,69 +156,6 @@
         {
           "label": "Tapmad",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21008,
-      "VideoName": "RB Salzburg vs Sparta Praha",
-      "CategoryName": "UEFA Europa League 2026/27",
-      "StageName": "MATCHDAY 5",
-      "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch RB Salzburg vs Sparta Praha live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796842372540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796842372540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 905,
-      "UrlSlug": "rb salzburg-vs-sparta praha-uel-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21007,
-      "VideoName": "OL vs Union",
-      "CategoryName": "UEFA Europa League 2026/27",
-      "StageName": "MATCHDAY 5",
-      "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch OL vs Union live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841931540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841931540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 905,
-      "UrlSlug": "ol-vs-union-uel-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21006,
-      "VideoName": "Real Sociedad vs Torreense",
-      "CategoryName": "UEFA Europa League 2026/27",
-      "StageName": "MATCHDAY 5",
-      "EventStartDate": "2026-12-11 02:00:00",
-      "Description": "Watch Real Sociedad vs Torreense live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841580540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841580540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 905,
-      "UrlSlug": "real sociedad-vs-torreense-uel-live-match",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         }
       ]
     },
@@ -710,6 +647,13 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://ABGOGXCAAAAAAAAME4WDM4GO2XOU3.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsv0BhprGwV0A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThkLTRlMTUtNzc1Zi05NDY1LTJiMThmNGU2ZGM5NBkBOKEFoQJ4IS9wbGF5YmFjay9tL2tobzl1aGtyYTMva2hvOXVoa3JhM1ggoprE-MTSaPTk79XyElJInNuDlqFTQQoEPOx_KMpZbqc/lhr-nitro/playback/m/kho9uhkra3/kho9uhkra3/cenc.mpd?|drmScheme=clearkey&drmLicense=b87044a916b8c6a58903b2204beaf2cd:268a42f9cdecde256465f919044c66b9",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "AC Milan",
@@ -784,6 +728,20 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd?|drmScheme=clearkey&drmLicense=0dffab55205c1de7188713a698b3c4ee:d6ea31405293cf15340bc186a3e00666",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd?|drmScheme=clearkey&drmLicense=0dffab55205c1de7188713a698b3c4ee:d6ea31405293cf15340bc186a3e00666",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Mjällby AIF",
@@ -827,6 +785,20 @@
           "url": "http://193.47.62.55/hls/QZZZ.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd?|drmScheme=clearkey&drmLicense=7e3294c5921139ec30ac63dcd4b1cd8a:1a89b51586942c21c2fb32e6402c370c",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd?|drmScheme=clearkey&drmLicense=7e3294c5921139ec30ac63dcd4b1cd8a:1a89b51586942c21c2fb32e6402c370c",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -874,6 +846,13 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvLBhprGwVLA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtYjAwMy03MGQ4LTkyOGEtMDQzYjRlYTc4N2VkGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCCBTRJ5nNQxHZmWWUfcAkbxN23z1y2NepYbG17786Zmrg/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd?|drmScheme=clearkey&drmLicense=410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "STVV",
@@ -917,6 +896,13 @@
           "url": "http://193.47.62.55/hls/QZZZA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://ABGOGXCAAAAAAAAMMU5KSDH55O3JL.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsu4BhprGwU4A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThjLTYzMmQtNzE0OC04MTQ2LTc3MDJjZDg2YmZjMBkBOKEFoQJ4IS9wbGF5YmFjay9tL21pMXRxM2doeGUvbWkxdHEzZ2h4ZVggagTpn6fdJMh5qnjygQQFrchWy9jr12Nyf2W6Pg6UMpI/lhr-nitro/playback/m/mi1tq3ghxe/mi1tq3ghxe/cenc.mpd?|drmScheme=clearkey&drmLicense=ead5322566bde33d66a849c7fcba0c87:fbdfced63fd3e7a156152b2d913044ad",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -964,6 +950,13 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://ABGOGXCAAAAAAAAMEBY4LX6LKIKA6.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsu0BhprGwU0A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThjLTU0MTktNzczZi1hYzJjLWFlZWZiNGU3ZDkzYRkBOKEFoQJ4IS9wbGF5YmFjay9tL3I0YmlhZnZicWEvcjRiaWFmdmJxYVggoR1TYbwIiUMyqJxGtbQxPF5h0kekTf6y6Itt2uqmtH4/lhr-nitro/playback/m/r4biafvbqa/r4biafvbqa/cenc.mpd?|drmScheme=clearkey&drmLicense=20fd7254c1081959b87419998343f5b6:27e05685757ecc63d3d351a89aba009e",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Hearts",
@@ -1007,6 +1000,20 @@
           "url": "http://193.47.62.55/hls/QZZZAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd?|drmScheme=clearkey&drmLicense=2e9158a7b948e41f672ee627bc414175:648ba12a3cbc420208b8f4a4554a191c",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd?|drmScheme=clearkey&drmLicense=2e9158a7b948e41f672ee627bc414175:648ba12a3cbc420208b8f4a4554a191c",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -1061,6 +1068,13 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://a191live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvUBhprGwVUA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtY2ZjYi03NTZiLWIxMTktOWEzZjU3YTFlOTExGQE4oQWhAnghL3BsYXliYWNrL20vcXppbnQ5YXFyZi9xemludDlhcXJmWCDbJmZxJwiNz8QRr28ECQqD1lC8WPjD4Dzb_8vGA8Y78w/fra-nitro/playback/m/qzint9aqrf/qzint9aqrf/cenc.mpd?|drmScheme=clearkey&drmLicense=78ef6eab9eae24b9e3c13975670788f5:21fe2f868bdd4d3752c8620d0b28fe65",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Brighton",
@@ -1106,6 +1120,13 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://a179live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvkBhprGwVkA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGQtMGYzOC03NWNhLWJjZDUtYzgyZDU1NGQ2MWM0GQE4oQWhAnghL3BsYXliYWNrL20vZmFic2EwY25uZi9mYWJzYTBjbm5mWCB5EisZvc9zAO8MUUwYNoGKtd6o9Aa-GCa4ZR92lbq85A/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd?|drmScheme=clearkey&drmLicense=5775bb43da2fba3abd0881c51c87e719:94f932b6b7a1401aff51558e6e6e4fe5",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Aarhus",
@@ -1135,6 +1156,195 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796925857
+    },
+    {
+      "EntityId": 21005,
+      "VideoName": "AZ Alkmaar vs Sturm Graz",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch AZ Alkmaar vs Sturm Graz live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841241540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841241540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "az alkmaar-vs-strum graz-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21004,
+      "VideoName": "Omonoia vs Celtic",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Omonoia vs Celtic live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796840787540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796840787540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "omonoia-vs-celtic-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21003,
+      "VideoName": "H. Beer-Sheva vs Juventus",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch H. Beer-Sheva vs Juventus live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796840396540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796840396540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "h. beer-sheva-vs-juventus-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21002,
+      "VideoName": "Celje vs Olympiacos",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Celje vs Olympiacos live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796840080540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796840080540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "celje-vs-olympiacos-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21001,
+      "VideoName": "Jagiellonia Bialystok vs Palace",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Jagiellonia Bialystok vs Palace live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796839753540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796839753540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "jagiellonia-bialystok-vs-palace-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 21000,
+      "VideoName": "Rennes vs Dinamo Zagreb",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Rennes vs Dinamo Zagreb live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796839477540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796839477540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "rennes-vs-dinamo-zagreb-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20999,
+      "VideoName": "Marseille vs Celta",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Marseille vs Celta live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796839207540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796839207540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "marseille-vs-celta-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20998,
+      "VideoName": "Anderlecht vs Hoffenheim",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Anderlecht vs Hoffenheim live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796838959540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796838959540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "anderlecht-vs-hoffenheim-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20997,
+      "VideoName": "Ararat-Armenia vs NEC",
+      "CategoryName": "UEFA Europa League 2026/27",
+      "StageName": "MATCHDAY 5",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Ararat-Armenia vs NEC live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796838818540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796838818540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 905,
+      "UrlSlug": "ararat-armenia-vs-nec-uel-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 4044,
@@ -5493,6 +5703,22 @@
       "sources": []
     },
     {
+      "EntityId": 20663,
+      "VideoName": "Le Havre vs Le Mans",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-13 01:45:00",
+      "Description": "Watch Le Havre vs Le Mans live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Le Havre vs Le Mans match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809505540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809505540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "le havre-vs-le mans-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 20665,
       "VideoName": "Nice vs Lens",
       "CategoryName": "French Ligue 1 2026/27",
@@ -5521,22 +5747,6 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "brest-vs-troyes-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20663,
-      "VideoName": "Le Havre vs Le Mans",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-13 01:45:00",
-      "Description": "Watch Le Havre vs Le Mans live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Le Havre vs Le Mans match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809505540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809505540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "le havre-vs-le mans-ligue-one-live-match",
       "stream_url": "",
       "sources": []
     },
