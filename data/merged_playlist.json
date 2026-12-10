@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:00 AM 10-12-2026",
+    "LastUpdate": "09:01 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 3,
     "UpcomingCount": 357
   },
   "Matches": [
+    {
+      "EntityId": 1090558728,
+      "VideoName": "1st T20I",
+      "CategoryName": "Cricket",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 09:01:12",
+      "Description": "Watch 1st T20I live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796796222472479_NZ-W_vs_BAN-W_1st-T20I_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796796222472479_NZ-W_vs_BAN-W_1st-T20I_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9460,
+      "UrlSlug": "cricket-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914136~acl=/*~id=12147253804018728200327011042780~hmac=caf79ba3d24ecf318153f4dd7247c2c16c4300137a9da8143462ec197f7fcacf",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914136~acl=/*~id=12147253804018728200327011042780~hmac=caf79ba3d24ecf318153f4dd7247c2c16c4300137a9da8143462ec197f7fcacf"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796871672
+    },
     {
       "EntityId": 3671,
       "VideoName": "Australia vs New Zealand",
