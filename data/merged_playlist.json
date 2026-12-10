@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:59 PM 10-12-2026",
+    "LastUpdate": "05:00 PM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 3,
     "UpcomingCount": 357
   },
   "Matches": [
+    {
+      "EntityId": 1090558422,
+      "VideoName": "Kerala Blasters FC vs Sporting Club Delhi",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 17:00:52",
+      "Description": "Watch Kerala Blasters FC vs Sporting Club Delhi live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796943248~acl=/*~id=15602051099899894209460914422340~hmac=c42b78e49c9fa21648b70ba23aed79ec488b8d26bd975ea70975e120246ca1c8",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796943248~acl=/*~id=15602051099899894209460914422340~hmac=c42b78e49c9fa21648b70ba23aed79ec488b8d26bd975ea70975e120246ca1c8"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796943248~acl=/*~id=15602051099899894209460914422340~hmac=c42b78e49c9fa21648b70ba23aed79ec488b8d26bd975ea70975e120246ca1c8"
+        },
+        {
+          "label": "Malayalam",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796943248~acl=/*~id=15602051099899894209460914422340~hmac=c42b78e49c9fa21648b70ba23aed79ec488b8d26bd975ea70975e120246ca1c8"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1796900452
+    },
     {
       "EntityId": 1090558418,
       "VideoName": "AfrAsia Bank Mauritius Open - Day 1",
@@ -23,11 +54,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796939611~acl=/*~id=35048268787171118554047000634023~hmac=e062a297aebf2d07c783f99c50ec8a6455b7ab7cc79f17152e727af46e56958c",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796943248~acl=/*~id=15602051099899894209460914422340~hmac=c42b78e49c9fa21648b70ba23aed79ec488b8d26bd975ea70975e120246ca1c8",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796939611~acl=/*~id=35048268787171118554047000634023~hmac=e062a297aebf2d07c783f99c50ec8a6455b7ab7cc79f17152e727af46e56958c"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796943248~acl=/*~id=15602051099899894209460914422340~hmac=c42b78e49c9fa21648b70ba23aed79ec488b8d26bd975ea70975e120246ca1c8"
         }
       ],
       "Provider": "SonyLiv",
