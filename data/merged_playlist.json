@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:54 PM 10-12-2026",
+    "LastUpdate": "06:55 PM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 5,
-    "UpcomingCount": 355
+    "UpcomingCount": 354
   },
   "Matches": [
     {
@@ -6186,26 +6186,6 @@
           }
         }
       ],
-      "Team1Name": "Australia",
-      "Team2Name": "New Zealand",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
-    },
-    {
-      "EntityId": 3747,
-      "VideoName": "Australia vs New Zealand",
-      "CategoryName": "Trans-Tasman Trophy",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-11 08:20:00",
-      "Description": "Watch Australia vs New Zealand — Trans-Tasman Trophy. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187746/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9730,
-      "UrlSlug": "trans-tasman-trophy",
-      "stream_url": "",
-      "sources": [],
       "Team1Name": "Australia",
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
