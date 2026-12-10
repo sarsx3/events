@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:34 PM 10-12-2026",
+    "LastUpdate": "11:35 PM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 14,
-    "UpcomingCount": 347
+    "LiveCount": 32,
+    "UpcomingCount": 329
   },
   "Matches": [
     {
@@ -198,6 +198,862 @@
           "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
       ]
+    },
+    {
+      "EntityId": 3680,
+      "VideoName": "Celje vs Olympiacos",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Celje vs Olympiacos — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2413/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=1131127f89450e1947cd2aa5c2bf2e25&wsABSTime=1796963025",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=1131127f89450e1947cd2aa5c2bf2e25&wsABSTime=1796963025",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796919830-0-0-5cb525cc9e30bced91416292032bc872",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.59/hls/LFFAF.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Celje",
+      "Team2Name": "Olympiacos",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2413/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3245/image"
+    },
+    {
+      "EntityId": 3681,
+      "VideoName": "AZ Alkmaar vs Sturm Graz",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch AZ Alkmaar vs Sturm Graz — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2950/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=87fdb5007ccde3bcbf33a7aa8b56e107&wsABSTime=1796962796",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=87fdb5007ccde3bcbf33a7aa8b56e107&wsABSTime=1796962796",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "http://193.47.62.41/hls/GIIIAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "AZ Alkmaar",
+      "Team2Name": "Sturm Graz",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2950/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2051/image"
+    },
+    {
+      "EntityId": 3682,
+      "VideoName": "Marseille vs RC Celta",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Marseille vs RC Celta — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1641/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796919782-0-0-4bdc5ba266caa6f46ecd56615679dae0",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796921170-0-0-1dfedafd5a7ae9099483bfd7bc8751b3",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=0704663c1e0429c8a137d11104a8e46b&txTime=6b1b1d66",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "http://193.47.62.44/hls/GIIIAAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Marseille",
+      "Team2Name": "RC Celta",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/1641/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2821/image"
+    },
+    {
+      "EntityId": 3683,
+      "VideoName": "Rennes vs Dinamo Zagreb",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Rennes vs Dinamo Zagreb — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1658/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=049bcdb46ca5e65be2497973cf067811&wsABSTime=1796963113",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=049bcdb46ca5e65be2497973cf067811&wsABSTime=1796963113",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796921230-0-0-9f52ed7e4760b01e453243baeb5c31f9",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0b1db1173239fe700798f96b773fc72d&wsABSTime=1796921007",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "http://193.47.62.44/hls/GIIIAAAQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Rennes",
+      "Team2Name": "Dinamo Zagreb",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/1658/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2032/image"
+    },
+    {
+      "EntityId": 3684,
+      "VideoName": "Jagiellonia vs Crystal Palace",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Jagiellonia vs Crystal Palace — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/7691/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796919738-0-0-a5be0dccf761c2b8954da9e591f95adc",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1796920990-0-0-b7f4cf18ece4922a9a18216c873715c0",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1796920990-0-0-b110a6e109ecc36cc8dac9f1a3d00d9e",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "http://193.47.62.59/hls/LFFAAF.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Jagiellonia",
+      "Team2Name": "Crystal Palace",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/7691/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/7/image"
+    },
+    {
+      "EntityId": 3685,
+      "VideoName": "Omonia vs Celtic",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Omonia vs Celtic — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3395/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd?|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+      "sources": [
+        {
+          "label": "TNT SPORTS - aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd?|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "http://193.47.62.50/hls/LFFAAAF.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Omonia",
+      "Team2Name": "Celtic",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3395/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2352/image"
+    },
+    {
+      "EntityId": 3686,
+      "VideoName": "Hapoel Beer Sheva vs Juventus",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Hapoel Beer Sheva vs Juventus — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/5202/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel5.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-5.flv?auth_key=3000001796919729-0-0-92d9cec9121d1397e4507222c7908a28",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "http://193.47.62.59/hls/LFFF.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Hapoel Beer Sheva",
+      "Team2Name": "Juventus",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/5202/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2687/image"
+    },
+    {
+      "EntityId": 3687,
+      "VideoName": "FC Ararat-Armenia vs N.E.C.",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch FC Ararat-Armenia vs N.E.C. — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/262229/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=c7c887ba0f5b635d393834ac4f5f56a3&wsABSTime=1796962785",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=c7c887ba0f5b635d393834ac4f5f56a3&wsABSTime=1796962785",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796919591-0-0-60d6f95ed97aa598469408efdc0022be",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.41/hls/GIIIA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "FC Ararat-Armenia",
+      "Team2Name": "N.E.C.",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/262229/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2962/image"
+    },
+    {
+      "EntityId": 3688,
+      "VideoName": "Anderlecht vs Hoffenheim",
+      "CategoryName": "UEFA Europa League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Anderlecht vs Hoffenheim — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2900/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9386,
+      "UrlSlug": "uefa-europa-league",
+      "stream_url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796920810-0-0-fc68f3f77f151a30cca5c66163340af3",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796920810-0-0-fc68f3f77f151a30cca5c66163340af3",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://pull.niues.live/live/stream-603914_lhd.m3u8?auth_key=1796920750-0-0-9b3cdea06cd10ff86f88ce8deed550bd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "http://193.47.62.44/hls/GIIIAAAQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Anderlecht",
+      "Team2Name": "Hoffenheim",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2900/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2569/image"
+    },
+    {
+      "EntityId": 3690,
+      "VideoName": "Trabzonspor vs Jablonec",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Trabzonspor vs Jablonec — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3051/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+      "sources": [
+        {
+          "label": "NOVA1 SPORTS FHD",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796919971-0-0-a2fc26605a9f2ee73c31b098e2084f75",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/NFFFFAAAQQAQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Trabzonspor",
+      "Team2Name": "Jablonec",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3051/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2205/image"
+    },
+    {
+      "EntityId": 3691,
+      "VideoName": "Brann vs Braga",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Brann vs Braga — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1159/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796919628-0-0-946d48179c659c75c662a9cf7b069fa8",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/NFFFF.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Brann",
+      "Team2Name": "Braga",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/1159/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2999/image"
+    },
+    {
+      "EntityId": 3692,
+      "VideoName": "Freiburg vs Panathinaikos",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Freiburg vs Panathinaikos — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2538/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796919935-0-0-e151d14ad85f625c4aa5eea12f5b44b9",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796921410-0-0-2f305828aead47751206deef0258eb5a",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "http://193.47.62.41/hls/GIII.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Freiburg",
+      "Team2Name": "Panathinaikos",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2538/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3248/image"
+    },
+    {
+      "EntityId": 3693,
+      "VideoName": "Riga vs Atalanta",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Riga vs Atalanta — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/162368/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=30da33eafee464c9d1ffcca1010ca806&wsABSTime=1796963115",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=30da33eafee464c9d1ffcca1010ca806&wsABSTime=1796963115",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796919921-0-0-f6dff3bf566c9df878214d9ec395e575",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live1.quickscoreboardz.com/live/channel13/playlist.m3u8?wsSecret=ea63eb39a8d5d12dc16e6a818f6d8bb1&wsABSTime=1796922082",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "http://193.47.62.55/hls/NFFFFAAAQQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Riga",
+      "Team2Name": "Atalanta",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/162368/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2686/image"
+    },
+    {
+      "EntityId": 3694,
+      "VideoName": "Lincoln Red Imps vs FC Midtjylland",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Lincoln Red Imps vs FC Midtjylland — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/126304/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796919769-0-0-2f4ee06351692e370ad33df5493a74cf",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/NFFFFAAAQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Lincoln Red Imps",
+      "Team2Name": "FC Midtjylland",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/126304/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/1289/image"
+    },
+    {
+      "EntityId": 3695,
+      "VideoName": "KuPS vs CSKA Sofia",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch KuPS vs CSKA Sofia — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2244/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796919760-0-0-09e485cfc5f8faf803321ab086c1d0f3",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/NFFFFAAAQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "KuPS",
+      "Team2Name": "CSKA Sofia",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2244/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3275/image"
+    },
+    {
+      "EntityId": 3696,
+      "VideoName": "Getafe vs Inter Escaldes",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch Getafe vs Inter Escaldes — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2859/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796919709-0-0-a9e6e90989a0e48fe371810535ec512c",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/NFFFFAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Getafe",
+      "Team2Name": "Inter Escaldes",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2859/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/37946/image"
+    },
+    {
+      "EntityId": 3697,
+      "VideoName": "FC Iberia 1999 vs Red Star Belgrade",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch FC Iberia 1999 vs Red Star Belgrade — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/116312/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "FC Iberia 1999",
+      "Team2Name": "Red Star Belgrade",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/116312/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/5149/image"
+    },
+    {
+      "EntityId": 3698,
+      "VideoName": "FC Copenhagen vs Lugano",
+      "CategoryName": "UEFA Conference League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-10 23:45:00",
+      "Description": "Watch FC Copenhagen vs Lugano — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1284/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9947,
+      "UrlSlug": "uefa-conference-league",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796919659-0-0-1fa152bca7454aa34f8e8e6045ff47e6",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/NFFFFA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "FC Copenhagen",
+      "Team2Name": "Lugano",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/1284/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2443/image"
     },
     {
       "EntityId": 3708,
@@ -7075,862 +7931,6 @@
       "Team2Name": "Twente",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/1291/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2955/image"
-    },
-    {
-      "EntityId": 3680,
-      "VideoName": "Celje vs Olympiacos",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Celje vs Olympiacos — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2413/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=1131127f89450e1947cd2aa5c2bf2e25&wsABSTime=1796963025",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=1131127f89450e1947cd2aa5c2bf2e25&wsABSTime=1796963025",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796919830-0-0-5cb525cc9e30bced91416292032bc872",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.59/hls/LFFAF.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Celje",
-      "Team2Name": "Olympiacos",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2413/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3245/image"
-    },
-    {
-      "EntityId": 3681,
-      "VideoName": "AZ Alkmaar vs Sturm Graz",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch AZ Alkmaar vs Sturm Graz — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2950/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=87fdb5007ccde3bcbf33a7aa8b56e107&wsABSTime=1796962796",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=87fdb5007ccde3bcbf33a7aa8b56e107&wsABSTime=1796962796",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "http://193.47.62.41/hls/GIIIAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "AZ Alkmaar",
-      "Team2Name": "Sturm Graz",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2950/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2051/image"
-    },
-    {
-      "EntityId": 3682,
-      "VideoName": "Marseille vs RC Celta",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Marseille vs RC Celta — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1641/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796919782-0-0-4bdc5ba266caa6f46ecd56615679dae0",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796921170-0-0-1dfedafd5a7ae9099483bfd7bc8751b3",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=0704663c1e0429c8a137d11104a8e46b&txTime=6b1b1d66",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 5",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 6",
-          "url": "http://193.47.62.44/hls/GIIIAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Marseille",
-      "Team2Name": "RC Celta",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/1641/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2821/image"
-    },
-    {
-      "EntityId": 3683,
-      "VideoName": "Rennes vs Dinamo Zagreb",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Rennes vs Dinamo Zagreb — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1658/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=049bcdb46ca5e65be2497973cf067811&wsABSTime=1796963113",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=049bcdb46ca5e65be2497973cf067811&wsABSTime=1796963113",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796921230-0-0-9f52ed7e4760b01e453243baeb5c31f9",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0b1db1173239fe700798f96b773fc72d&wsABSTime=1796921007",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "http://193.47.62.44/hls/GIIIAAAQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Rennes",
-      "Team2Name": "Dinamo Zagreb",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/1658/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2032/image"
-    },
-    {
-      "EntityId": 3684,
-      "VideoName": "Jagiellonia vs Crystal Palace",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Jagiellonia vs Crystal Palace — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/7691/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796919738-0-0-a5be0dccf761c2b8954da9e591f95adc",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1796920990-0-0-b7f4cf18ece4922a9a18216c873715c0",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1796920990-0-0-b110a6e109ecc36cc8dac9f1a3d00d9e",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 5",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 6",
-          "url": "http://193.47.62.59/hls/LFFAAF.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Jagiellonia",
-      "Team2Name": "Crystal Palace",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/7691/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/7/image"
-    },
-    {
-      "EntityId": 3685,
-      "VideoName": "Omonia vs Celtic",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Omonia vs Celtic — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3395/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd?|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-      "sources": [
-        {
-          "label": "TNT SPORTS - aq",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd?|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "http://193.47.62.50/hls/LFFAAAF.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Omonia",
-      "Team2Name": "Celtic",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3395/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2352/image"
-    },
-    {
-      "EntityId": 3686,
-      "VideoName": "Hapoel Beer Sheva vs Juventus",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Hapoel Beer Sheva vs Juventus — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/5202/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel5.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-5.flv?auth_key=3000001796919729-0-0-92d9cec9121d1397e4507222c7908a28",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "http://193.47.62.59/hls/LFFF.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Hapoel Beer Sheva",
-      "Team2Name": "Juventus",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/5202/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2687/image"
-    },
-    {
-      "EntityId": 3687,
-      "VideoName": "FC Ararat-Armenia vs N.E.C.",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch FC Ararat-Armenia vs N.E.C. — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/262229/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=c7c887ba0f5b635d393834ac4f5f56a3&wsABSTime=1796962785",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=c7c887ba0f5b635d393834ac4f5f56a3&wsABSTime=1796962785",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796919591-0-0-60d6f95ed97aa598469408efdc0022be",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.41/hls/GIIIA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "FC Ararat-Armenia",
-      "Team2Name": "N.E.C.",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/262229/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2962/image"
-    },
-    {
-      "EntityId": 3688,
-      "VideoName": "Anderlecht vs Hoffenheim",
-      "CategoryName": "UEFA Europa League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Anderlecht vs Hoffenheim — UEFA Europa League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2900/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9386,
-      "UrlSlug": "uefa-europa-league",
-      "stream_url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796920810-0-0-fc68f3f77f151a30cca5c66163340af3",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796920810-0-0-fc68f3f77f151a30cca5c66163340af3",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://pull.niues.live/live/stream-603914_lhd.m3u8?auth_key=1796920750-0-0-9b3cdea06cd10ff86f88ce8deed550bd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "http://193.47.62.44/hls/GIIIAAAQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Anderlecht",
-      "Team2Name": "Hoffenheim",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2900/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2569/image"
-    },
-    {
-      "EntityId": 3690,
-      "VideoName": "Trabzonspor vs Jablonec",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Trabzonspor vs Jablonec — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3051/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-      "sources": [
-        {
-          "label": "NOVA1 SPORTS FHD",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796919971-0-0-a2fc26605a9f2ee73c31b098e2084f75",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/NFFFFAAAQQAQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Trabzonspor",
-      "Team2Name": "Jablonec",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3051/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2205/image"
-    },
-    {
-      "EntityId": 3691,
-      "VideoName": "Brann vs Braga",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Brann vs Braga — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1159/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796919628-0-0-946d48179c659c75c662a9cf7b069fa8",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/NFFFF.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Brann",
-      "Team2Name": "Braga",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/1159/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2999/image"
-    },
-    {
-      "EntityId": 3692,
-      "VideoName": "Freiburg vs Panathinaikos",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Freiburg vs Panathinaikos — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2538/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796919935-0-0-e151d14ad85f625c4aa5eea12f5b44b9",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796921410-0-0-2f305828aead47751206deef0258eb5a",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 5",
-          "url": "http://193.47.62.41/hls/GIII.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Freiburg",
-      "Team2Name": "Panathinaikos",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2538/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3248/image"
-    },
-    {
-      "EntityId": 3693,
-      "VideoName": "Riga vs Atalanta",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Riga vs Atalanta — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/162368/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=30da33eafee464c9d1ffcca1010ca806&wsABSTime=1796963115",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=30da33eafee464c9d1ffcca1010ca806&wsABSTime=1796963115",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796919921-0-0-f6dff3bf566c9df878214d9ec395e575",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://live1.quickscoreboardz.com/live/channel13/playlist.m3u8?wsSecret=ea63eb39a8d5d12dc16e6a818f6d8bb1&wsABSTime=1796922082",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 4",
-          "url": "http://193.47.62.55/hls/NFFFFAAAQQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Riga",
-      "Team2Name": "Atalanta",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/162368/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2686/image"
-    },
-    {
-      "EntityId": 3694,
-      "VideoName": "Lincoln Red Imps vs FC Midtjylland",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Lincoln Red Imps vs FC Midtjylland — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/126304/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796919769-0-0-2f4ee06351692e370ad33df5493a74cf",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/NFFFFAAAQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Lincoln Red Imps",
-      "Team2Name": "FC Midtjylland",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/126304/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/1289/image"
-    },
-    {
-      "EntityId": 3695,
-      "VideoName": "KuPS vs CSKA Sofia",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch KuPS vs CSKA Sofia — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2244/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796919760-0-0-09e485cfc5f8faf803321ab086c1d0f3",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/NFFFFAAAQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "KuPS",
-      "Team2Name": "CSKA Sofia",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2244/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3275/image"
-    },
-    {
-      "EntityId": 3696,
-      "VideoName": "Getafe vs Inter Escaldes",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch Getafe vs Inter Escaldes — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2859/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796919709-0-0-a9e6e90989a0e48fe371810535ec512c",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/NFFFFAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Getafe",
-      "Team2Name": "Inter Escaldes",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2859/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/37946/image"
-    },
-    {
-      "EntityId": 3697,
-      "VideoName": "FC Iberia 1999 vs Red Star Belgrade",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch FC Iberia 1999 vs Red Star Belgrade — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/116312/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "FC Iberia 1999",
-      "Team2Name": "Red Star Belgrade",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/116312/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/5149/image"
-    },
-    {
-      "EntityId": 3698,
-      "VideoName": "FC Copenhagen vs Lugano",
-      "CategoryName": "UEFA Conference League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-10 23:45:00",
-      "Description": "Watch FC Copenhagen vs Lugano — UEFA Conference League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/1284/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9947,
-      "UrlSlug": "uefa-conference-league",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796919659-0-0-1fa152bca7454aa34f8e8e6045ff47e6",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/NFFFFA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "FC Copenhagen",
-      "Team2Name": "Lugano",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/1284/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2443/image"
     }
   ]
 }
