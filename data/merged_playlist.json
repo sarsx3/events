@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:22 PM 10-12-2026",
+    "LastUpdate": "10:23 PM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 7,
     "UpcomingCount": 348
   },
   "Matches": [
@@ -401,65 +401,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796911337
-    },
-    {
-      "EntityId": 3704,
-      "VideoName": "Chennaiyin vs Churchill Brothers",
-      "CategoryName": "Indian Super League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-10 20:00:00",
-      "Description": "Watch Chennaiyin vs Churchill Brothers — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174590/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9199,
-      "UrlSlug": "indian-super-league",
-      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd?|drmScheme=clearkey&drmLicense=9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd",
-      "sources": [
-        {
-          "label": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd?|drmScheme=clearkey&drmLicense=9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd?|drmScheme=clearkey&drmLicense=9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-7.flv?auth_key=3000001796905277-0-0-abbf5754522bb96188c3028980f8f426",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/KKKIa.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Chennaiyin",
-      "Team2Name": "Churchill Brothers",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/40078/image"
     },
     {
       "EntityId": 4044,
