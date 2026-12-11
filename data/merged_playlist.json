@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:45 AM 12-12-2026",
+    "LastUpdate": "12:46 AM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 5,
     "UpcomingCount": 362
   },
   "Matches": [
@@ -260,27 +260,6 @@
       "Team2Name": "Amed SK",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/77629/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/207011/image"
-    },
-    {
-      "EntityId": 21091,
-      "VideoName": "Zouad vs Diani",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL MENA",
-      "EventStartDate": "2026-12-11 20:00:00",
-      "Description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Zouad-vs-Diani-live",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4110,
