@@ -1,75 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:56 PM 11-12-2026",
+    "LastUpdate": "01:57 PM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
-    "UpcomingCount": 368
+    "LiveCount": 4,
+    "UpcomingCount": 369
   },
   "Matches": [
-    {
-      "EntityId": 1,
-      "VideoName": "South Africa Women vs India Women",
-      "CategoryName": "Test International, Women",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-11 14:00:00",
-      "Description": "Watch South Africa Women vs India Women — Test International, Women. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/213118/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9358,
-      "UrlSlug": "test-international-women",
-      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-      "sources": [
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "SKY CRICKET - aq",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
-          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
-          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "South Africa Women",
-      "Team2Name": "India Women",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/213119/image"
-    },
     {
       "EntityId": 1090559023,
       "VideoName": "Pakistan vs Thailand",
@@ -7524,6 +7464,80 @@
       "Team2Name": "Al Fateh",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/56027/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/56023/image"
+    },
+    {
+      "EntityId": 1,
+      "VideoName": "South Africa Women vs India Women",
+      "CategoryName": "Test International, Women",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-11 15:00:00",
+      "Description": "Watch South Africa Women vs India Women — Test International, Women. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/213118/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9358,
+      "UrlSlug": "test-international-women",
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "SKY CRICKET - aq",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
+          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
+          "drmScheme": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY=",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd?|drmScheme=clearkey&drmLicense=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd?|drmScheme=clearkey&drmLicense=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "South Africa Women",
+      "Team2Name": "India Women",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/213119/image"
     },
     {
       "EntityId": 3749,
