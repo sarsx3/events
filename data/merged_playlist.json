@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:17 PM 11-12-2026",
+    "LastUpdate": "04:18 PM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -5049,6 +5049,26 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3051/image"
     },
     {
+      "EntityId": 3871,
+      "VideoName": "South Africa vs Bangladesh",
+      "CategoryName": "T20 International",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-13 22:00:00",
+      "Description": "Watch South Africa vs Bangladesh — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9267,
+      "UrlSlug": "t20-international",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "South Africa",
+      "Team2Name": "Bangladesh",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
+    },
+    {
       "EntityId": 3847,
       "VideoName": "AZ Alkmaar vs N.E.C.",
       "CategoryName": "Eredivisie",
@@ -5507,26 +5527,6 @@
       "Team2Name": "FC Heidenheim",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2542/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/5885/image"
-    },
-    {
-      "EntityId": 3871,
-      "VideoName": "South Africa vs Bangladesh",
-      "CategoryName": "T20 International",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-13 18:30:00",
-      "Description": "Watch South Africa vs Bangladesh — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9267,
-      "UrlSlug": "t20-international",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "South Africa",
-      "Team2Name": "Bangladesh",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     },
     {
       "EntityId": 3837,
@@ -6203,6 +6203,26 @@
       "Team2Name": "Galatasaray",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/7040/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3061/image"
+    },
+    {
+      "EntityId": 3814,
+      "VideoName": "South Africa vs Bangladesh",
+      "CategoryName": "T20 International",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 22:00:00",
+      "Description": "Watch South Africa vs Bangladesh — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9267,
+      "UrlSlug": "t20-international",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "South Africa",
+      "Team2Name": "Bangladesh",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     },
     {
       "EntityId": 3792,
@@ -7003,26 +7023,6 @@
       "Team2Name": "Reading",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/134/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/28/image"
-    },
-    {
-      "EntityId": 3814,
-      "VideoName": "South Africa vs Bangladesh",
-      "CategoryName": "T20 International",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 18:30:00",
-      "Description": "Watch South Africa vs Bangladesh — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9267,
-      "UrlSlug": "t20-international",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "South Africa",
-      "Team2Name": "Bangladesh",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     },
     {
       "EntityId": 3785,
