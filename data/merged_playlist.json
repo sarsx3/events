@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:51 PM 11-12-2026",
+    "LastUpdate": "02:52 PM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 5,
     "UpcomingCount": 367
   },
   "Matches": [
@@ -148,52 +148,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1796965252
-    },
-    {
-      "EntityId": 3748,
-      "VideoName": "Pakistan Women U19 vs Thailand Women U19",
-      "CategoryName": "ACC Women's U19 Asia Cup",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-11 11:00:00",
-      "Description": "Watch Pakistan Women U19 vs Thailand Women U19 — ACC Women's U19 Asia Cup. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187754/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9670,
-      "UrlSlug": "acc-women-s-u19-asia-cup",
-      "stream_url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
-      "sources": [
-        {
-          "label": "Server 1",
-          "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8"
-        },
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd?|drmScheme=clearkey&drmLicense=0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd?|drmScheme=clearkey&drmLicense=0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "sonyliv - (bd)",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Pakistan Women U19",
-      "Team2Name": "Thailand Women U19",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187754/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/4730/image"
     },
     {
       "EntityId": 3671,
