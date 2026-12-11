@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:00 PM 11-12-2026",
+    "LastUpdate": "04:01 PM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -17,17 +17,17 @@
       "StageName": "Live",
       "EventStartDate": "2026-12-11 15:03:19",
       "Description": "Watch India vs Indonesia live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030964/1796979105992401_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030964/1796979105992401_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030909/1796906470343697_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030909/1796906470343697_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797025711~acl=/*~id=62211952920874338005854756919733~hmac=c363a04901fcf18dfaed46d78d4b608e369f4b3bb9bb2e5e27924710eb9a7d39",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797022061~acl=/*~id=99000354464665745694596990657657~hmac=bc333793de0fe9b3b31e9155c3e1b179a56d6d3ed32904743853a6f17b9b8b52",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797025711~acl=/*~id=62211952920874338005854756919733~hmac=c363a04901fcf18dfaed46d78d4b608e369f4b3bb9bb2e5e27924710eb9a7d39"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797022061~acl=/*~id=99000354464665745694596990657657~hmac=bc333793de0fe9b3b31e9155c3e1b179a56d6d3ed32904743853a6f17b9b8b52"
         }
       ],
       "Provider": "SonyLiv",
@@ -46,11 +46,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797025711~acl=/*~id=62211952920874338005854756919733~hmac=c363a04901fcf18dfaed46d78d4b608e369f4b3bb9bb2e5e27924710eb9a7d39",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797022061~acl=/*~id=99000354464665745694596990657657~hmac=bc333793de0fe9b3b31e9155c3e1b179a56d6d3ed32904743853a6f17b9b8b52",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797025711~acl=/*~id=62211952920874338005854756919733~hmac=c363a04901fcf18dfaed46d78d4b608e369f4b3bb9bb2e5e27924710eb9a7d39"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797022061~acl=/*~id=99000354464665745694596990657657~hmac=bc333793de0fe9b3b31e9155c3e1b179a56d6d3ed32904743853a6f17b9b8b52"
         }
       ],
       "Provider": "SonyLiv",
