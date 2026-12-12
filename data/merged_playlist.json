@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:59 PM 12-12-2026",
+    "LastUpdate": "08:00 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -10,6 +10,33 @@
     "UpcomingCount": 334
   },
   "Matches": [
+    {
+      "EntityId": 1090559055,
+      "VideoName": "Inter Kashi vs NorthEast United FC",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-12 20:00:52",
+      "Description": "Watch Inter Kashi vs NorthEast United FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797126973~acl=/*~id=45411058944028927469117771099376~hmac=bc686168bea7ef969547ab91beef0b538174d1ef1a169c8d3752346b701a4b8a",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797126973~acl=/*~id=45411058944028927469117771099376~hmac=bc686168bea7ef969547ab91beef0b538174d1ef1a169c8d3752346b701a4b8a"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797126973~acl=/*~id=45411058944028927469117771099376~hmac=bc686168bea7ef969547ab91beef0b538174d1ef1a169c8d3752346b701a4b8a"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797084052
+    },
     {
       "EntityId": 3788,
       "VideoName": "Inter Kashi vs Northeast United",
@@ -822,29 +849,6 @@
           "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 1090559051,
-      "VideoName": "AfrAsia Bank Mauritius Open - Day 3",
-      "CategoryName": "Golf",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-12 15:00:46",
-      "Description": "Watch AfrAsia Bank Mauritius Open - Day 3 live from Golf. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Golf online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9232,
-      "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797066046
     },
     {
       "EntityId": 1,
