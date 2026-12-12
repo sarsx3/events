@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:01 PM 12-12-2026",
+    "LastUpdate": "07:02 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -10,6 +10,27 @@
     "UpcomingCount": 336
   },
   "Matches": [
+    {
+      "EntityId": 20758,
+      "VideoName": "Levante vs Alaves",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 16",
+      "EventStartDate": "2026-12-12 19:00:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Levante vs Alaves live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/17969823311020x576.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--levante-vs-alaves-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3800,
       "VideoName": "Levante vs Alaves",
@@ -672,29 +693,6 @@
       ]
     },
     {
-      "EntityId": 1090559052,
-      "VideoName": "Bangladesh vs Sri Lanka",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-12 15:00:46",
-      "Description": "Watch Bangladesh vs Sri Lanka live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797066046
-    },
-    {
       "EntityId": 1090559051,
       "VideoName": "AfrAsia Bank Mauritius Open - Day 3",
       "CategoryName": "Golf",
@@ -707,11 +705,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2"
         }
       ],
       "Provider": "SonyLiv",
@@ -5743,6 +5741,22 @@
       "Team2Logo": "https://cricketvectors.akamaized.net/Teams/M5.png"
     },
     {
+      "EntityId": 20667,
+      "VideoName": "Lorient vs LOSC",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-13 20:00:00",
+      "Description": "Watch Lorient vs LOSC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs LOSC match will take place on 13-Dec, Sunday, at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818365540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "lorient-vs-losc-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3820,
       "VideoName": "Sunderland vs Nottingham Forest",
       "CategoryName": "Premier League",
@@ -7619,22 +7633,6 @@
       "Team2Name": "Venezia",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2719/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2688/image"
-    },
-    {
-      "EntityId": 20758,
-      "VideoName": "Levante vs Alaves",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 16",
-      "EventStartDate": "2026-12-12 19:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Levante vs Alaves live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/17969823311020x576.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--levante-vs-alaves-live",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
