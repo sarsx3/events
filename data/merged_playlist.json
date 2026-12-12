@@ -1,15 +1,52 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:19 AM 13-12-2026",
+    "LastUpdate": "02:20 AM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 15,
-    "UpcomingCount": 284
+    "LiveCount": 16,
+    "UpcomingCount": 283
   },
   "Matches": [
+    {
+      "EntityId": 3849,
+      "VideoName": "Gil Vicente vs Sporting",
+      "CategoryName": "Liga Portugal",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-13 02:30:00",
+      "Description": "Watch Gil Vicente vs Sporting — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3010/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9861,
+      "UrlSlug": "liga-portugal",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001797103267-0-0-f5e2b8f0b83ba03b2d28ecf50491adf0",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Gil Vicente",
+      "Team2Name": "Sporting",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3001/image"
+    },
     {
       "EntityId": 20759,
       "VideoName": "Betis vs Racing Santander",
@@ -6434,43 +6471,6 @@
       "UrlSlug": "ufc fight night-oliveira vs lopes-live",
       "stream_url": "",
       "sources": []
-    },
-    {
-      "EntityId": 3849,
-      "VideoName": "Gil Vicente vs Sporting",
-      "CategoryName": "Liga Portugal",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-13 02:30:00",
-      "Description": "Watch Gil Vicente vs Sporting — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3010/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9861,
-      "UrlSlug": "liga-portugal",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001797103267-0-0-f5e2b8f0b83ba03b2d28ecf50491adf0",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Gil Vicente",
-      "Team2Name": "Sporting",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3001/image"
     }
   ]
 }
