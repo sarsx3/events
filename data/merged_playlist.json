@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:59 PM 12-12-2026",
+    "LastUpdate": "04:00 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -46,6 +46,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "fancode - Aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Melbourne Renegades",
@@ -87,11 +94,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797112436~acl=/*~id=84288389359804478328012466633753~hmac=65979679c02c2e06de65838b30cdecabe8d527fcf025588ea3365592b6303ac4",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797112436~acl=/*~id=84288389359804478328012466633753~hmac=65979679c02c2e06de65838b30cdecabe8d527fcf025588ea3365592b6303ac4"
         }
       ],
       "Provider": "SonyLiv",
@@ -110,11 +117,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797112436~acl=/*~id=84288389359804478328012466633753~hmac=65979679c02c2e06de65838b30cdecabe8d527fcf025588ea3365592b6303ac4",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797112436~acl=/*~id=84288389359804478328012466633753~hmac=65979679c02c2e06de65838b30cdecabe8d527fcf025588ea3365592b6303ac4"
         }
       ],
       "Provider": "SonyLiv",
