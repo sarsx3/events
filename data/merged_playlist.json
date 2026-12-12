@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:03 AM 13-12-2026",
+    "LastUpdate": "02:04 AM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -10,6 +10,27 @@
     "UpcomingCount": 285
   },
   "Matches": [
+    {
+      "EntityId": 20759,
+      "VideoName": "Betis vs Racing Santander",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 16",
+      "EventStartDate": "2026-12-13 02:00:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Betis vs Racing Santander live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985545540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985545540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--betis-vs-racing-santander-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3843,
       "VideoName": "PEC Zwolle vs Excelsior",
@@ -698,27 +719,6 @@
       "Team2Name": "Energie Cottbus",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2595/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2532/image"
-    },
-    {
-      "EntityId": 20754,
-      "VideoName": "Malaga vs Barcelona",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 16",
-      "EventStartDate": "2026-12-12 23:30:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Malaga vs Barcelona live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985480540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985480540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--malaga-vs-barcelona-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 21096,
@@ -3922,6 +3922,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
     },
     {
+      "EntityId": 20712,
+      "VideoName": "Australia vs New Zealand",
+      "CategoryName": "New Zealand Tour of Australia 2026/27",
+      "StageName": "2nd Test",
+      "EventStartDate": "2026-12-17 06:30:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1404,
+      "UrlSlug": "aus-vs-nz-2nd-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3942,
       "VideoName": "Australia vs New Zealand",
       "CategoryName": "ICC Test Championship",
@@ -6452,28 +6468,29 @@
       "Status": "Upcoming",
       "CategoryId": 9861,
       "UrlSlug": "liga-portugal",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001797103267-0-0-f5e2b8f0b83ba03b2d28ecf50491adf0",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Gil Vicente",
       "Team2Name": "Sporting",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3001/image"
-    },
-    {
-      "EntityId": 20759,
-      "VideoName": "Betis vs Racing Santander",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 16",
-      "EventStartDate": "2026-12-13 02:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Betis vs Racing Santander live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985545540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985545540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--betis-vs-racing-santander-live",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
