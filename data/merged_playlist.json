@@ -1,15 +1,36 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:05 PM 12-12-2026",
+    "LastUpdate": "10:06 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 38,
+    "LiveCount": 40,
     "UpcomingCount": 302
   },
   "Matches": [
+    {
+      "EntityId": 20662,
+      "VideoName": "PSG vs Paris FC",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-12 22:15:00",
+      "Description": "Watch PSG vs Paris FC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The PSG vs Paris FC match will take place on 12-Dec, Saturday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1115,
+      "UrlSlug": "psg-vs-paris fc-ligue-one-live-match",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3778,
       "VideoName": "PSG vs Paris FC",
@@ -75,12 +96,76 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "beIN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "beIN SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd?|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "headers": {
+            "Referer": "https://www.tapmad.com/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "PSG",
       "Team2Name": "Paris FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/1644/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6070/image"
+    },
+    {
+      "EntityId": 21096,
+      "VideoName": "Boris Esperanca vs Samuel",
+      "CategoryName": "PFL 2026",
+      "StageName": "PFL Africa",
+      "EventStartDate": "2026-12-12 22:00:00",
+      "Description": "Watch Boris Esperanca vs Samuel live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Boris Esperanca vs Samuel fight will take place on 12-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796642760540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 275,
+      "UrlSlug": "pfl-2026-Boris-Esperanca-vs-Samuel-live",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20677,
+      "VideoName": "Al-Nassr vs Al-Shabab",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2026-12-12 22:00:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Nassr vs Al-Shabab live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978959540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796978959540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--al-nassr-vs-al-shabab-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 3809,
@@ -95,8 +180,33 @@
       "Status": "Live",
       "CategoryId": 9721,
       "UrlSlug": "super-lig",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-7.flv?auth_key=3000001797088842-0-0-5fd1ea7cef28b5f347341f3953d34719",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.44/hls/J000AAAAQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Eyupspor",
       "Team2Name": "Galatasaray",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/7040/image",
@@ -1733,27 +1843,6 @@
       "Team2Name": "Venezia",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2719/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2688/image"
-    },
-    {
-      "EntityId": 20758,
-      "VideoName": "Levante vs Alaves",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 16",
-      "EventStartDate": "2026-12-12 19:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Levante vs Alaves live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/17969823311020x576.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--levante-vs-alaves-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 1,
@@ -6292,6 +6381,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2822/image"
     },
     {
+      "EntityId": 20669,
+      "VideoName": "OL vs Marseille",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-14 01:45:00",
+      "Description": "Watch OL vs Marseille live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The OL vs Marseille match will take place on 14-Dec, Monday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818787540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818787540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "ol-vs-marseille-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3873,
       "VideoName": "Lyon vs Marseille",
       "CategoryName": "Ligue 1",
@@ -6412,6 +6517,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/190328/image"
     },
     {
+      "EntityId": 20760,
+      "VideoName": "Real Sociedad vs Getafe",
+      "CategoryName": "LaLiga 2026/27",
+      "StageName": "MATCHDAY 16",
+      "EventStartDate": "2026-12-13 23:30:00",
+      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Real Sociedad vs Getafe live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985769540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985769540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 827,
+      "UrlSlug": "laliga--real-sociedad-vs-getafe-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3855,
       "VideoName": "Real Sociedad vs Getafe",
       "CategoryName": "LaLiga",
@@ -6530,6 +6651,22 @@
       "Team2Name": "Bayern",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2569/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2672/image"
+    },
+    {
+      "EntityId": 20668,
+      "VideoName": "Rennes vs Monaco",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 14",
+      "EventStartDate": "2026-12-13 22:15:00",
+      "Description": "Watch Rennes vs Monaco live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Monaco match will take place on 13-Dec, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818529540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818530540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "rennes-vs-monaco-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3830,
@@ -7896,54 +8033,6 @@
       "Team2Name": "Sassuolo",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2793/image"
-    },
-    {
-      "EntityId": 20662,
-      "VideoName": "PSG vs Paris FC",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 14",
-      "EventStartDate": "2026-12-12 22:15:00",
-      "Description": "Watch PSG vs Paris FC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The PSG vs Paris FC match will take place on 12-Dec, Saturday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "psg-vs-paris fc-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21096,
-      "VideoName": "Boris Esperanca vs Samuel",
-      "CategoryName": "PFL 2026",
-      "StageName": "PFL Africa",
-      "EventStartDate": "2026-12-12 22:00:00",
-      "Description": "Watch Boris Esperanca vs Samuel live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Boris Esperanca vs Samuel fight will take place on 12-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796642760540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Boris-Esperanca-vs-Samuel-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20677,
-      "VideoName": "Al-Nassr vs Al-Shabab",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2026-12-12 22:00:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Nassr vs Al-Shabab live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978959540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796978959540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-nassr-vs-al-shabab-live",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
