@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:44 PM 12-12-2026",
+    "LastUpdate": "02:45 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -7232,6 +7232,26 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6063/image"
     },
     {
+      "EntityId": 3813,
+      "VideoName": "Melbourne Renegades vs Perth Scorchers",
+      "CategoryName": "Big Bash League",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-12 15:50:00",
+      "Description": "Watch Melbourne Renegades vs Perth Scorchers — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187761/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9036,
+      "UrlSlug": "big-bash-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Melbourne Renegades",
+      "Team2Name": "Perth Scorchers",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187761/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187735/image"
+    },
+    {
       "EntityId": 20815,
       "VideoName": "Melbourne Renegades vs Perth Scorchers",
       "CategoryName": "Big Bash League 2026/27",
@@ -7248,26 +7268,6 @@
       "sources": []
     },
     {
-      "EntityId": 3813,
-      "VideoName": "Melbourne Renegades vs Perth Scorchers",
-      "CategoryName": "Big Bash League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-12 15:10:00",
-      "Description": "Watch Melbourne Renegades vs Perth Scorchers — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187761/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9036,
-      "UrlSlug": "big-bash-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Melbourne Renegades",
-      "Team2Name": "Perth Scorchers",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187761/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187735/image"
-    },
-    {
       "EntityId": 3812,
       "VideoName": "Bangladesh Women U19 vs Sri Lanka Women U19",
       "CategoryName": "DP World Women's U19 Asia Cup",
@@ -7280,8 +7280,30 @@
       "Status": "Upcoming",
       "CategoryId": 9247,
       "UrlSlug": "dp-world-women-s-u19-asia-cup",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - (bd)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797107581~acl=/*~id=96840191079988580996410624222818~hmac=87eacdc75d4e4f18d4b12d4b41824ded20f874b46b0339bf3245e9100164bfa2",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Bangladesh Women U19",
       "Team2Name": "Sri Lanka Women U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187744/image",
