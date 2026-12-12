@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:59 PM 12-12-2026",
+    "LastUpdate": "06:00 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -309,11 +309,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842"
         }
       ],
       "Provider": "SonyLiv",
@@ -332,11 +332,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797116070~acl=/*~id=80779225920410431387855716477225~hmac=4e8d8958bc1b9d602c8416957efb2726bec04a9893d278cdcad7fb343b6d5647"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797119702~acl=/*~id=65379512417888791238121327062299~hmac=4a87e24d79d5945e5402ef125b65b3d7a669b08a8e47a7cc74b84415328c0842"
         }
       ],
       "Provider": "SonyLiv",
