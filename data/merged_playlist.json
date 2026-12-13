@@ -1,36 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:02 AM 13-12-2026",
+    "LastUpdate": "08:03 AM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 11,
     "UpcomingCount": 283
   },
   "Matches": [
-    {
-      "EntityId": 20688,
-      "VideoName": "Oliveira vs Lopes",
-      "CategoryName": "UFC 2026",
-      "StageName": "UFC 335",
-      "EventStartDate": "2026-12-13 08:00:00",
-      "Description": "UFC Fight Night Live: Watch Oliveira vs Lopes live online on tapmad. Enjoy watching Oliveira vs Lopes live streaming online in Bangladesh with full match highlights. The fight will start at 08:00 AM on 13-Dec. Boost your adrenaline by watching the  contenders fighting for the title. Witness the fastest knockouts, deadliest fight nights, and bloodiest battles of renowned superstars of mixed martial arts. tapmad will be streaming UFC fights live in Bangladesh via app, web, or smart tv.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796297219540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796297219540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 265,
-      "UrlSlug": "ufc fight night-oliveira vs lopes-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 1090559173,
       "VideoName": "UFC 335 - Oliveira vs Lopes",
@@ -44,27 +23,27 @@
       "Status": "Live",
       "CategoryId": 9992,
       "UrlSlug": "fight-sports-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797170003~acl=/*~id=54007250806109638464727804972140~hmac=aad6b9471b8331021f7bcd118745a68d710e089c25847354d1375a30e93e5b4f",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797166363~acl=/*~id=67962426834557376973866880611472~hmac=89ffa3994f493b224b2f69a8d78d857b139ad60970a7772e19c3a1d02e6d9d30",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797170003~acl=/*~id=54007250806109638464727804972140~hmac=aad6b9471b8331021f7bcd118745a68d710e089c25847354d1375a30e93e5b4f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797166363~acl=/*~id=67962426834557376973866880611472~hmac=89ffa3994f493b224b2f69a8d78d857b139ad60970a7772e19c3a1d02e6d9d30"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797170003~acl=/*~id=54007250806109638464727804972140~hmac=aad6b9471b8331021f7bcd118745a68d710e089c25847354d1375a30e93e5b4f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797166363~acl=/*~id=67962426834557376973866880611472~hmac=89ffa3994f493b224b2f69a8d78d857b139ad60970a7772e19c3a1d02e6d9d30"
         },
         {
           "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797170003~acl=/*~id=54007250806109638464727804972140~hmac=aad6b9471b8331021f7bcd118745a68d710e089c25847354d1375a30e93e5b4f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797166363~acl=/*~id=67962426834557376973866880611472~hmac=89ffa3994f493b224b2f69a8d78d857b139ad60970a7772e19c3a1d02e6d9d30"
         },
         {
           "label": "Telugu",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797170003~acl=/*~id=54007250806109638464727804972140~hmac=aad6b9471b8331021f7bcd118745a68d710e089c25847354d1375a30e93e5b4f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797166363~acl=/*~id=67962426834557376973866880611472~hmac=89ffa3994f493b224b2f69a8d78d857b139ad60970a7772e19c3a1d02e6d9d30"
         },
         {
           "label": "Kannada",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797170003~acl=/*~id=54007250806109638464727804972140~hmac=aad6b9471b8331021f7bcd118745a68d710e089c25847354d1375a30e93e5b4f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797166363~acl=/*~id=67962426834557376973866880611472~hmac=89ffa3994f493b224b2f69a8d78d857b139ad60970a7772e19c3a1d02e6d9d30"
         }
       ],
       "Provider": "SonyLiv",
@@ -735,27 +714,6 @@
       "Team2Name": "Energie Cottbus",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2595/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2532/image"
-    },
-    {
-      "EntityId": 20711,
-      "VideoName": "Australia vs New Zealand",
-      "CategoryName": "New Zealand Tour of Australia 2026/27",
-      "StageName": "1st Test",
-      "EventStartDate": "2026-12-09 08:20:00",
-      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1404,
-      "UrlSlug": "aus-vs-nz-1st-test-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4110,
@@ -3918,22 +3876,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187736/image"
     },
     {
-      "EntityId": 20705,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "England Tour of South Africa 2026/27",
-      "StageName": "1st Test",
-      "EventStartDate": "2026-12-17 14:00:00",
-      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1403,
-      "UrlSlug": "sa-vs-eng-1st-test-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3943,
       "VideoName": "South Africa vs England",
       "CategoryName": "ICC Test Championship",
@@ -3952,22 +3894,6 @@
       "Team2Name": "England",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
-    },
-    {
-      "EntityId": 21151,
-      "VideoName": "Knockout Stage - Draw",
-      "CategoryName": "AFC Champions League Two 2026/27",
-      "StageName": "Knockout",
-      "EventStartDate": "2026-12-17 13:00:00",
-      "Description": "Watch Knockout Stage - Draw live online on tapmad. The AFC Champions League Two Knockout Stage - Draw match is scheduled to take place on 17-Dec,  at 01:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796803595540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796803595540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 829,
-      "UrlSlug": "afc-champions-league-two",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 20712,
@@ -6338,6 +6264,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/4730/image"
     },
     {
+      "EntityId": 20711,
+      "VideoName": "Australia vs New Zealand",
+      "CategoryName": "New Zealand Tour of Australia 2026/27",
+      "StageName": "1st Test",
+      "EventStartDate": "2026-12-13 08:20:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1404,
+      "UrlSlug": "aus-vs-nz-1st-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3671,
       "VideoName": "Australia vs New Zealand",
       "CategoryName": "Trans-Tasman Trophy",
@@ -6450,6 +6392,22 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
+    },
+    {
+      "EntityId": 20688,
+      "VideoName": "Oliveira vs Lopes",
+      "CategoryName": "UFC 2026",
+      "StageName": "UFC 335",
+      "EventStartDate": "2026-12-13 08:00:00",
+      "Description": "UFC Fight Night Live: Watch Oliveira vs Lopes live online on tapmad. Enjoy watching Oliveira vs Lopes live streaming online in Bangladesh with full match highlights. The fight will start at 08:00 AM on 13-Dec. Boost your adrenaline by watching the  contenders fighting for the title. Witness the fastest knockouts, deadliest fight nights, and bloodiest battles of renowned superstars of mixed martial arts. tapmad will be streaming UFC fights live in Bangladesh via app, web, or smart tv.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796297219540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796297219540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 265,
+      "UrlSlug": "ufc fight night-oliveira vs lopes-live",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
