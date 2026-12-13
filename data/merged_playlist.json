@@ -1,15 +1,72 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:19 AM 14-12-2026",
+    "LastUpdate": "02:20 AM 14-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
-    "UpcomingCount": 234
+    "LiveCount": 12,
+    "UpcomingCount": 232
   },
   "Matches": [
+    {
+      "EntityId": 3876,
+      "VideoName": "USA vs Jamaica",
+      "CategoryName": "Friendly International",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-14 02:30:00",
+      "Description": "Watch USA vs Jamaica — Friendly International. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/4724/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9204,
+      "UrlSlug": "friendly-international",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797186327-0-0-bbfdeea522914085e3d341b762a0c44f",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "USA",
+      "Team2Name": "Jamaica",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/4724/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/4769/image"
+    },
+    {
+      "EntityId": 3881,
+      "VideoName": "Porto vs Amadora",
+      "CategoryName": "Liga Portugal",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-14 02:30:00",
+      "Description": "Watch Porto vs Amadora — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3002/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9861,
+      "UrlSlug": "liga-portugal",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Porto",
+      "Team2Name": "Amadora",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3035/image"
+    },
     {
       "EntityId": 20753,
       "VideoName": "Real Madrid vs Osasuna",
@@ -5357,63 +5414,6 @@
       "Team2Name": "United Arab Emirates Women U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187756/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/4727/image"
-    },
-    {
-      "EntityId": 3876,
-      "VideoName": "USA vs Jamaica",
-      "CategoryName": "Friendly International",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-14 02:30:00",
-      "Description": "Watch USA vs Jamaica — Friendly International. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/4724/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9204,
-      "UrlSlug": "friendly-international",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797186327-0-0-bbfdeea522914085e3d341b762a0c44f",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "USA",
-      "Team2Name": "Jamaica",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/4724/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/4769/image"
-    },
-    {
-      "EntityId": 3881,
-      "VideoName": "Porto vs Amadora",
-      "CategoryName": "Liga Portugal",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-14 02:30:00",
-      "Description": "Watch Porto vs Amadora — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3002/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9861,
-      "UrlSlug": "liga-portugal",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Porto",
-      "Team2Name": "Amadora",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3035/image"
     }
   ]
 }
