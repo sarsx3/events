@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:16 PM 13-12-2026",
+    "LastUpdate": "03:17 PM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -65,6 +65,20 @@
         {
           "label": "sonyliv - (bd)",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd?|drmScheme=clearkey&drmLicense=deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd?|drmScheme=clearkey&drmLicense=deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
