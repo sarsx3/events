@@ -1,15 +1,36 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:31 AM 14-12-2026",
+    "LastUpdate": "04:32 AM 14-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 7,
     "UpcomingCount": 232
   },
   "Matches": [
+    {
+      "EntityId": 20870,
+      "VideoName": "Kerala Tigers vs Melbourne Wolves ",
+      "CategoryName": "Melbourne Super League Premiers 2026",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-14 04:30:00",
+      "Description": "Watch Melbourne Super League Premiers 2026 live on tapmad and enjoy exciting cricket action featuring competitive teams, thrilling performances, and unforgettable moments on the field. Follow the tournament as teams compete for the championship title, showcasing impressive batting, skillful bowling, and outstanding fielding. Catch all the cricket action in HD and watch free on tapmad via web, mobile app, or Smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796716139540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796716139540x302.jpg",
+      "IsFreeToWatch": true,
+      "Status": "Live",
+      "CategoryId": 1412,
+      "UrlSlug": "kerala-tigers-vs-melbourne-wolves-melbourne-super-league-premiers-2026-live",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 3876,
       "VideoName": "USA vs Jamaica",
