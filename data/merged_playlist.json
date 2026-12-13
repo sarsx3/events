@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:59 PM 13-12-2026",
+    "LastUpdate": "05:00 PM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 8,
     "UpcomingCount": 277
   },
   "Matches": [
+    {
+      "EntityId": 1090559232,
+      "VideoName": "Mumbai City FC vs East Bengal FC",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-13 17:00:46",
+      "Description": "Watch Mumbai City FC vs East Bengal FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26"
+        },
+        {
+          "label": "Bengali",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797159646
+    },
     {
       "EntityId": 3861,
       "VideoName": "Kocaelispor vs Genclerbirligi",
@@ -117,11 +148,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797198496~acl=/*~id=37037530577677734236603110789582~hmac=e9f699c401895979bdd65d37dd5119bfd64b0803c2be9e4a5d3dddd43f34d704",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797198496~acl=/*~id=37037530577677734236603110789582~hmac=e9f699c401895979bdd65d37dd5119bfd64b0803c2be9e4a5d3dddd43f34d704"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26"
         }
       ],
       "Provider": "SonyLiv",
@@ -274,11 +305,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797198496~acl=/*~id=37037530577677734236603110789582~hmac=e9f699c401895979bdd65d37dd5119bfd64b0803c2be9e4a5d3dddd43f34d704",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797198496~acl=/*~id=37037530577677734236603110789582~hmac=e9f699c401895979bdd65d37dd5119bfd64b0803c2be9e4a5d3dddd43f34d704"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26"
         }
       ],
       "Provider": "SonyLiv",
