@@ -1,15 +1,54 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:00 AM 13-12-2026",
+    "LastUpdate": "06:01 AM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 11,
     "UpcomingCount": 283
   },
   "Matches": [
+    {
+      "EntityId": 1090559173,
+      "VideoName": "UFC 335 - Oliveira vs Lopes",
+      "CategoryName": "Fight Sports",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-13 06:01:13",
+      "Description": "Watch UFC 335 - Oliveira vs Lopes live from Fight Sports. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Fight Sports online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9992,
+      "UrlSlug": "fight-sports-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797162718~acl=/*~id=37506208800396261215240057519850~hmac=3bc855a56a024acbd98309a89c4437430437cf9dbbc88e58544350441edb13d4",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797162718~acl=/*~id=37506208800396261215240057519850~hmac=3bc855a56a024acbd98309a89c4437430437cf9dbbc88e58544350441edb13d4"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797162718~acl=/*~id=37506208800396261215240057519850~hmac=3bc855a56a024acbd98309a89c4437430437cf9dbbc88e58544350441edb13d4"
+        },
+        {
+          "label": "Tamil",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797162718~acl=/*~id=37506208800396261215240057519850~hmac=3bc855a56a024acbd98309a89c4437430437cf9dbbc88e58544350441edb13d4"
+        },
+        {
+          "label": "Telugu",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797162718~acl=/*~id=37506208800396261215240057519850~hmac=3bc855a56a024acbd98309a89c4437430437cf9dbbc88e58544350441edb13d4"
+        },
+        {
+          "label": "Kannada",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797162718~acl=/*~id=37506208800396261215240057519850~hmac=3bc855a56a024acbd98309a89c4437430437cf9dbbc88e58544350441edb13d4"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797120073
+    },
     {
       "EntityId": 3849,
       "VideoName": "Gil Vicente vs Sporting",
