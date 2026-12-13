@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:06 AM 14-12-2026",
+    "LastUpdate": "01:07 AM 14-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -123,26 +123,10 @@
           }
         },
         {
-          "label": "hd quality 3",
+          "label": "hd quality",
           "url": "https://edge1.candyshop.st/live3/tv401879207/index.m3u8?st=SNoinKaOzjZYDgcUVPYSfg&e=1797197408",
           "headers": {
             "Referer": "https://in-streams.click/livetv/hls.php?stream=tv401879207",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "HD QUALITY",
-          "url": "https://hdl4.hzzdkj.cn/live/82872931.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "hd quality 2",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558631_gqzm.m3u8?auth_key=1797191221-0-0-58b3c21c9c5c0a822cb16ffeba7673c6&token=33eea838257434d4&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -5308,25 +5292,8 @@
       "Status": "Upcoming",
       "CategoryId": 9204,
       "UrlSlug": "friendly-international",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797186327-0-0-bbfdeea522914085e3d341b762a0c44f",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
+      "stream_url": "",
+      "sources": [],
       "Team1Name": "USA",
       "Team2Name": "Jamaica",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/4724/image",
