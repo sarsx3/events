@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:03 PM 13-12-2026",
+    "LastUpdate": "12:04 PM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 5,
     "UpcomingCount": 281
   },
   "Matches": [
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797184562~acl=/*~id=08539140201285543520968726374604~hmac=0be7270f852d43cb0c539be1689e3f4d6dd3a86745d4b3c6307e303c60710627",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797184562~acl=/*~id=08539140201285543520968726374604~hmac=0be7270f852d43cb0c539be1689e3f4d6dd3a86745d4b3c6307e303c60710627"
         }
       ],
       "Provider": "SonyLiv",
@@ -223,66 +223,6 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
-    },
-    {
-      "EntityId": 20688,
-      "VideoName": "Oliveira vs Lopes",
-      "CategoryName": "UFC 2026",
-      "StageName": "UFC 335",
-      "EventStartDate": "2026-12-13 08:00:00",
-      "Description": "UFC Fight Night Live: Watch Oliveira vs Lopes live online on tapmad. Enjoy watching Oliveira vs Lopes live streaming online in Bangladesh with full match highlights. The fight will start at 08:00 AM on 13-Dec. Boost your adrenaline by watching the  contenders fighting for the title. Witness the fastest knockouts, deadliest fight nights, and bloodiest battles of renowned superstars of mixed martial arts. tapmad will be streaming UFC fights live in Bangladesh via app, web, or smart tv.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796297219540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796297219540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 265,
-      "UrlSlug": "ufc fight night-oliveira vs lopes-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 1090559173,
-      "VideoName": "UFC 335 - Oliveira vs Lopes",
-      "CategoryName": "Fight Sports",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-13 06:01:13",
-      "Description": "Watch UFC 335 - Oliveira vs Lopes live from Fight Sports. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Fight Sports online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9992,
-      "UrlSlug": "fight-sports-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-          "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-          "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-          "label": "Telugu",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-          "label": "Kannada",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797120073
     },
     {
       "EntityId": 20711,
