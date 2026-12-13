@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:03 PM 13-12-2026",
+    "LastUpdate": "07:04 PM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 16,
+    "LiveCount": 17,
     "UpcomingCount": 267
   },
   "Matches": [
+    {
+      "EntityId": 1090559214,
+      "VideoName": "India vs Pakistan",
+      "CategoryName": "Cricket",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-13 19:04:14",
+      "Description": "Watch India vs Pakistan live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9460,
+      "UrlSlug": "cricket-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797167054
+    },
     {
       "EntityId": 3853,
       "VideoName": "Atl. Madrid vs Valencia",
@@ -75,13 +98,6 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "label": "fancode - Aq",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
         }
       ],
       "Team1Name": "Atl. Madrid",
@@ -109,14 +125,6 @@
           "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=3695833fc0290f3fe147f10843a1fc88&wsABSTime=1797207650",
           "headers": {
             "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "low quality",
-          "url": "http://193.47.62.44/hls/LUUUAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
@@ -559,19 +567,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797209398~acl=/*~id=70775782891064011089055805752194~hmac=a00fcbd6f1fb867970955ec5c11690cd8a694f38fbcd699c3fd5f8879b234f83",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797209398~acl=/*~id=70775782891064011089055805752194~hmac=a00fcbd6f1fb867970955ec5c11690cd8a694f38fbcd699c3fd5f8879b234f83"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797209398~acl=/*~id=70775782891064011089055805752194~hmac=a00fcbd6f1fb867970955ec5c11690cd8a694f38fbcd699c3fd5f8879b234f83"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e"
         },
         {
           "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797209398~acl=/*~id=70775782891064011089055805752194~hmac=a00fcbd6f1fb867970955ec5c11690cd8a694f38fbcd699c3fd5f8879b234f83"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e"
         }
       ],
       "Provider": "SonyLiv",
@@ -780,11 +788,11 @@
       "Status": "Live",
       "CategoryId": 9232,
       "UrlSlug": "golf-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797209398~acl=/*~id=70775782891064011089055805752194~hmac=a00fcbd6f1fb867970955ec5c11690cd8a694f38fbcd699c3fd5f8879b234f83",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797209398~acl=/*~id=70775782891064011089055805752194~hmac=a00fcbd6f1fb867970955ec5c11690cd8a694f38fbcd699c3fd5f8879b234f83"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797206367~acl=/*~id=56508103937121507770536543279879~hmac=967b13068d819c5f308d0dd83d55db2883f94743f5d7d93ecf9c3148c2fceb5e"
         }
       ],
       "Provider": "SonyLiv",
