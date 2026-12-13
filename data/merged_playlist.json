@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:45 PM 13-12-2026",
+    "LastUpdate": "06:46 PM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -5996,8 +5996,17 @@
       "Status": "Upcoming",
       "CategoryId": 9491,
       "UrlSlug": "laliga-2",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=3695833fc0290f3fe147f10843a1fc88&wsABSTime=1797207650",
+      "sources": [
+        {
+          "label": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=3695833fc0290f3fe147f10843a1fc88&wsABSTime=1797207650",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Eibar",
       "Team2Name": "Sporting Gijon",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2839/image",
@@ -6016,8 +6025,17 @@
       "Status": "Upcoming",
       "CategoryId": 9721,
       "UrlSlug": "super-lig",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1.quickscoreboardz.com/live/channel36.flv?wsSecret=7babb2eb2fa638785fa43d64bd5cb207&wsABSTime=1797207669",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel36.flv?wsSecret=7babb2eb2fa638785fa43d64bd5cb207&wsABSTime=1797207669",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel36/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Goztepe",
       "Team2Name": "Konyaspor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3054/image",
@@ -6036,8 +6054,25 @@
       "Status": "Upcoming",
       "CategoryId": 9721,
       "UrlSlug": "super-lig",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797164409-0-0-ebc4c289d9a65ed1f70f962115212105",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Rizespor",
       "Team2Name": "Başakşehir",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3064/image",
