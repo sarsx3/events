@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:33 PM 14-12-2026",
+    "LastUpdate": "01:34 PM 14-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -155,22 +155,6 @@
       "Team2Name": "Al Hilal",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/21895/image"
-    },
-    {
-      "EntityId": 17099,
-      "VideoName": "Al-Riyadh vs Al-Hilal",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 9",
-      "EventStartDate": "2026-12-21 20:45:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Riyadh vs Al-Hilal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1792147708540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-riyadh-vs-al-hilal-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4104,
@@ -1071,22 +1055,6 @@
       "Team2Name": "TBC",
       "Team1Logo": "",
       "Team2Logo": ""
-    },
-    {
-      "EntityId": 20821,
-      "VideoName": "Perth Scorchers vs Hobart Hurricanes",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-20 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs HH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 7th T20 is scheduled to be played on 20-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796892056540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796892056540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "per-vs-hh-7th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4100,
@@ -2289,22 +2257,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/7040/image"
     },
     {
-      "EntityId": 20717,
-      "VideoName": "India vs Sri Lanka",
-      "CategoryName": "Sri Lanka Tour of India 2026",
-      "StageName": "3rd ODI",
-      "EventStartDate": "2026-12-19 14:30:00",
-      "Description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd ODI is scheduled to be played on 19-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886853540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1405,
-      "UrlSlug": "ind-vs-sl-3rd-odi-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4058,
       "VideoName": "India vs Sri Lanka",
       "CategoryName": "ICC ODI Championship",
@@ -2323,22 +2275,6 @@
       "Team2Name": "Sri Lanka",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187756/image"
-    },
-    {
-      "EntityId": 20820,
-      "VideoName": "Sydney Thunder vs Sydney Sixers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-19 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs SYS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 6th T20 is scheduled to be played on 19-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796894469540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796894469540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sct-vs-sys-6th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4057,
@@ -2679,22 +2615,6 @@
       "Team2Name": "TBC",
       "Team1Logo": "",
       "Team2Logo": ""
-    },
-    {
-      "EntityId": 20819,
-      "VideoName": "Melbourne Stars vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-18 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The STA vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 5th T20 is scheduled to be played on 18-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796287146540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sta-vs-ads-5th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3999,
@@ -3235,6 +3155,22 @@
       "Team2Name": "Abha Club",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/21895/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/168090/image"
+    },
+    {
+      "EntityId": 20681,
+      "VideoName": "Al-Riyadh vs Al-Ittihad",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 16",
+      "EventStartDate": "2026-12-17 20:45:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Riyadh vs Al-Ittihad live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231273540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797231273540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--al-riyadh-vs-al-ittihad-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3933,
@@ -3821,6 +3757,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2848/image"
     },
     {
+      "EntityId": 20680,
+      "VideoName": "Al-Fayha vs Al-Nassr",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 16",
+      "EventStartDate": "2026-12-16 23:30:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Fayha vs Al-Nassr live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231196540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797231196540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--al-fayha-vs-al-nassr-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 3907,
       "VideoName": "Al Feiha vs Al-Nassr",
       "CategoryName": "Saudi League",
@@ -4363,6 +4315,54 @@
       "Team2Name": "Indonesia Women U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187754/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/4829/image"
+    },
+    {
+      "EntityId": 20393,
+      "VideoName": "PWD Sports Club vs Arambagh Krira Shangha",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 8",
+      "EventStartDate": "2026-12-15 14:30:00",
+      "Description": "Watch PWD Sports Club vs Arambagh Krira Shangha in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The PWD Sports Club vs Arambagh Krira Shangha match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232193540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232193540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20392,
+      "VideoName": "Mohammedan SC Ltd vs City Club",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 8",
+      "EventStartDate": "2026-12-15 14:30:00",
+      "Description": "Watch Mohammedan SC Ltd vs City Club in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Mohammedan SC Ltd vs City Club match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232110540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232110540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20391,
+      "VideoName": "Dhaka Wanderers Club vs Bangladesh Police FC",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 8",
+      "EventStartDate": "2026-12-15 14:30:00",
+      "Description": "Watch Dhaka Wanderers Club vs Bangladesh Police FC in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Dhaka Wanderers Club vs Bangladesh Police FC match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232023540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232023540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 20816,
