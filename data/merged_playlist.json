@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:01 PM 15-12-2026",
+    "LastUpdate": "05:02 PM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 4,
     "UpcomingCount": 217
   },
   "Matches": [
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797375381~acl=/*~id=14119934639084621777440866056324~hmac=bb391d932ba12d797960d100d3721938b96f98dcd18774de0f25a9b0c92f346a",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797371136~acl=/*~id=39405737881065407706250408065486~hmac=4e94f4233cec87ac310db92fb2b17e1d9edaa0ca209868d5c5e3848bcb842998",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797375381~acl=/*~id=14119934639084621777440866056324~hmac=bb391d932ba12d797960d100d3721938b96f98dcd18774de0f25a9b0c92f346a"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797371136~acl=/*~id=39405737881065407706250408065486~hmac=4e94f4233cec87ac310db92fb2b17e1d9edaa0ca209868d5c5e3848bcb842998"
         }
       ],
       "Provider": "SonyLiv",
@@ -74,48 +74,6 @@
       "Team2Name": "Indonesia Women U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187754/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/4829/image"
-    },
-    {
-      "EntityId": 20393,
-      "VideoName": "PWD Sports Club vs Arambagh Krira Shangha",
-      "CategoryName": "Federation Cup 2026/27",
-      "StageName": "MATCHDAY 8",
-      "EventStartDate": "2026-12-15 14:30:00",
-      "Description": "Watch PWD Sports Club vs Arambagh Krira Shangha in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The PWD Sports Club vs Arambagh Krira Shangha match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232193540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232193540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1106,
-      "UrlSlug": "federation-cup-football-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20391,
-      "VideoName": "Dhaka Wanderers Club vs Bangladesh Police FC",
-      "CategoryName": "Federation Cup 2026/27",
-      "StageName": "MATCHDAY 8",
-      "EventStartDate": "2026-12-15 14:30:00",
-      "Description": "Watch Dhaka Wanderers Club vs Bangladesh Police FC in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Dhaka Wanderers Club vs Bangladesh Police FC match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232023540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232023540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1106,
-      "UrlSlug": "federation-cup-football-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 20816,
