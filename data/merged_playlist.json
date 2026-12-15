@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:07 PM 15-12-2026",
+    "LastUpdate": "07:08 PM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 1,
     "UpcomingCount": 217
   },
   "Matches": [
@@ -30,48 +30,6 @@
           "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 3896,
-      "VideoName": "Pakistan Women U19 vs Indonesia Women U19",
-      "CategoryName": "DP World Women's U19 Asia Cup",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-15 15:00:00",
-      "Description": "Watch Pakistan Women U19 vs Indonesia Women U19 — DP World Women's U19 Asia Cup. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187754/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9247,
-      "UrlSlug": "dp-world-women-s-u19-asia-cup",
-      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6uvnyl7gy/out/v1/d417e4d6f9304906ba469d522ffb8dc9/cenc.mpd?|drmScheme=clearkey&drmLicense=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961",
-      "sources": [
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6uvnyl7gy/out/v1/d417e4d6f9304906ba469d522ffb8dc9/cenc.mpd?|drmScheme=clearkey&drmLicense=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6uvnyl7gy/out/v1/d417e4d6f9304906ba469d522ffb8dc9/cenc.mpd?|drmScheme=clearkey&drmLicense=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "sonyliv - aq",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797366892~acl=/*~id=36673177499013334767518785693709~hmac=16c84c8d9fb4a13a0165563b33992e4aa5c35e2699f660a06536108730783702",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Pakistan Women U19",
-      "Team2Name": "Indonesia Women U19",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187754/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/4829/image"
     },
     {
       "EntityId": 4110,
