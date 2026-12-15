@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:59 AM 15-12-2026",
+    "LastUpdate": "12:00 PM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de"
         }
       ],
       "Provider": "SonyLiv",
@@ -81,11 +81,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797357204~acl=/*~id=79025574472137253628497059904517~hmac=135ac5bbdb905a59e51aa547876257c6cf93104b3fd59aa17edd613808fe94de"
         }
       ],
       "Provider": "SonyLiv",
