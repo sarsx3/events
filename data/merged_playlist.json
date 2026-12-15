@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:00 AM 15-12-2026",
+    "LastUpdate": "09:01 AM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 8,
     "UpcomingCount": 220
   },
   "Matches": [
+    {
+      "EntityId": 1090559312,
+      "VideoName": "3rd T20I",
+      "CategoryName": "Cricket",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-15 09:01:13",
+      "Description": "Watch 3rd T20I live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9460,
+      "UrlSlug": "cricket-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797346286~acl=/*~id=71237158223573868801535091290491~hmac=519ad2593870ee04cfb46d30e34862859788c65e45c378f53b0c6af00693fde2",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797346286~acl=/*~id=71237158223573868801535091290491~hmac=519ad2593870ee04cfb46d30e34862859788c65e45c378f53b0c6af00693fde2"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797303673
+    },
     {
       "EntityId": 4119,
       "VideoName": "New Zealand Women vs Bangladesh Women",
