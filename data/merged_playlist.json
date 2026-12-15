@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:10 AM 15-12-2026",
+    "LastUpdate": "10:11 AM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 220
   },
   "Matches": [
@@ -32,55 +32,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1797303673
-    },
-    {
-      "EntityId": 4119,
-      "VideoName": "New Zealand Women vs Bangladesh Women",
-      "CategoryName": "Women's T20 International",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-15 09:00:00",
-      "Description": "Watch New Zealand Women vs Bangladesh Women — Women's T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187755/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9040,
-      "UrlSlug": "women-s-t20-international",
-      "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-      "sources": [
-        {
-          "label": "TNT SPORTS - aq",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "PRIME VIDEO FHD",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kpe3zqgw7e/out/v1/ee3513bea2ef4baabf6053107d424038/cenc.mpd?|drmScheme=clearkey&drmLicense=7335282ea3c0e0343582e1565184210f:27b657d143441f001d82454eab759708",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "WILLOW SPORTS",
-          "url": "https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "PRIME VIDEO FHD",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797356629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b07fef35c4c7973ff32d78c9adfa08fb20f29be8eb4a74c1c47832a0120ab70",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "New Zealand Women",
-      "Team2Name": "Bangladesh Women",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187755/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     },
     {
       "EntityId": 20878,
@@ -4428,7 +4379,7 @@
       "VideoName": "India Women U19 vs Thailand Women U19",
       "CategoryName": "DP World Women's U19 Asia Cup",
       "StageName": "Upcoming",
-      "EventStartDate": "2026-12-15 10:30:00",
+      "EventStartDate": "2026-12-15 11:00:00",
       "Description": "Watch India Women U19 vs Thailand Women U19 — DP World Women's U19 Asia Cup. Live streaming from Cricket event. Stream via app, web, or smart TV.",
       "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187765/image",
       "ThumbnailTV": "",
