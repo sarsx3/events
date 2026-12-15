@@ -1,36 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:02 PM 15-12-2026",
+    "LastUpdate": "02:03 PM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 219
   },
   "Matches": [
-    {
-      "EntityId": 20816,
-      "VideoName": "Brisbane Heat vs Sydney Sixers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-15 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs SYS brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd T20 is scheduled to be played on 15-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284995540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284995540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1421,
-      "UrlSlug": "brh-vs-sys-2nd-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 1090559343,
       "VideoName": "India vs Thailand",
@@ -2610,54 +2589,6 @@
       "Team2Logo": ""
     },
     {
-      "EntityId": 20396,
-      "VideoName": "Chattogram City FC vs Rahamatgonj MFS",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 9",
-      "EventStartDate": "2026-12-18 14:30:00",
-      "Description": "Watch Chattogram City FC vs Rahamatgonj MFS in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Chattogram City FC vs Rahamatgonj MFS match will take place on 18-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233693540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797233693540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20395,
-      "VideoName": "Brothers Union Ltd vs Bashundhara Kings",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 9",
-      "EventStartDate": "2026-12-18 14:30:00",
-      "Description": "Watch Brothers Union Ltd vs Bashundhara Kings in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Brothers Union Ltd vs Bashundhara Kings match will take place on 18-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233614540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797233614540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20819,
-      "VideoName": "Melbourne Stars vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-18 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The STA vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 5th T20 is scheduled to be played on 18-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796287146540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sta-vs-ads-5th-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 3999,
       "VideoName": "Melbourne Stars vs Adelaide Strikers",
       "CategoryName": "Big Bash League",
@@ -4388,6 +4319,54 @@
       "Team2Name": "Indonesia Women U19",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187754/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/4829/image"
+    },
+    {
+      "EntityId": 20393,
+      "VideoName": "PWD Sports Club vs Arambagh Krira Shangha",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 8",
+      "EventStartDate": "2026-12-15 14:30:00",
+      "Description": "Watch PWD Sports Club vs Arambagh Krira Shangha in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The PWD Sports Club vs Arambagh Krira Shangha match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232193540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232193540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20391,
+      "VideoName": "Dhaka Wanderers Club vs Bangladesh Police FC",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 8",
+      "EventStartDate": "2026-12-15 14:30:00",
+      "Description": "Watch Dhaka Wanderers Club vs Bangladesh Police FC in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Dhaka Wanderers Club vs Bangladesh Police FC match will take place on 15-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232023540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797232023540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20816,
+      "VideoName": "Brisbane Heat vs Sydney Sixers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-15 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs SYS brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd T20 is scheduled to be played on 15-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284995540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284995540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "brh-vs-sys-2nd-t20-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 3897,
