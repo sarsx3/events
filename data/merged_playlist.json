@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:02 PM 15-12-2026",
+    "LastUpdate": "04:03 PM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797368107~acl=/*~id=95238384953888741249083615113400~hmac=91fae2d6570c7232309c79c2f1221a915663c25c24dc8dc2173d492fc89aa464",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797371136~acl=/*~id=39405737881065407706250408065486~hmac=4e94f4233cec87ac310db92fb2b17e1d9edaa0ca209868d5c5e3848bcb842998",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797368107~acl=/*~id=95238384953888741249083615113400~hmac=91fae2d6570c7232309c79c2f1221a915663c25c24dc8dc2173d492fc89aa464"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797371136~acl=/*~id=39405737881065407706250408065486~hmac=4e94f4233cec87ac310db92fb2b17e1d9edaa0ca209868d5c5e3848bcb842998"
         }
       ],
       "Provider": "SonyLiv",
