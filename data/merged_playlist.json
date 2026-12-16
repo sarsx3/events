@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:00 PM 16-12-2026",
+    "LastUpdate": "10:01 PM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 9,
+    "LiveCount": 8,
     "UpcomingCount": 216
   },
   "Matches": [
@@ -259,58 +259,6 @@
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1797429795
-    },
-    {
-      "EntityId": 3903,
-      "VideoName": "Odisha vs SC Delhi",
-      "CategoryName": "Indian Super League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-16 20:00:00",
-      "Description": "Watch Odisha vs SC Delhi — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174592/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9199,
-      "UrlSlug": "indian-super-league",
-      "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48",
-      "sources": [
-        {
-          "label": "sonyliv - aq",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797427446-0-0-397d8e40a54031237b728a50be7aa793",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Odisha",
-      "Team2Name": "SC Delhi",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/174592/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/331840/image"
     },
     {
       "EntityId": 20716,
