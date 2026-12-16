@@ -1,38 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:00 AM 16-12-2026",
+    "LastUpdate": "11:01 AM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 204
   },
   "Matches": [
-    {
-      "EntityId": 1090559490,
-      "VideoName": "Bangladesh vs UAE",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-16 11:00:31",
-      "Description": "Watch Bangladesh vs UAE live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797440169~acl=/*~id=25635244576276178135327253401538~hmac=d9909289462f49fe5f54ee204e0e131bb3ec60f48b007492a92b4da12de5176c",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797440169~acl=/*~id=25635244576276178135327253401538~hmac=d9909289462f49fe5f54ee204e0e131bb3ec60f48b007492a92b4da12de5176c"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797397231
-    },
     {
       "EntityId": 3914,
       "VideoName": "Bangladesh Women U19 vs United Arab Emirates Women U19",
