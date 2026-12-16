@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:00 PM 16-12-2026",
+    "LastUpdate": "05:01 PM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 9,
     "UpcomingCount": 221
   },
   "Matches": [
+    {
+      "EntityId": 1090559495,
+      "VideoName": "Chennaiyin FC vs Inter Kashi",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-16 17:01:13",
+      "Description": "Watch Chennaiyin FC vs Inter Kashi live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797461396~acl=/*~id=27903072164145346805160106531012~hmac=667124c21bac6c241f011bd20a6d9de506804e2fbca403bf97d86ffb82739474",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797461396~acl=/*~id=27903072164145346805160106531012~hmac=667124c21bac6c241f011bd20a6d9de506804e2fbca403bf97d86ffb82739474"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797461396~acl=/*~id=27903072164145346805160106531012~hmac=667124c21bac6c241f011bd20a6d9de506804e2fbca403bf97d86ffb82739474"
+        },
+        {
+          "label": "Tamil",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797461396~acl=/*~id=27903072164145346805160106531012~hmac=667124c21bac6c241f011bd20a6d9de506804e2fbca403bf97d86ffb82739474"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797418873
+    },
     {
       "EntityId": 1090559492,
       "VideoName": "Sri Lanka vs Nepal",
@@ -23,11 +54,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797458329~acl=/*~id=92153123940366210957839513613016~hmac=81c8563add70175c32b7cb45e615db49d2d9fd88c0c4b39c408892816769be32",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797461396~acl=/*~id=27903072164145346805160106531012~hmac=667124c21bac6c241f011bd20a6d9de506804e2fbca403bf97d86ffb82739474",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797458329~acl=/*~id=92153123940366210957839513613016~hmac=81c8563add70175c32b7cb45e615db49d2d9fd88c0c4b39c408892816769be32"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797461396~acl=/*~id=27903072164145346805160106531012~hmac=667124c21bac6c241f011bd20a6d9de506804e2fbca403bf97d86ffb82739474"
         }
       ],
       "Provider": "SonyLiv",
