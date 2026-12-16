@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:01 PM 16-12-2026",
+    "LastUpdate": "07:02 PM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 9,
+    "LiveCount": 8,
     "UpcomingCount": 220
   },
   "Matches": [
@@ -75,46 +75,23 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797465039~acl=/*~id=29710078854306219004975838188303~hmac=8b791b2b7523137b50ff2e913e004d33cbe76c1b6b591467710483f9e6ade782",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797468678~acl=/*~id=01963959060995486614327823904003~hmac=e438599926d4b209c774053c7776f2bd4f0c30c9b46b196c79699315fe5c2d18",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797465039~acl=/*~id=29710078854306219004975838188303~hmac=8b791b2b7523137b50ff2e913e004d33cbe76c1b6b591467710483f9e6ade782"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797468678~acl=/*~id=01963959060995486614327823904003~hmac=e438599926d4b209c774053c7776f2bd4f0c30c9b46b196c79699315fe5c2d18"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797465039~acl=/*~id=29710078854306219004975838188303~hmac=8b791b2b7523137b50ff2e913e004d33cbe76c1b6b591467710483f9e6ade782"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797468678~acl=/*~id=01963959060995486614327823904003~hmac=e438599926d4b209c774053c7776f2bd4f0c30c9b46b196c79699315fe5c2d18"
         },
         {
           "label": "Tamil",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797465039~acl=/*~id=29710078854306219004975838188303~hmac=8b791b2b7523137b50ff2e913e004d33cbe76c1b6b591467710483f9e6ade782"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797468678~acl=/*~id=01963959060995486614327823904003~hmac=e438599926d4b209c774053c7776f2bd4f0c30c9b46b196c79699315fe5c2d18"
         }
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1797418873
-    },
-    {
-      "EntityId": 1090559492,
-      "VideoName": "Sri Lanka vs Nepal",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-16 15:02:15",
-      "Description": "Watch Sri Lanka vs Nepal live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797465039~acl=/*~id=29710078854306219004975838188303~hmac=8b791b2b7523137b50ff2e913e004d33cbe76c1b6b591467710483f9e6ade782",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797465039~acl=/*~id=29710078854306219004975838188303~hmac=8b791b2b7523137b50ff2e913e004d33cbe76c1b6b591467710483f9e6ade782"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797411735
     },
     {
       "EntityId": 3915,
