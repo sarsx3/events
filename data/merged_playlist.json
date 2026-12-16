@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:19 PM 16-12-2026",
+    "LastUpdate": "05:20 PM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 9,
-    "UpcomingCount": 221
+    "LiveCount": 10,
+    "UpcomingCount": 220
   },
   "Matches": [
+    {
+      "EntityId": 3902,
+      "VideoName": "Chennaiyin vs Inter Kashi",
+      "CategoryName": "Indian Super League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-16 17:30:00",
+      "Description": "Watch Chennaiyin vs Inter Kashi — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174590/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9199,
+      "UrlSlug": "indian-super-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Chennaiyin",
+      "Team2Name": "Inter Kashi",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/494686/image"
+    },
     {
       "EntityId": 1090559495,
       "VideoName": "Chennaiyin FC vs Inter Kashi",
@@ -2973,22 +2993,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/7040/image"
     },
     {
-      "EntityId": 20717,
-      "VideoName": "India vs Sri Lanka",
-      "CategoryName": "Sri Lanka Tour of India 2026",
-      "StageName": "3rd ODI",
-      "EventStartDate": "2026-12-19 14:30:00",
-      "Description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd ODI is scheduled to be played on 19-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886853540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1405,
-      "UrlSlug": "ind-vs-sl-3rd-odi-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4058,
       "VideoName": "India vs Sri Lanka",
       "CategoryName": "ICC ODI Championship",
@@ -3077,6 +3081,22 @@
       "Status": "Upcoming",
       "CategoryId": 438,
       "UrlSlug": "qualifying---sharjah",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21157,
+      "VideoName": "World Championship Endurance Race",
+      "CategoryName": "FEI Endurance World Championships 2026",
+      "StageName": "Match",
+      "EventStartDate": "2026-12-19 07:15:00",
+      "Description": "Watch FEI Endurance World Championship 2026 live on tapmad. Hosted at Butheeb International Endurance Village in Abu Dhabi, UAE, the prestigious championship brings the world's top endurance riders and horses together to compete for individual and team world titles. Experience an extraordinary test of stamina, strategy, horsemanship, and horse welfare across a challenging 160km desert course. Follow every stage, veterinary checkpoint, and championship moment. Watch FEI Endurance World Championship 2026 live in HD on tapmad via app, web, or Smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797417147540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797417147540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1480,
+      "UrlSlug": "fei-endurance-world-championship-butheeb-2026",
       "stream_url": "",
       "sources": []
     },
@@ -4751,26 +4771,6 @@
       "Team2Name": "Tenerife",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2822/image"
-    },
-    {
-      "EntityId": 3902,
-      "VideoName": "Chennaiyin vs Inter Kashi",
-      "CategoryName": "Indian Super League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-16 17:30:00",
-      "Description": "Watch Chennaiyin vs Inter Kashi — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174590/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9199,
-      "UrlSlug": "indian-super-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Chennaiyin",
-      "Team2Name": "Inter Kashi",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/494686/image"
     }
   ]
 }
