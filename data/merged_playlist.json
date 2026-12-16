@@ -1,67 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:37 PM 16-12-2026",
+    "LastUpdate": "07:38 PM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 6,
     "UpcomingCount": 220
   },
   "Matches": [
-    {
-      "EntityId": 3902,
-      "VideoName": "Chennaiyin vs Inter Kashi",
-      "CategoryName": "Indian Super League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-16 17:30:00",
-      "Description": "Watch Chennaiyin vs Inter Kashi — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/174590/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9199,
-      "UrlSlug": "indian-super-league",
-      "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28",
-      "sources": [
-        {
-          "label": "sonyliv - aq",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797420062-0-0-e38fdcf6c74564af9b0d75c811215400",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.41/hls/JRRRAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Chennaiyin",
-      "Team2Name": "Inter Kashi",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/494686/image"
-    },
     {
       "EntityId": 1090559495,
       "VideoName": "Chennaiyin FC vs Inter Kashi",
@@ -3873,6 +3821,26 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2825/image"
     },
     {
+      "EntityId": 3913,
+      "VideoName": "Andorra vs Tenerife",
+      "CategoryName": "Copa del Rey",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-18 00:00:00",
+      "Description": "Watch Andorra vs Tenerife — Copa del Rey. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/324871/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9095,
+      "UrlSlug": "copa-del-rey",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Andorra",
+      "Team2Name": "Tenerife",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2822/image"
+    },
+    {
       "EntityId": 3990,
       "VideoName": "Andorra vs Tenerife",
       "CategoryName": "Copa del Rey",
@@ -4695,26 +4663,6 @@
       "Team2Name": "SC Delhi",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/174592/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/331840/image"
-    },
-    {
-      "EntityId": 3913,
-      "VideoName": "Andorra vs Tenerife",
-      "CategoryName": "Copa del Rey",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-16 20:00:00",
-      "Description": "Watch Andorra vs Tenerife — Copa del Rey. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/324871/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9095,
-      "UrlSlug": "copa-del-rey",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Andorra",
-      "Team2Name": "Tenerife",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2822/image"
     }
   ]
 }
