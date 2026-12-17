@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:04 PM 17-12-2026",
+    "LastUpdate": "02:05 PM 17-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
-    "UpcomingCount": 194
+    "LiveCount": 7,
+    "UpcomingCount": 193
   },
   "Matches": [
+    {
+      "EntityId": 3944,
+      "VideoName": "Hobart Hurricanes vs Brisbane Heat",
+      "CategoryName": "Big Bash League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-17 14:15:00",
+      "Description": "Watch Hobart Hurricanes vs Brisbane Heat — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187759/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9036,
+      "UrlSlug": "big-bash-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Hobart Hurricanes",
+      "Team2Name": "Brisbane Heat",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187759/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187736/image"
+    },
     {
       "EntityId": 20705,
       "VideoName": "South Africa vs England",
@@ -4086,26 +4106,6 @@
       "UrlSlug": "hh-vs-brh-4th-t20-live",
       "stream_url": "",
       "sources": []
-    },
-    {
-      "EntityId": 3944,
-      "VideoName": "Hobart Hurricanes vs Brisbane Heat",
-      "CategoryName": "Big Bash League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-17 14:15:00",
-      "Description": "Watch Hobart Hurricanes vs Brisbane Heat — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187759/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9036,
-      "UrlSlug": "big-bash-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Hobart Hurricanes",
-      "Team2Name": "Brisbane Heat",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187759/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187736/image"
     }
   ]
 }
