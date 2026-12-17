@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:59 AM 18-12-2026",
+    "LastUpdate": "02:00 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 23,
+    "LiveCount": 24,
     "UpcomingCount": 165
   },
   "Matches": [
+    {
+      "EntityId": 1090559634,
+      "VideoName": "Panathinaikos FC vs Brighton & Hove Albion",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-18 02:00:33",
+      "Description": "Watch Panathinaikos FC vs Brighton & Hove Albion live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797580811~acl=/*~id=24582064114681800935232602109707~hmac=8d73d1ca83410c8d715da0f559a4d6b86af4bc541faeb4b41ce68be6fa89d152",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797580811~acl=/*~id=24582064114681800935232602109707~hmac=8d73d1ca83410c8d715da0f559a4d6b86af4bc541faeb4b41ce68be6fa89d152"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797537633
+    },
     {
       "EntityId": 3966,
       "VideoName": "Fleetwood Town vs Everton",
