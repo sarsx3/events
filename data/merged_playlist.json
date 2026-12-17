@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:00 PM 17-12-2026",
+    "LastUpdate": "11:01 PM 17-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 189
   },
   "Matches": [
@@ -230,37 +230,6 @@
       "Team2Name": "ILT T20",
       "Team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
       "Team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-    },
-    {
-      "EntityId": 1090559618,
-      "VideoName": "Bengaluru FC vs East Bengal FC",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-17 20:04:14",
-      "Description": "Watch Bengaluru FC vs East Bengal FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568"
-        },
-        {
-          "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568"
-        },
-        {
-          "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797516254
     },
     {
       "EntityId": 4138,
