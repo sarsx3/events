@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:01 AM 18-12-2026",
+    "LastUpdate": "05:02 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 24,
+    "LiveCount": 23,
     "UpcomingCount": 165
   },
   "Matches": [
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797587473~acl=/*~id=16728618229511575377517890841025~hmac=f0243919ded2529512b7e3e09911e9f17d7b965d90cf350fd4d2a32bdba7e12b",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797591109~acl=/*~id=28438497965872069491982396189530~hmac=75374647ce58ca1f9df4dd5f87ca4cd68684cf380b12447230cbf145b435cf9b",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797587473~acl=/*~id=16728618229511575377517890841025~hmac=f0243919ded2529512b7e3e09911e9f17d7b965d90cf350fd4d2a32bdba7e12b"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797591109~acl=/*~id=28438497965872069491982396189530~hmac=75374647ce58ca1f9df4dd5f87ca4cd68684cf380b12447230cbf145b435cf9b"
         }
       ],
       "Provider": "SonyLiv",
@@ -53,29 +53,6 @@
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 1090559634,
-      "VideoName": "Panathinaikos FC vs Brighton & Hove Albion",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-18 02:00:33",
-      "Description": "Watch Panathinaikos FC vs Brighton & Hove Albion live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797587473~acl=/*~id=16728618229511575377517890841025~hmac=f0243919ded2529512b7e3e09911e9f17d7b965d90cf350fd4d2a32bdba7e12b",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797587473~acl=/*~id=16728618229511575377517890841025~hmac=f0243919ded2529512b7e3e09911e9f17d7b965d90cf350fd4d2a32bdba7e12b"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797537633
     },
     {
       "EntityId": 3966,
