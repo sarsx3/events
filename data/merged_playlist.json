@@ -1,38 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:05 PM 18-12-2026",
+    "LastUpdate": "07:06 PM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 159
   },
   "Matches": [
-    {
-      "EntityId": 1090559743,
-      "VideoName": "India vs Bangladesh - Semi-Final",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-18 19:05:22",
-      "Description": "Watch India vs Bangladesh - Semi-Final live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797638387~acl=/*~id=32870176526250642201064919707306~hmac=832e0ecbea91098b9c69c6289567dd49927d8e4ed5e64c5a9d1603765f3b62ba",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797638387~acl=/*~id=32870176526250642201064919707306~hmac=832e0ecbea91098b9c69c6289567dd49927d8e4ed5e64c5a9d1603765f3b62ba"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797599122
-    },
     {
       "EntityId": 3988,
       "VideoName": "Al-Khaleej vs Diriyah",
