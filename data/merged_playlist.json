@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:47 PM 18-12-2026",
+    "LastUpdate": "06:48 PM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 160
   },
   "Matches": [
@@ -74,27 +74,6 @@
       "Team2Name": "Bangladesh U19-Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
-    },
-    {
-      "EntityId": 20819,
-      "VideoName": "Melbourne Stars vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-18 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The STA vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 5th T20 is scheduled to be played on 18-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796287146540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1421,
-      "UrlSlug": "sta-vs-ads-5th-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 3943,
@@ -1554,6 +1533,22 @@
       "Team2Name": "TBC",
       "Team1Logo": "",
       "Team2Logo": ""
+    },
+    {
+      "EntityId": 20821,
+      "VideoName": "Perth Scorchers vs Hobart Hurricanes",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-20 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs HH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 7th T20 is scheduled to be played on 20-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796892056540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796892056540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "per-vs-hh-7th-t20-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4100,
@@ -3485,22 +3480,6 @@
       "Team2Name": "ILT T20",
       "Team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
       "Team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-    },
-    {
-      "EntityId": 20683,
-      "VideoName": "Al-Khaleej vs Diriyah",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 16",
-      "EventStartDate": "2026-12-18 19:00:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Khaleej vs Diriyah live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231431540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797231431540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-khaleej-vs-diriyah-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 3988,
