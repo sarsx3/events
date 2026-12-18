@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:40 AM 18-12-2026",
+    "LastUpdate": "10:41 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -3532,8 +3532,30 @@
       "Status": "Upcoming",
       "CategoryId": 9247,
       "UrlSlug": "dp-world-women-s-u19-asia-cup",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd?|drmScheme=clearkey&drmLicense=cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd?|drmScheme=clearkey&drmLicense=cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd?|drmScheme=clearkey&drmLicense=cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "sonyliv - aq",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797611113~acl=/*~id=93915967944678290301219273140302~hmac=c97bfdfa0a9d568df8c3cd38b8d1a345f9e66c83db6d6572b846b76380be37e0",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Sri Lanka U19-Women",
       "Team2Name": "Pakistan U19-Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187756/image",
