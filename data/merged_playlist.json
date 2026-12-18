@@ -1,15 +1,120 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:19 PM 18-12-2026",
+    "LastUpdate": "11:20 PM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
-    "UpcomingCount": 193
+    "LiveCount": 7,
+    "UpcomingCount": 189
   },
   "Matches": [
+    {
+      "EntityId": 3985,
+      "VideoName": "Energie Cottbus vs Holstein Kiel",
+      "CategoryName": "Bundesliga 2",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-18 23:30:00",
+      "Description": "Watch Energie Cottbus vs Holstein Kiel — Bundesliga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2532/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9427,
+      "UrlSlug": "bundesliga-2",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797610853-0-0-8099a9f72597a5409560a75c4cd889d7",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.41/hls/ynnnq.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Energie Cottbus",
+      "Team2Name": "Holstein Kiel",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2573/image"
+    },
+    {
+      "EntityId": 3986,
+      "VideoName": "Nurnberg vs Osnabrück",
+      "CategoryName": "Bundesliga 2",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-18 23:30:00",
+      "Description": "Watch Nurnberg vs Osnabrück — Bundesliga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2523/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9427,
+      "UrlSlug": "bundesliga-2",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Nurnberg",
+      "Team2Name": "Osnabrück",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2581/image"
+    },
+    {
+      "EntityId": 3987,
+      "VideoName": "Frosinone vs Lazio",
+      "CategoryName": "Serie A",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-18 23:30:00",
+      "Description": "Watch Frosinone vs Lazio — Serie A. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2801/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9359,
+      "UrlSlug": "serie-a",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Frosinone",
+      "Team2Name": "Lazio",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2699/image"
+    },
+    {
+      "EntityId": 3989,
+      "VideoName": "Al-Taawon vs Al Faysaly",
+      "CategoryName": "Saudi League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-18 23:30:00",
+      "Description": "Watch Al-Taawon vs Al Faysaly — Saudi League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/56021/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9404,
+      "UrlSlug": "saudi-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Al-Taawon",
+      "Team2Name": "Al Faysaly",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/56035/image"
+    },
     {
       "EntityId": 3994,
       "VideoName": "Kasimpasa vs Fenerbahçe",
@@ -4147,86 +4252,6 @@
       "Team2Name": "Willem II",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2972/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2961/image"
-    },
-    {
-      "EntityId": 3985,
-      "VideoName": "Energie Cottbus vs Holstein Kiel",
-      "CategoryName": "Bundesliga 2",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-18 23:30:00",
-      "Description": "Watch Energie Cottbus vs Holstein Kiel — Bundesliga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2532/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9427,
-      "UrlSlug": "bundesliga-2",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Energie Cottbus",
-      "Team2Name": "Holstein Kiel",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2573/image"
-    },
-    {
-      "EntityId": 3986,
-      "VideoName": "Nurnberg vs Osnabrück",
-      "CategoryName": "Bundesliga 2",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-18 23:30:00",
-      "Description": "Watch Nurnberg vs Osnabrück — Bundesliga 2. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2523/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9427,
-      "UrlSlug": "bundesliga-2",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Nurnberg",
-      "Team2Name": "Osnabrück",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2581/image"
-    },
-    {
-      "EntityId": 3987,
-      "VideoName": "Frosinone vs Lazio",
-      "CategoryName": "Serie A",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-18 23:30:00",
-      "Description": "Watch Frosinone vs Lazio — Serie A. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2801/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9359,
-      "UrlSlug": "serie-a",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Frosinone",
-      "Team2Name": "Lazio",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2699/image"
-    },
-    {
-      "EntityId": 3989,
-      "VideoName": "Al-Taawon vs Al Faysaly",
-      "CategoryName": "Saudi League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-18 23:30:00",
-      "Description": "Watch Al-Taawon vs Al Faysaly — Saudi League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/56021/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9404,
-      "UrlSlug": "saudi-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Al-Taawon",
-      "Team2Name": "Al Faysaly",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/56035/image"
     }
   ]
 }
