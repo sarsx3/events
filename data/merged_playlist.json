@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:01 AM 18-12-2026",
+    "LastUpdate": "08:02 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -89,20 +89,6 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd?|drmScheme=clearkey&drmLicense=8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd?|drmScheme=clearkey&drmLicense=8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
         }
       ],
       "Team1Name": "Australia",
@@ -123,11 +109,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797602024~acl=/*~id=02709404480499990894553759153089~hmac=fa0c0a6effa225271788b498e44573efdce4ff7d611dc1857d8c1ef6054a04e9",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797598384~acl=/*~id=33271674690975397732733359523492~hmac=759bd5fc4677b776d576d3c19248f0db1dfcd0cd6c9cf1efedea1894a52893d2",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797602024~acl=/*~id=02709404480499990894553759153089~hmac=fa0c0a6effa225271788b498e44573efdce4ff7d611dc1857d8c1ef6054a04e9"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797598384~acl=/*~id=33271674690975397732733359523492~hmac=759bd5fc4677b776d576d3c19248f0db1dfcd0cd6c9cf1efedea1894a52893d2"
         }
       ],
       "Provider": "SonyLiv",
