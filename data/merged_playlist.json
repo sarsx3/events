@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:00 PM 18-12-2026",
+    "LastUpdate": "03:01 PM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -11,27 +11,27 @@
   },
   "Matches": [
     {
-      "EntityId": 1090559743,
-      "VideoName": "India vs Bangladesh - Semi-Final",
+      "EntityId": 1090559741,
+      "VideoName": "Sri Lanka vs Pakistan - Semi-Final",
       "CategoryName": "Cricket",
       "StageName": "Live",
-      "EventStartDate": "2026-12-18 15:00:35",
-      "Description": "Watch India vs Bangladesh - Semi-Final live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
+      "EventStartDate": "2026-12-18 15:01:13",
+      "Description": "Watch Sri Lanka vs Pakistan - Semi-Final live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797627486~acl=/*~id=45743767898149701802689701975122~hmac=ab2c67b10cf928c3311fd72afad562af1c23a4127aa450f4179164fed2fa2690",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797623845~acl=/*~id=41781457146799443721269085253071~hmac=50c407154c95b74171b43b1c9fb4366725d832f6001c10a4309b51868113a10d",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797627486~acl=/*~id=45743767898149701802689701975122~hmac=ab2c67b10cf928c3311fd72afad562af1c23a4127aa450f4179164fed2fa2690"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797623845~acl=/*~id=41781457146799443721269085253071~hmac=50c407154c95b74171b43b1c9fb4366725d832f6001c10a4309b51868113a10d"
         }
       ],
       "Provider": "SonyLiv",
-      "FirstSeenTs": 1797584435
+      "FirstSeenTs": 1797584473
     },
     {
       "EntityId": 3998,
