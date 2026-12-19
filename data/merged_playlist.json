@@ -1,15 +1,52 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:49 PM 19-12-2026",
+    "LastUpdate": "09:50 PM 19-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 33,
-    "UpcomingCount": 139
+    "LiveCount": 34,
+    "UpcomingCount": 138
   },
   "Matches": [
+    {
+      "EntityId": 4054,
+      "VideoName": "Galatasaray vs Alanyaspor",
+      "CategoryName": "Super Lig",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-19 22:00:00",
+      "Description": "Watch Galatasaray vs Alanyaspor — Super Lig. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3061/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9721,
+      "UrlSlug": "super-lig",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797686494-0-0-aff10134265ec566da0310d2b302ad8d",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Galatasaray",
+      "Team2Name": "Alanyaspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3061/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/6362/image"
+    },
     {
       "EntityId": 4043,
       "VideoName": "Excelsior vs AZ Alkmaar",
@@ -4541,43 +4578,6 @@
       "UrlSlug": "pfl-2026-Lapilus-vs-Mckee-live",
       "stream_url": "",
       "sources": []
-    },
-    {
-      "EntityId": 4054,
-      "VideoName": "Galatasaray vs Alanyaspor",
-      "CategoryName": "Super Lig",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-19 22:00:00",
-      "Description": "Watch Galatasaray vs Alanyaspor — Super Lig. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3061/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9721,
-      "UrlSlug": "super-lig",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797686494-0-0-aff10134265ec566da0310d2b302ad8d",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Galatasaray",
-      "Team2Name": "Alanyaspor",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3061/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/6362/image"
     }
   ]
 }
