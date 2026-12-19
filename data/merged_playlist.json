@@ -2171,22 +2171,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2955/image"
     },
     {
-      "EntityId": 20763,
-      "VideoName": "Rayo Vallecano vs Malaga",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-20 19:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Rayo Vallecano vs Malaga live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413910540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797413910540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--rayo-vallecano-vs-malaga-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4086,
       "VideoName": "Rayo vs Malaga",
       "CategoryName": "LaLiga",
@@ -3976,6 +3960,22 @@
       "Team2Name": "England",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
+    },
+    {
+      "EntityId": 21174,
+      "VideoName": "Qualifying - Sharjah",
+      "CategoryName": "UIM F1H2O World Championship 2026",
+      "StageName": "Qualification Race",
+      "EventStartDate": "2026-12-19 12:10:00",
+      "Description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797287922540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797287922540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 438,
+      "UrlSlug": "qualifying---sharjah",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
