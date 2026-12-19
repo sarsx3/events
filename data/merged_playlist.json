@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:04 AM 20-12-2026",
+    "LastUpdate": "05:05 AM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 6,
     "UpcomingCount": 125
   },
   "Matches": [
@@ -46,27 +46,6 @@
       "Team2Name": "Casa Pia",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/25777/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/36365/image"
-    },
-    {
-      "EntityId": 20762,
-      "VideoName": "Barcelona vs Real Sociedad",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-20 02:00:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Barcelona vs Real Sociedad live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413590540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797413590540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--barcelona-vs-real-sociedad-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4077,
@@ -486,27 +465,6 @@
       "Team2Name": "Magdeburg",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2542/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2591/image"
-    },
-    {
-      "EntityId": 21163,
-      "VideoName": "Lapilus vs Mckee",
-      "CategoryName": "PFL 2026",
-      "StageName": "Final",
-      "EventStartDate": "2026-12-19 22:00:00",
-      "Description": "Watch Lapilus vs Mckee live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Lapilus vs Mckee fight will take place on 19-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797289635540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 275,
-      "UrlSlug": "pfl-2026-Lapilus-vs-Mckee-live",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4148,
