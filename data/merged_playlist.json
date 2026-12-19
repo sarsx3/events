@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:46 PM 19-12-2026",
+    "LastUpdate": "05:47 PM 19-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -1653,22 +1653,6 @@
       "Team2Name": "Inter Kashi",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/174600/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/494686/image"
-    },
-    {
-      "EntityId": 20822,
-      "VideoName": "Melbourne Stars vs Brisbane Heat",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-21 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The STA vs BRH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 8th T20 is scheduled to be played on 21-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797453877540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797453877540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sta-vs-brh-8th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4117,
@@ -4227,6 +4211,22 @@
       "Team2Name": "India Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187765/image"
+    },
+    {
+      "EntityId": 21186,
+      "VideoName": "Sprint Race 2 - Sharjah",
+      "CategoryName": "UIM F1H2O World Championship 2026",
+      "StageName": "Race 2",
+      "EventStartDate": "2026-12-19 17:50:00",
+      "Description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797288856540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797288856540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 438,
+      "UrlSlug": "sprint-race-2---sharjah",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
