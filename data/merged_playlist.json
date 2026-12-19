@@ -1,78 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:01 PM 19-12-2026",
+    "LastUpdate": "02:02 PM 19-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 5,
     "UpcomingCount": 183
   },
   "Matches": [
-    {
-      "EntityId": 20399,
-      "VideoName": "City Club vs Dhaka Wanderers Club",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 9",
-      "EventStartDate": "2026-12-19 14:30:00",
-      "Description": "Watch City Club vs Dhaka Wanderers Club in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The City Club vs Dhaka Wanderers Club match will take place on 19-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797541557540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797541557540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20397,
-      "VideoName": "Abahani Ltd. Dhaka vs Mohammedan SC Ltd",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 9",
-      "EventStartDate": "2026-12-19 14:30:00",
-      "Description": "Watch Abahani Ltd. Dhaka vs Mohammedan SC Ltd in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Abahani Ltd. Dhaka vs Mohammedan SC Ltd match will take place on 19-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797541457540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797541457540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20820,
-      "VideoName": "Sydney Thunder vs Sydney Sixers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-19 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs SYS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 6th T20 is scheduled to be played on 19-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796894469540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796894469540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1421,
-      "UrlSlug": "sct-vs-sys-6th-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 3943,
       "VideoName": "South Africa vs England",
@@ -164,6 +101,27 @@
       "Team2Name": "England",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
+    },
+    {
+      "EntityId": 21174,
+      "VideoName": "Qualifying - Sharjah",
+      "CategoryName": "UIM F1H2O World Championship 2026",
+      "StageName": "Qualification Race",
+      "EventStartDate": "2026-12-19 12:10:00",
+      "Description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797287922540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797287922540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 438,
+      "UrlSlug": "qualifying---sharjah",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 21157,
@@ -307,27 +265,6 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
-    },
-    {
-      "EntityId": 20705,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "England Tour of South Africa 2026/27",
-      "StageName": "1st Test",
-      "EventStartDate": "2026-12-17 14:00:00",
-      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1403,
-      "UrlSlug": "sa-vs-eng-1st-test-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 20712,
@@ -1695,22 +1632,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3009/image"
     },
     {
-      "EntityId": 20764,
-      "VideoName": "Deportivo vs Real Madrid",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-21 02:00:00",
-      "Description": "The  match of the LaLiga brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Deportivo vs Real Madrid live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797414593540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797414593540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--deportivo-vs-real-madrid-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4111,
       "VideoName": "Deportivo vs Real Madrid",
       "CategoryName": "LaLiga",
@@ -1829,38 +1750,6 @@
       "Team2Name": "Maritimo",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3035/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3007/image"
-    },
-    {
-      "EntityId": 20767,
-      "VideoName": "Getafe vs Levante",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-20 23:30:00",
-      "Description": "The  match of the LaLiga brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Getafe vs Levante live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797414474540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797414475540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--getafe-vs-levante-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20765,
-      "VideoName": "Alaves vs Elche",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-20 23:30:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Alaves vs Elche live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797414264540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797414265540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--alaves-vs-elche-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4088,
@@ -2063,22 +1952,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3014/image"
     },
     {
-      "EntityId": 20766,
-      "VideoName": "Celta vs Atletico Madrid",
-      "CategoryName": "LaLiga 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-20 21:15:00",
-      "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Celta vs Atletico Madrid live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797414112540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797414112540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 827,
-      "UrlSlug": "laliga--celta-vs-atletico-madrid-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4087,
       "VideoName": "RC Celta vs Atl. Madrid",
       "CategoryName": "LaLiga",
@@ -2249,22 +2122,6 @@
       "Team2Name": "Stuttgart",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2538/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2677/image"
-    },
-    {
-      "EntityId": 21168,
-      "VideoName": "Qualifier Leg - London (GBR)",
-      "CategoryName": "Longines FEI Jumping WC NAL 2026/27",
-      "StageName": "Race",
-      "EventStartDate": "2026-12-20 20:20:00",
-      "Description": "The Longines FEI Jumping World Cup North American League 2026 brings together elite riders and horses for high-level international show jumping competition. Featuring challenging courses, precise jumping, speed, skill, and intense competition, every event delivers exciting equestrian action. Watch Longines FEI Jumping World Cup NAL 2026 live in HD on tapmad via app, web, or Smart TV. Catch every round, jump, clear round, and thrilling finish live on tapmad.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797237978540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797237978540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1445,
-      "UrlSlug": "longines-fei-jumping-world-cup-2026",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4060,
@@ -4036,6 +3893,54 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/7040/image"
     },
     {
+      "EntityId": 20717,
+      "VideoName": "India vs Sri Lanka",
+      "CategoryName": "Sri Lanka Tour of India 2026",
+      "StageName": "3rd ODI",
+      "EventStartDate": "2026-12-19 14:30:00",
+      "Description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd ODI is scheduled to be played on 19-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886853540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1405,
+      "UrlSlug": "ind-vs-sl-3rd-odi-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20399,
+      "VideoName": "City Club vs Dhaka Wanderers Club",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 9",
+      "EventStartDate": "2026-12-19 14:30:00",
+      "Description": "Watch City Club vs Dhaka Wanderers Club in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The City Club vs Dhaka Wanderers Club match will take place on 19-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797541557540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797541557540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20397,
+      "VideoName": "Abahani Ltd. Dhaka vs Mohammedan SC Ltd",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 9",
+      "EventStartDate": "2026-12-19 14:30:00",
+      "Description": "Watch Abahani Ltd. Dhaka vs Mohammedan SC Ltd in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Abahani Ltd. Dhaka vs Mohammedan SC Ltd match will take place on 19-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797541457540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797541457540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 4058,
       "VideoName": "India vs Sri Lanka",
       "CategoryName": "One Day International",
@@ -4062,6 +3967,22 @@
       "Team2Name": "Sri Lanka",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187756/image"
+    },
+    {
+      "EntityId": 20820,
+      "VideoName": "Sydney Thunder vs Sydney Sixers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-19 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs SYS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 6th T20 is scheduled to be played on 19-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796894469540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796894469540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "sct-vs-sys-6th-t20-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4057,
@@ -4104,6 +4025,22 @@
       "Team2Name": "Sydney Sixers",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187764/image"
+    },
+    {
+      "EntityId": 20705,
+      "VideoName": "South Africa vs England",
+      "CategoryName": "England Tour of South Africa 2026/27",
+      "StageName": "1st Test",
+      "EventStartDate": "2026-12-19 14:00:00",
+      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1403,
+      "UrlSlug": "sa-vs-eng-1st-test-live",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
