@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:04 AM 20-12-2026",
+    "LastUpdate": "01:05 AM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -3116,12 +3116,12 @@
     },
     {
       "EntityId": 4101,
-      "VideoName": "TBC vs TBC",
+      "VideoName": "Sri Lanka U19-Women vs India U19-Women",
       "CategoryName": "DP World Women's U19 Asia Cup",
       "StageName": "Upcoming",
       "EventStartDate": "2026-12-20 15:00:00",
-      "Description": "Watch TBC vs TBC — DP World Women's U19 Asia Cup. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "",
+      "Description": "Watch Sri Lanka U19-Women vs India U19-Women — DP World Women's U19 Asia Cup. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187756/image",
       "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
@@ -3129,10 +3129,10 @@
       "UrlSlug": "dp-world-women-s-u19-asia-cup",
       "stream_url": "",
       "sources": [],
-      "Team1Name": "TBC",
-      "Team2Name": "TBC",
-      "Team1Logo": "",
-      "Team2Logo": ""
+      "Team1Name": "Sri Lanka U19-Women",
+      "Team2Name": "India U19-Women",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187756/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187765/image"
     },
     {
       "EntityId": 20821,
