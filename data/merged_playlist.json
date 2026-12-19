@@ -1,36 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:34 AM 19-12-2026",
+    "LastUpdate": "07:35 AM 19-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 184
   },
   "Matches": [
-    {
-      "EntityId": 21157,
-      "VideoName": "World Championship Endurance Race",
-      "CategoryName": "FEI Endurance World Championships 2026",
-      "StageName": "Match",
-      "EventStartDate": "2026-12-19 07:15:00",
-      "Description": "Watch FEI Endurance World Championship 2026 live on tapmad. Hosted at Butheeb International Endurance Village in Abu Dhabi, UAE, the prestigious championship brings the world's top endurance riders and horses together to compete for individual and team world titles. Experience an extraordinary test of stamina, strategy, horsemanship, and horse welfare across a challenging 160km desert course. Follow every stage, veterinary checkpoint, and championship moment. Watch FEI Endurance World Championship 2026 live in HD on tapmad via app, web, or Smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797417147540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797417147540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1480,
-      "UrlSlug": "fei-endurance-world-championship-butheeb-2026",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        }
-      ]
-    },
     {
       "EntityId": 3942,
       "VideoName": "Australia vs New Zealand",
