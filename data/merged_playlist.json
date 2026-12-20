@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:18 PM 20-12-2026",
+    "LastUpdate": "05:19 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 9,
     "UpcomingCount": 118
   },
   "Matches": [
@@ -54,27 +54,6 @@
       "Team2Name": "ADO Den Haag",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2962/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2966/image"
-    },
-    {
-      "EntityId": 21192,
-      "VideoName": "Race - Grand Prix of Sharjah",
-      "CategoryName": "UIM F1H2O World Championship 2026",
-      "StageName": "Main Race",
-      "EventStartDate": "2026-12-20 17:10:00",
-      "Description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797376003540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797376003540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 438,
-      "UrlSlug": "race---grand-prix-of-sharjah",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 1090559930,
@@ -1072,22 +1051,6 @@
       "Team2Name": "Melbourne Stars",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187735/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187762/image"
-    },
-    {
-      "EntityId": 20706,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "England Tour of South Africa 2026/27",
-      "StageName": "2nd Test",
-      "EventStartDate": "2026-12-26 14:00:00",
-      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 26-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796035141540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1403,
-      "UrlSlug": "sa-vs-eng-2nd-test-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4176,
@@ -3027,6 +2990,22 @@
       "Team2Name": "Bologna",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2693/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2685/image"
+    },
+    {
+      "EntityId": 21192,
+      "VideoName": "Race - Grand Prix of Sharjah",
+      "CategoryName": "UIM F1H2O World Championship 2026",
+      "StageName": "Main Race",
+      "EventStartDate": "2026-12-20 17:10:00",
+      "Description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797376003540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797376003540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 438,
+      "UrlSlug": "race---grand-prix-of-sharjah",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
