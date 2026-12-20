@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:00 PM 20-12-2026",
+    "LastUpdate": "06:01 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -244,15 +244,15 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797810977~acl=/*~id=85521002619000477816555204122224~hmac=65d1f3197e52e534a4335a0d5f8f1770b7746de9f541bec80f465b1e32b54b94",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797810977~acl=/*~id=85521002619000477816555204122224~hmac=65d1f3197e52e534a4335a0d5f8f1770b7746de9f541bec80f465b1e32b54b94"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797810977~acl=/*~id=85521002619000477816555204122224~hmac=65d1f3197e52e534a4335a0d5f8f1770b7746de9f541bec80f465b1e32b54b94"
         }
       ],
       "Provider": "SonyLiv",
@@ -379,11 +379,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797810977~acl=/*~id=85521002619000477816555204122224~hmac=65d1f3197e52e534a4335a0d5f8f1770b7746de9f541bec80f465b1e32b54b94",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797810977~acl=/*~id=85521002619000477816555204122224~hmac=65d1f3197e52e534a4335a0d5f8f1770b7746de9f541bec80f465b1e32b54b94"
         }
       ],
       "Provider": "SonyLiv",
