@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:18 AM 21-12-2026",
+    "LastUpdate": "03:19 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -2101,25 +2101,8 @@
       "Status": "Upcoming",
       "CategoryId": 9461,
       "UrlSlug": "carlos-tevez-farewell-match",
-      "stream_url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797798039-0-0-84fa190b62c2dfd89c058804074e5776",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
+      "stream_url": "",
+      "sources": [],
       "Team1Name": "Boca Juniors Legends",
       "Team2Name": "Tevez's Friends",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3202/image",
