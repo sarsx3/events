@@ -1,15 +1,42 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:00 PM 20-12-2026",
+    "LastUpdate": "05:01 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 8,
     "UpcomingCount": 119
   },
   "Matches": [
+    {
+      "EntityId": 1090559930,
+      "VideoName": "Sporting Club Delhi vs Churchill Brothers FC",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-20 17:01:17",
+      "Description": "Watch Sporting Club Delhi vs Churchill Brothers FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797764477
+    },
     {
       "EntityId": 4095,
       "VideoName": "Genclerbirligi vs Corum FK",
@@ -195,11 +222,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797803690~acl=/*~id=45139157586931419769222212439926~hmac=143ac39eb49b4d7b50d936219940fdd322f974dda138245c7171661245aabdfa",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797803690~acl=/*~id=45139157586931419769222212439926~hmac=143ac39eb49b4d7b50d936219940fdd322f974dda138245c7171661245aabdfa"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf"
         }
       ],
       "Provider": "SonyLiv",
