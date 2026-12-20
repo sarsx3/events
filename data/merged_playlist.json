@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:01 PM 20-12-2026",
+    "LastUpdate": "11:02 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 11,
+    "LiveCount": 12,
     "UpcomingCount": 92
   },
   "Matches": [
+    {
+      "EntityId": 1090559960,
+      "VideoName": "Odisha FC vs Kerala Blasters FC",
+      "CategoryName": "Football",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-20 23:02:14",
+      "Description": "Watch Odisha FC vs Kerala Blasters FC live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9661,
+      "UrlSlug": "football-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797824938~acl=/*~id=06138244665809478668365504418590~hmac=c5f9c959ec73e07c37fa5c7e0b0cfb169c3743b25b8c09a6e52ab76b86646b42",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797824938~acl=/*~id=06138244665809478668365504418590~hmac=c5f9c959ec73e07c37fa5c7e0b0cfb169c3743b25b8c09a6e52ab76b86646b42"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797824938~acl=/*~id=06138244665809478668365504418590~hmac=c5f9c959ec73e07c37fa5c7e0b0cfb169c3743b25b8c09a6e52ab76b86646b42"
+        },
+        {
+          "label": "Malayalam",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797824938~acl=/*~id=06138244665809478668365504418590~hmac=c5f9c959ec73e07c37fa5c7e0b0cfb169c3743b25b8c09a6e52ab76b86646b42"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797786134
+    },
     {
       "EntityId": 4076,
       "VideoName": "Genoa vs Udinese",
@@ -283,13 +314,6 @@
           "url": "http://193.47.62.50/hls/K444AAAAAQQQ.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "DAZN SPORTS FHD",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd?|drmScheme=clearkey&drmLicense=ba6a968fc6aacd4f36a43bd41bfce64f:b79e56529de9dc37bfbee88ca5537487",
-          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
