@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:45 AM 21-12-2026",
+    "LastUpdate": "03:46 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -2135,16 +2135,16 @@
     {
       "EntityId": 4114,
       "VideoName": "New Zealand Women vs Bangladesh Women",
-      "CategoryName": "Women's ODI",
+      "CategoryName": "Twenty20 International Women",
       "StageName": "Upcoming",
       "EventStartDate": "2026-12-21 04:00:00",
-      "Description": "Watch New Zealand Women vs Bangladesh Women — Women's ODI. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "Description": "Watch New Zealand Women vs Bangladesh Women — Twenty20 International Women. Live streaming from Cricket event. Stream via app, web, or smart TV.",
       "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187755/image",
       "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
-      "CategoryId": 9436,
-      "UrlSlug": "women-s-odi",
+      "CategoryId": 9502,
+      "UrlSlug": "twenty20-international-women",
       "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
       "sources": [
         {
