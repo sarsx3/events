@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:30 PM 20-12-2026",
+    "LastUpdate": "08:31 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 20,
+    "LiveCount": 21,
     "UpcomingCount": 99
   },
   "Matches": [
@@ -193,6 +193,27 @@
       "Team2Name": "Stuttgart",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2538/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2677/image"
+    },
+    {
+      "EntityId": 21168,
+      "VideoName": "Qualifier Leg - London (GBR)",
+      "CategoryName": "Longines FEI Jumping WC NAL 2026/27",
+      "StageName": "Race",
+      "EventStartDate": "2026-12-20 20:20:00",
+      "Description": "The Longines FEI Jumping World Cup North American League 2026 brings together elite riders and horses for high-level international show jumping competition. Featuring challenging courses, precise jumping, speed, skill, and intense competition, every event delivers exciting equestrian action. Watch Longines FEI Jumping World Cup NAL 2026 live in HD on tapmad via app, web, or Smart TV. Catch every round, jump, clear round, and thrilling finish live on tapmad.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797237978540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797237978540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1445,
+      "UrlSlug": "longines-fei-jumping-world-cup-2026",
+      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 1090559960,
