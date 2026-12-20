@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:29 AM 21-12-2026",
+    "LastUpdate": "02:30 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 7,
-    "UpcomingCount": 78
+    "UpcomingCount": 77
   },
   "Matches": [
     {
@@ -2062,26 +2062,6 @@
           }
         }
       ],
-      "Team1Name": "South Africa",
-      "Team2Name": "England",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
-    },
-    {
-      "EntityId": 4116,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "ICC Test Championship",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-21 14:00:00",
-      "Description": "Watch South Africa vs England — ICC Test Championship. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187747/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9267,
-      "UrlSlug": "icc-test-championship",
-      "stream_url": "",
-      "sources": [],
       "Team1Name": "South Africa",
       "Team2Name": "England",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
