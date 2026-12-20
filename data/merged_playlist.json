@@ -1,15 +1,87 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:49 AM 21-12-2026",
+    "LastUpdate": "03:50 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
-    "UpcomingCount": 77
+    "LiveCount": 7,
+    "UpcomingCount": 75
   },
   "Matches": [
+    {
+      "EntityId": 100,
+      "VideoName": "Boca Juniors Legends vs Tevez's Friends",
+      "CategoryName": "Carlos Tevez Farewell Match",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-21 04:00:00",
+      "Description": "Watch Boca Juniors Legends vs Tevez's Friends — Carlos Tevez Farewell Match. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3202/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9461,
+      "UrlSlug": "carlos-tevez-farewell-match",
+      "stream_url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
+      "sources": [
+        {
+          "label": "Server - 2",
+          "url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797798039-0-0-84fa190b62c2dfd89c058804074e5776",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "https://scontent.fdac24-2.fna.fbcdn.net/hvideo-prn-ldc/_nc_cat-109/_nc_sr_t-4/v/rAbZDPlLa7SXC2WWmHqZtD5GxSfs9Zqg5OIVhBgpAss874A/_nc_ohc-B6OzWxnoxo4Q7kNvwH82zAz/live-dash/dash-abr-ibr-audio/1610805007751549.mpd?_nc_eui2=AeFoIeOo8A2DPzc7QxCGFGWhRtjPEoK3BhpG2M8SgrcGGkNYPlh1DViSbVVF8yoZ-xaHIvqGHdS5L2ysO8Me9IO0&_nc_map=urlgen_bucketless&_nc_zt=28&ccb=2-4&ms=m_CTPA&sc_t=1&oh=00_AQXCGibkMO473_rp50_mpl1GpBq4dIYmx5k1o4NmLMS0iw&oe=6B2A323D",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Boca Juniors Legends",
+      "Team2Name": "Tevez's Friends",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3202/image",
+      "Team2Logo": "https://sportshype.xyz/sportshype/uploads/20261220_150454_f95ee99c.jpg"
+    },
+    {
+      "EntityId": 4114,
+      "VideoName": "New Zealand Women vs Bangladesh Women",
+      "CategoryName": "Twenty20 International Women",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-21 04:00:00",
+      "Description": "Watch New Zealand Women vs Bangladesh Women — Twenty20 International Women. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187755/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9502,
+      "UrlSlug": "twenty20-international-women",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
+      "sources": [
+        {
+          "label": "sonyliv - aq",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "New Zealand Women",
+      "Team2Name": "Bangladesh Women",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187755/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
+    },
     {
       "EntityId": 4108,
       "VideoName": "Santa Clara vs Vitória Guimarães",
@@ -2087,78 +2159,6 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
-    },
-    {
-      "EntityId": 100,
-      "VideoName": "Boca Juniors Legends vs Tevez's Friends",
-      "CategoryName": "Carlos Tevez Farewell Match",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-21 04:00:00",
-      "Description": "Watch Boca Juniors Legends vs Tevez's Friends — Carlos Tevez Farewell Match. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3202/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9461,
-      "UrlSlug": "carlos-tevez-farewell-match",
-      "stream_url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-      "sources": [
-        {
-          "label": "Server - 2",
-          "url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797798039-0-0-84fa190b62c2dfd89c058804074e5776",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "https://scontent.fdac24-2.fna.fbcdn.net/hvideo-prn-ldc/_nc_cat-109/_nc_sr_t-4/v/rAbZDPlLa7SXC2WWmHqZtD5GxSfs9Zqg5OIVhBgpAss874A/_nc_ohc-B6OzWxnoxo4Q7kNvwH82zAz/live-dash/dash-abr-ibr-audio/1610805007751549.mpd?_nc_eui2=AeFoIeOo8A2DPzc7QxCGFGWhRtjPEoK3BhpG2M8SgrcGGkNYPlh1DViSbVVF8yoZ-xaHIvqGHdS5L2ysO8Me9IO0&_nc_map=urlgen_bucketless&_nc_zt=28&ccb=2-4&ms=m_CTPA&sc_t=1&oh=00_AQXCGibkMO473_rp50_mpl1GpBq4dIYmx5k1o4NmLMS0iw&oe=6B2A323D",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Boca Juniors Legends",
-      "Team2Name": "Tevez's Friends",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3202/image",
-      "Team2Logo": "https://sportshype.xyz/sportshype/uploads/20261220_150454_f95ee99c.jpg"
-    },
-    {
-      "EntityId": 4114,
-      "VideoName": "New Zealand Women vs Bangladesh Women",
-      "CategoryName": "Twenty20 International Women",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-21 04:00:00",
-      "Description": "Watch New Zealand Women vs Bangladesh Women — Twenty20 International Women. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187755/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9502,
-      "UrlSlug": "twenty20-international-women",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
-      "sources": [
-        {
-          "label": "sonyliv - aq",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "New Zealand Women",
-      "Team2Name": "Bangladesh Women",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187755/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
     }
   ]
 }
