@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:57 AM 21-12-2026",
+    "LastUpdate": "03:58 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -45,6 +45,14 @@
           "label": "Server - 1",
           "url": "https://scontent.fdac24-2.fna.fbcdn.net/hvideo-prn-ldc/_nc_cat-109/_nc_sr_t-4/v/rAbZDPlLa7SXC2WWmHqZtD5GxSfs9Zqg5OIVhBgpAss874A/_nc_ohc-B6OzWxnoxo4Q7kNvwH82zAz/live-dash/dash-abr-ibr-audio/1610805007751549.mpd?_nc_eui2=AeFoIeOo8A2DPzc7QxCGFGWhRtjPEoK3BhpG2M8SgrcGGkNYPlh1DViSbVVF8yoZ-xaHIvqGHdS5L2ysO8Me9IO0&_nc_map=urlgen_bucketless&_nc_zt=28&ccb=2-4&ms=m_CTPA&sc_t=1&oh=00_AQXCGibkMO473_rp50_mpl1GpBq4dIYmx5k1o4NmLMS0iw&oe=6B2A323D",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "low quality",
+          "url": "http://193.47.62.50/hls/cacaca.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
