@@ -1,15 +1,60 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:34 PM 20-12-2026",
+    "LastUpdate": "09:35 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 18,
+    "LiveCount": 19,
     "UpcomingCount": 95
   },
   "Matches": [
+    {
+      "EntityId": 4081,
+      "VideoName": "Go Ahead vs Ajax",
+      "CategoryName": "Eredivisie",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-20 21:45:00",
+      "Description": "Watch Go Ahead vs Ajax — Eredivisie. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2979/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9553,
+      "UrlSlug": "eredivisie",
+      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797776495-0-0-25359b6006e6b4ab11b8f6c75770b892",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.50/hls/VYYYAAAAQQQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Go Ahead",
+      "Team2Name": "Ajax",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/2979/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/2953/image"
+    },
     {
       "EntityId": 4084,
       "VideoName": "Nacional vs Moreirense",
@@ -2762,6 +2807,26 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
     },
     {
+      "EntityId": 100,
+      "VideoName": "Boca Juniors Legends vs Tevez's Friends",
+      "CategoryName": "Carlos Tevez Farewell Match",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-21 06:00:00",
+      "Description": "Watch Boca Juniors Legends vs Tevez's Friends — Carlos Tevez Farewell Match. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3202/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9461,
+      "UrlSlug": "carlos-tevez-farewell-match",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Boca Juniors Legends",
+      "Team2Name": "Tevez's Friends",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3202/image",
+      "Team2Logo": "https://sportshype.xyz/sportshype/uploads/20261220_150454_f95ee99c.jpg"
+    },
+    {
       "EntityId": 4114,
       "VideoName": "New Zealand Women vs Bangladesh Women",
       "CategoryName": "Women's ODI",
@@ -3145,51 +3210,6 @@
       "Team2Name": "Rizespor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3050/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3064/image"
-    },
-    {
-      "EntityId": 4081,
-      "VideoName": "Go Ahead vs Ajax",
-      "CategoryName": "Eredivisie",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-20 21:45:00",
-      "Description": "Watch Go Ahead vs Ajax — Eredivisie. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/2979/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9553,
-      "UrlSlug": "eredivisie",
-      "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797776495-0-0-25359b6006e6b4ab11b8f6c75770b892",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.50/hls/VYYYAAAAQQQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Go Ahead",
-      "Team2Name": "Ajax",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/2979/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/2953/image"
     }
   ]
 }
