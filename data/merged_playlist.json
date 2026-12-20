@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:50 AM 21-12-2026",
+    "LastUpdate": "04:51 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 75
   },
   "Matches": [
@@ -65,14 +65,14 @@
           }
         },
         {
-          "label": "Server - 3",
+          "label": "Server - 2",
           "url": "https://scontent.fdac24-2.fna.fbcdn.net/hvideo-prn-ldc/_nc_cat-109/_nc_sr_t-4/v/rAbZDPlLa7SXC2WWmHqZtD5GxSfs9Zqg5OIVhBgpAss874A/_nc_ohc-B6OzWxnoxo4Q7kNvwH82zAz/live-dash/dash-abr-ibr-audio/1610805007751549.mpd?_nc_eui2=AeFoIeOo8A2DPzc7QxCGFGWhRtjPEoK3BhpG2M8SgrcGGkNYPlh1DViSbVVF8yoZ-xaHIvqGHdS5L2ysO8Me9IO0&_nc_map=urlgen_bucketless&_nc_zt=28&ccb=2-4&ms=m_CTPA&sc_t=1&oh=00_AQXCGibkMO473_rp50_mpl1GpBq4dIYmx5k1o4NmLMS0iw&oe=6B2A323D",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "label": "Server - 2",
+          "label": "Server - 1",
           "url": "http://193.47.62.50/hls/cacaca.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -120,51 +120,6 @@
       "Team2Name": "Bangladesh Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187755/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187744/image"
-    },
-    {
-      "EntityId": 4108,
-      "VideoName": "Santa Clara vs Vitória Guimarães",
-      "CategoryName": "Liga Portugal",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-21 02:30:00",
-      "Description": "Watch Santa Clara vs Vitória Guimarães — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3011/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9861,
-      "UrlSlug": "liga-portugal",
-      "stream_url": "https://live200.kravonstreamdelivery.com/live/channel23.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live200.kravonstreamdelivery.com/live/channel23.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-23.flv?auth_key=3000001797794661-0-0-80617bcfa50db785e643fe6086992ef3",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.48/hls/UYYYAAAQQAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Santa Clara",
-      "Team2Name": "Vitória Guimarães",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3011/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3009/image"
     },
     {
       "EntityId": 20720,
