@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:30 PM 21-12-2026",
+    "LastUpdate": "12:31 PM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 153
   },
   "Matches": [
@@ -159,27 +159,6 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
-    },
-    {
-      "EntityId": 20918,
-      "VideoName": "MSL - Matchday 8",
-      "CategoryName": "Melbourne Super League Premiers 2026",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-21 05:00:00",
-      "Description": "Watch Melbourne Super League Premiers 2026 – Match Day 8 live on tapmad for FREE. Get ready for exciting T20 cricket action as teams compete in Melbourne's domestic league, showcasing explosive batting, powerful sixes, crucial wickets, and thrilling performances. Catch all the matches and key moments from the opening day across 4 regions. Watch Melbourne Super League Premiers 2026 live in HD on tapmad via app, web, or Smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797794952540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797794952540x302.jpg",
-      "IsFreeToWatch": true,
-      "Status": "Live",
-      "CategoryId": 1412,
-      "UrlSlug": "melbourne-super-league-premiers-2026-match-day-8",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4114,
