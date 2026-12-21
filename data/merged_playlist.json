@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:03 PM 21-12-2026",
+    "LastUpdate": "12:04 PM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 153
   },
   "Matches": [
@@ -180,29 +180,6 @@
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 1090560170,
-      "VideoName": "2nd ODI",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-21 04:03:16",
-      "Description": "Watch 2nd ODI live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797872154~acl=/*~id=27292667639201927041086392805465~hmac=bdbe57c946aa4857513f00349c09bb2d7fae44cbcd231f6ecfd206446cc50c8c",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797872154~acl=/*~id=27292667639201927041086392805465~hmac=bdbe57c946aa4857513f00349c09bb2d7fae44cbcd231f6ecfd206446cc50c8c"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797804196
     },
     {
       "EntityId": 4114,
