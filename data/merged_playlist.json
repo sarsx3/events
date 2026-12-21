@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:01 AM 21-12-2026",
+    "LastUpdate": "08:02 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 5,
     "UpcomingCount": 73
   },
   "Matches": [
@@ -194,98 +194,15 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797861246~acl=/*~id=95787489520967762143142597194720~hmac=980b45c149164eb0474484b2a9b080be4dcfab4b46bd4d92f06db86922f75eb3",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797857614~acl=/*~id=21785190861402911035149236391332~hmac=16edfc5881ab391cdd9a71cc4d378ee3bd61114fbdd40729f98de8924d957067",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797861246~acl=/*~id=95787489520967762143142597194720~hmac=980b45c149164eb0474484b2a9b080be4dcfab4b46bd4d92f06db86922f75eb3"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797857614~acl=/*~id=21785190861402911035149236391332~hmac=16edfc5881ab391cdd9a71cc4d378ee3bd61114fbdd40729f98de8924d957067"
         }
       ],
       "Provider": "SonyLiv",
       "FirstSeenTs": 1797804196
-    },
-    {
-      "EntityId": 100,
-      "VideoName": "Boca Juniors Legends vs Tevez's Friends",
-      "CategoryName": "Carlos Tevez Farewell Match",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-21 04:00:00",
-      "Description": "Watch Boca Juniors Legends vs Tevez's Friends — Carlos Tevez Farewell Match. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3202/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9461,
-      "UrlSlug": "carlos-tevez-farewell-match",
-      "stream_url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797798039-0-0-84fa190b62c2dfd89c058804074e5776",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://scontent.fdac24-2.fna.fbcdn.net/hvideo-prn-ldc/_nc_cat-109/_nc_sr_t-4/v/rAbZDPlLa7SXC2WWmHqZtD5GxSfs9Zqg5OIVhBgpAss874A/_nc_ohc-B6OzWxnoxo4Q7kNvwH82zAz/live-dash/dash-abr-ibr-audio/1610805007751549.mpd?_nc_eui2=AeFoIeOo8A2DPzc7QxCGFGWhRtjPEoK3BhpG2M8SgrcGGkNYPlh1DViSbVVF8yoZ-xaHIvqGHdS5L2ysO8Me9IO0&_nc_map=urlgen_bucketless&_nc_zt=28&ccb=2-4&ms=m_CTPA&sc_t=1&oh=00_AQXCGibkMO473_rp50_mpl1GpBq4dIYmx5k1o4NmLMS0iw&oe=6B2A323D",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "http://193.47.62.50/hls/cacaca.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "BD Server - hd",
-          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797801596-0-0-4f144ce989230652bc64466fc9ce485f",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "ESPN DEPORTES - AQ",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "BD Server - hd",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "BD Server - hd 2",
-          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797808805-0-0-7b219202a8b0133edb3e708be166120b",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Boca Juniors Legends",
-      "Team2Name": "Tevez's Friends",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3202/image",
-      "Team2Logo": "https://sportshype.xyz/sportshype/uploads/20261220_150454_f95ee99c.jpg"
     },
     {
       "EntityId": 4114,
