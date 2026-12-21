@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:34 PM 21-12-2026",
+    "LastUpdate": "08:35 PM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 2,
-    "UpcomingCount": 149
+    "UpcomingCount": 148
   },
   "Matches": [
     {
@@ -3086,22 +3086,6 @@
       "Team2Name": "Al Hilal",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/21895/image"
-    },
-    {
-      "EntityId": 17099,
-      "VideoName": "Al-Riyadh vs Al-Hilal",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 9",
-      "EventStartDate": "2026-12-21 20:45:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Riyadh vs Al-Hilal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1792147708540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-riyadh-vs-al-hilal-live",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
