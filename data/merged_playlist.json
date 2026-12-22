@@ -1,34 +1,77 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:46 PM 22-12-2026",
+    "LastUpdate": "02:47 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
-    "UpcomingCount": 137
+    "LiveCount": 5,
+    "UpcomingCount": 138
   },
   "Matches": [
     {
-      "EntityId": 4121,
-      "VideoName": "Bengaluru FC vs Punjab FC",
-      "CategoryName": "Indian Super League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-22 14:51:00",
-      "Description": "Watch Bengaluru FC vs Punjab FC 🔥 — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/118670/image",
-      "ThumbnailTV": "",
+      "EntityId": 20402,
+      "VideoName": "Brothers Union Ltd vs Fortis FC Ltd.",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 9",
+      "EventStartDate": "2026-12-22 14:30:00",
+      "Description": "Watch Brothers Union Ltd vs Fortis FC Ltd. in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Brothers Union Ltd vs Fortis FC Ltd. match will take place on 22-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797928734540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797928734540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Live",
-      "CategoryId": 9199,
-      "UrlSlug": "indian-super-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Bengaluru FC",
-      "Team2Name": "Punjab FC",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/118670/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/230661/image"
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20401,
+      "VideoName": "Fakirerpool Young Mens Club Chattogram City FC",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 9",
+      "EventStartDate": "2026-12-22 14:30:00",
+      "Description": "Watch Fakirerpool Young Mens Club vs  Chattogram City FC in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Fakirerpool Young Mens Club vs  Chattogram City FC match will take place on 22-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797928624540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797928624540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20400,
+      "VideoName": "Abahani Ltd. Dhaka vs Rahamatgonj MFS",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 9",
+      "EventStartDate": "2026-12-22 14:30:00",
+      "Description": "Watch Abahani Ltd. Dhaka vs Rahamatgonj MFS in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Abahani Ltd. Dhaka vs Rahamatgonj MFS match will take place on 22-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797928519540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797928519540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 20823,
@@ -2841,6 +2884,26 @@
       "Team2Name": "India Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187765/image"
+    },
+    {
+      "EntityId": 4121,
+      "VideoName": "Bengaluru FC vs Punjab FC",
+      "CategoryName": "Indian Super League",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-22 17:30:00",
+      "Description": "Watch Bengaluru FC vs Punjab FC — Indian Super League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/118670/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9199,
+      "UrlSlug": "indian-super-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Bengaluru FC",
+      "Team2Name": "Punjab FC",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/118670/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/230661/image"
     }
   ]
 }
