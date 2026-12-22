@@ -1,15 +1,57 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:19 PM 22-12-2026",
+    "LastUpdate": "07:20 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
-    "UpcomingCount": 141
+    "LiveCount": 7,
+    "UpcomingCount": 140
   },
   "Matches": [
+    {
+      "EntityId": 4132,
+      "VideoName": "India vs Sri Lanka",
+      "CategoryName": "T20 International",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-22 19:30:00",
+      "Description": "Watch India vs Sri Lanka — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187765/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9267,
+      "UrlSlug": "t20-international",
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd?|drmScheme=clearkey&drmLicense=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd?|drmScheme=clearkey&drmLicense=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd?|drmScheme=clearkey&drmLicense=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "TNT SPORTS - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "India",
+      "Team2Name": "Sri Lanka",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187756/image"
+    },
     {
       "EntityId": 4127,
       "VideoName": "Al Raed vs Al-Jndal",
@@ -3035,48 +3077,6 @@
       "Team2Name": "Mohun Bagan",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/174594/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/370834/image"
-    },
-    {
-      "EntityId": 4132,
-      "VideoName": "India vs Sri Lanka",
-      "CategoryName": "T20 International",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-22 19:30:00",
-      "Description": "Watch India vs Sri Lanka — T20 International. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187765/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9267,
-      "UrlSlug": "t20-international",
-      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd?|drmScheme=clearkey&drmLicense=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
-      "sources": [
-        {
-          "label": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd?|drmScheme=clearkey&drmLicense=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd?|drmScheme=clearkey&drmLicense=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "TNT SPORTS - aq",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "India",
-      "Team2Name": "Sri Lanka",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187756/image"
     }
   ]
 }
