@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:52 PM 22-12-2026",
+    "LastUpdate": "05:53 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,8 +23,23 @@
       "Status": "Live",
       "CategoryId": 9436,
       "UrlSlug": "women-s-odi",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd?|drmScheme=clearkey&drmLicense=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5",
+      "sources": [
+        {
+          "label": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd?|drmScheme=clearkey&drmLicense=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd?|drmScheme=clearkey&drmLicense=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "South Africa Women",
       "Team2Name": "India Women",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
@@ -3001,8 +3016,33 @@
       "Status": "Upcoming",
       "CategoryId": 9562,
       "UrlSlug": "first-division-saudi-arabia",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel28.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel28.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001797938361-0-0-a77fc9624bf6bb692d628176f4eedc5e",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.41/hls/JEEE.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Al Raed",
       "Team2Name": "Al-Jndal",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/8228",
@@ -3021,8 +3061,33 @@
       "Status": "Upcoming",
       "CategoryId": 9562,
       "UrlSlug": "first-division-saudi-arabia",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797938367-0-0-e2acd73a48907015433dc83e0a6047e6",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.41/hls/JEEEA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Zulfi Club",
       "Team2Name": "Al-Okhdood",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/19111",
