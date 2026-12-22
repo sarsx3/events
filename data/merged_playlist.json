@@ -1,15 +1,38 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:02 AM 23-12-2026",
+    "LastUpdate": "04:03 AM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 4,
     "UpcomingCount": 134
   },
   "Matches": [
+    {
+      "EntityId": 1090560452,
+      "VideoName": "3rd ODI",
+      "CategoryName": "Cricket",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-23 04:03:18",
+      "Description": "Watch 3rd ODI live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
+      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg",
+      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9460,
+      "UrlSlug": "cricket-live",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8",
+      "sources": [
+        {
+          "label": "English",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8"
+        }
+      ],
+      "Provider": "SonyLiv",
+      "FirstSeenTs": 1797976998
+    },
     {
       "EntityId": 4139,
       "VideoName": "New Zealand Women vs Bangladesh Women",
