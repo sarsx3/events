@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:45 PM 22-12-2026",
+    "LastUpdate": "06:46 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 7,
-    "UpcomingCount": 142
+    "LiveCount": 6,
+    "UpcomingCount": 141
   },
   "Matches": [
     {
@@ -212,27 +212,6 @@
       "Team2Name": "Punjab FC",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/118670/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/230661/image"
-    },
-    {
-      "EntityId": 20823,
-      "VideoName": "Sydney Sixers vs Melbourne Renegades",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-22 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SYS vs MLR brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 9th T20 is scheduled to be played on 22-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797564625540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797564625540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1421,
-      "UrlSlug": "sys-vs-mlr-9th-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 4130,
@@ -3056,22 +3035,6 @@
       "Team2Name": "Mohun Bagan",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/174594/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/370834/image"
-    },
-    {
-      "EntityId": 20718,
-      "VideoName": "India vs Sri Lanka",
-      "CategoryName": "Sri Lanka Tour of India 2026",
-      "StageName": "1st T20I",
-      "EventStartDate": "2026-12-22 19:30:00",
-      "Description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st T20I is scheduled to be played on 22-Dec-2026 at 06:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797455419540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797455419540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1405,
-      "UrlSlug": "ind-vs-sl-1st-t20i-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4132,
