@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:00 PM 22-12-2026",
+    "LastUpdate": "09:01 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,19 +23,19 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797990844~acl=/*~id=18987059694843194941018498864121~hmac=4289b8ebb1532535fbf52fb27d8cfec3b2d65bbaee27a8f97a94a498474c6b39",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797994487~acl=/*~id=13393777112049576572819201195250~hmac=84ff5165ad11c59041f6233e94a0575734a5cbb882cc50949c3f8e69157fc855",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797990844~acl=/*~id=18987059694843194941018498864121~hmac=4289b8ebb1532535fbf52fb27d8cfec3b2d65bbaee27a8f97a94a498474c6b39"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797994487~acl=/*~id=13393777112049576572819201195250~hmac=84ff5165ad11c59041f6233e94a0575734a5cbb882cc50949c3f8e69157fc855"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797990844~acl=/*~id=18987059694843194941018498864121~hmac=4289b8ebb1532535fbf52fb27d8cfec3b2d65bbaee27a8f97a94a498474c6b39"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797994487~acl=/*~id=13393777112049576572819201195250~hmac=84ff5165ad11c59041f6233e94a0575734a5cbb882cc50949c3f8e69157fc855"
         },
         {
           "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797990844~acl=/*~id=18987059694843194941018498864121~hmac=4289b8ebb1532535fbf52fb27d8cfec3b2d65bbaee27a8f97a94a498474c6b39"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797994487~acl=/*~id=13393777112049576572819201195250~hmac=84ff5165ad11c59041f6233e94a0575734a5cbb882cc50949c3f8e69157fc855"
         }
       ],
       "Provider": "SonyLiv",
