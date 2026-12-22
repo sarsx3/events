@@ -1,46 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:01 PM 22-12-2026",
+    "LastUpdate": "11:02 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 139
   },
   "Matches": [
-    {
-      "EntityId": 1090560371,
-      "VideoName": "FC Goa vs Mohun Bagan Super Giant",
-      "CategoryName": "Football",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-22 23:01:18",
-      "Description": "Watch FC Goa vs Mohun Bagan Super Giant live from Football. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Football online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9661,
-      "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797998125~acl=/*~id=07299687676752894419025008351394~hmac=39eceea2613f7c00203f48afe5160a8dfccd76a3731c4d818e1c7ca6375889d4",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797998125~acl=/*~id=07299687676752894419025008351394~hmac=39eceea2613f7c00203f48afe5160a8dfccd76a3731c4d818e1c7ca6375889d4"
-        },
-        {
-          "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797998125~acl=/*~id=07299687676752894419025008351394~hmac=39eceea2613f7c00203f48afe5160a8dfccd76a3731c4d818e1c7ca6375889d4"
-        },
-        {
-          "label": "Bengali",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797998125~acl=/*~id=07299687676752894419025008351394~hmac=39eceea2613f7c00203f48afe5160a8dfccd76a3731c4d818e1c7ca6375889d4"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797958878
-    },
     {
       "EntityId": 4129,
       "VideoName": "Jeddah Club vs Al Anwar",
