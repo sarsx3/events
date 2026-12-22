@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:52 AM 23-12-2026",
+    "LastUpdate": "03:53 AM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 134
   },
   "Matches": [
@@ -298,43 +298,6 @@
       "Team2Name": "Lazio",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2699/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2697/image"
-    },
-    {
-      "EntityId": 4133,
-      "VideoName": "Mansfield vs Leyton Orient",
-      "CategoryName": "League One",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-23 01:45:00",
-      "Description": "Watch Mansfield vs Leyton Orient — League One. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/70/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9940,
-      "UrlSlug": "league-one",
-      "stream_url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=7be48ec3258eca87535fdb4b34a9a518&wsABSTime=1798006930",
-      "sources": [
-        {
-          "label": "Hd quality",
-          "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=7be48ec3258eca87535fdb4b34a9a518&wsABSTime=1798006930",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "LOW QUALITY",
-          "url": "http://193.47.62.41/hls/AJJJAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Mansfield",
-      "Team2Name": "Leyton Orient",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/70/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/83/image"
     },
     {
       "EntityId": 50,
