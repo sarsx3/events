@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:01 PM 22-12-2026",
+    "LastUpdate": "06:02 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -58,15 +58,15 @@
       "Status": "Live",
       "CategoryId": 9661,
       "UrlSlug": "football-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797979934~acl=/*~id=69639884816053535835976056246812~hmac=19a6d38531e5d6c1e3fa5f955d37b04f26fda8f987b549c2fdec40e409085706",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797983572~acl=/*~id=04302714544673859259251675142013~hmac=6eaa6263b2549d543d08127b9029c76913cdf9ae0b0c1a231da79fb33965186c",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797979934~acl=/*~id=69639884816053535835976056246812~hmac=19a6d38531e5d6c1e3fa5f955d37b04f26fda8f987b549c2fdec40e409085706"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797983572~acl=/*~id=04302714544673859259251675142013~hmac=6eaa6263b2549d543d08127b9029c76913cdf9ae0b0c1a231da79fb33965186c"
         },
         {
           "label": "Hindi",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797979934~acl=/*~id=69639884816053535835976056246812~hmac=19a6d38531e5d6c1e3fa5f955d37b04f26fda8f987b549c2fdec40e409085706"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797983572~acl=/*~id=04302714544673859259251675142013~hmac=6eaa6263b2549d543d08127b9029c76913cdf9ae0b0c1a231da79fb33965186c"
         }
       ],
       "Provider": "SonyLiv",
