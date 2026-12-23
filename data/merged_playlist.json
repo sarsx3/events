@@ -1,15 +1,36 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:03 PM 23-12-2026",
+    "LastUpdate": "02:04 PM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 134
+    "LiveCount": 1,
+    "UpcomingCount": 137
   },
   "Matches": [
+    {
+      "EntityId": 20824,
+      "VideoName": "Adelaide Strikers vs Sydney Thunder",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-23 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The ADS vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 10th T20 is scheduled to be played on 23-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797631088540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797631088540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1421,
+      "UrlSlug": "ads-vs-sct-10th-t20-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 50,
       "VideoName": "River Plate vs Inter Miami",
@@ -29,22 +50,6 @@
       "Team2Name": "Inter Miami",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729"
-    },
-    {
-      "EntityId": 20714,
-      "VideoName": "Australia vs New Zealand",
-      "CategoryName": "New Zealand Tour of Australia 2026/27",
-      "StageName": "4th Test",
-      "EventStartDate": "2027-01-04 05:30:00",
-      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 06-Jan-2027 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932897540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932897540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1404,
-      "UrlSlug": "aus-vs-nz-4th-test-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4258,
@@ -1387,22 +1392,6 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/89752"
     },
     {
-      "EntityId": 20829,
-      "VideoName": "Brisbane Heat vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-28 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 15th T20 is scheduled to be played on 28-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936289540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936289540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "brh-vs-ads-15th-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4195,
       "VideoName": "Brisbane Heat vs Adelaide Strikers",
       "CategoryName": "Big Bash League",
@@ -2367,6 +2356,54 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187762/image"
     },
     {
+      "EntityId": 20407,
+      "VideoName": "Rahamatgonj MFS vs Fortis FC Ltd.",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-26 14:30:00",
+      "Description": "Watch Rahamatgonj MFS vs Fortis FC Ltd. in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Rahamatgonj MFS vs Fortis FC Ltd. match will take place on 26-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010324540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798010324540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20406,
+      "VideoName": "Fakirerpool Young Mens Club vs Brothers Union Ltd",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-26 14:30:00",
+      "Description": "Watch Fakirerpool Young Mens Club vs Brothers Union Ltd  in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Fakirerpool Young Mens Club vs Brothers Union Ltd  match will take place on 26-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010262540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798010262540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20405,
+      "VideoName": "City Club vs Abahani Ltd. Dhaka",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-26 14:30:00",
+      "Description": "Watch City Club vs Abahani Ltd. Dhaka in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The City Club vs Abahani Ltd. Dhaka match will take place on 26-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010196540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798010196540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 20706,
       "VideoName": "South Africa vs England",
       "CategoryName": "England Tour of South Africa 2026/27",
@@ -2473,6 +2510,54 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
+    },
+    {
+      "EntityId": 20408,
+      "VideoName": "Mohammedan SC Ltd vs Chattogram City FC",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-25 14:30:00",
+      "Description": "Watch Mohammedan SC Ltd vs Chattogram City FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Mohammedan SC Ltd vs Chattogram City FC match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010034540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798010034540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20404,
+      "VideoName": "Dhaka Wanderers Club vs Bangladesh Police FC",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-25 14:30:00",
+      "Description": "Watch Dhaka Wanderers Club vs Bangladesh Police FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Dhaka Wanderers Club vs Bangladesh Police FC match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009955540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798009955540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20403,
+      "VideoName": "PWD Sports Club vs Bashundhara Kings",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-25 14:30:00",
+      "Description": "Watch PWD Sports Club vs Bashundhara Kings in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The PWD Sports Club vs Bashundhara Kings match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009879540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798009879540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 20719,
@@ -2605,22 +2690,6 @@
       "Team2Name": "Al-Saqer",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/24240",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/55669"
-    },
-    {
-      "EntityId": 20824,
-      "VideoName": "Adelaide Strikers vs Sydney Thunder",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-23 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The ADS vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 10th T20 is scheduled to be played on 23-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797631088540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797631088540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "ads-vs-sct-10th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4140,
