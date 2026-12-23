@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:06 PM 23-12-2026",
+    "LastUpdate": "09:07 PM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 141
   },
   "Matches": [
@@ -99,51 +99,6 @@
       "Team2Name": "Caykur Rizespor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/6072/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3064/image"
-    },
-    {
-      "EntityId": 4262,
-      "VideoName": "Erzurumspor FK vs Antalyaspor",
-      "CategoryName": "Turkish Cup",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-23 19:00:00",
-      "Description": "Watch Erzurumspor FK vs Antalyaspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/55603/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9121,
-      "UrlSlug": "turkish-cup",
-      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798028479-0-0-68eed90b5a5f83bce7d593d5d71f9575",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.55/hls/sjjj.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Erzurumspor FK",
-      "Team2Name": "Antalyaspor",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/55603/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3063/image"
     },
     {
       "EntityId": 1,
