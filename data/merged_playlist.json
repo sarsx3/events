@@ -1,15 +1,111 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:00 PM 23-12-2026",
+    "LastUpdate": "06:01 PM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 2,
-    "UpcomingCount": 136
+    "LiveCount": 4,
+    "UpcomingCount": 147
   },
   "Matches": [
+    {
+      "EntityId": 4261,
+      "VideoName": "Sivasspor vs Samsunspor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-23 18:00:00",
+      "Description": "Watch Sivasspor vs Samsunspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3076/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+      "sources": [
+        {
+          "label": "SportDigital FussBall",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel22.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798021530-0-0-86cef5f309013eacf41df6bff538d592",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Sivasspor",
+      "Team2Name": "Samsunspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3076/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3053/image"
+    },
+    {
+      "EntityId": 4260,
+      "VideoName": "Bandırmaspor vs Genclerbirligi",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-23 16:00:00",
+      "Description": "Watch Bandırmaspor vs Genclerbirligi — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/44320/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798010431-0-0-52b483113349063d7614286d75333970",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "SportDigital FussBall",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Bandırmaspor",
+      "Team2Name": "Genclerbirligi",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/44320/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/7802/image"
+    },
     {
       "EntityId": 20824,
       "VideoName": "Adelaide Strikers vs Sydney Thunder",
@@ -2638,6 +2734,66 @@
       "sources": []
     },
     {
+      "EntityId": 4270,
+      "VideoName": "Besiktas vs Eskisehirspor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-24 23:30:00",
+      "Description": "Watch Besiktas vs Eskisehirspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3050/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Besiktas",
+      "Team2Name": "Eskisehirspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3050/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/6364/image"
+    },
+    {
+      "EntityId": 4269,
+      "VideoName": "Trabzonspor vs Sebat Genclikspor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-24 22:00:00",
+      "Description": "Watch Trabzonspor vs Sebat Genclikspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3051/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Trabzonspor",
+      "Team2Name": "Sebat Genclikspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3051/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/1080811/image"
+    },
+    {
+      "EntityId": 4268,
+      "VideoName": "Goztepe vs Corum Belediyespor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-24 20:00:00",
+      "Description": "Watch Goztepe vs Corum Belediyespor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3054/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Goztepe",
+      "Team2Name": "Corum Belediyespor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3054/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/77629/image"
+    },
+    {
       "EntityId": 20719,
       "VideoName": "India vs Sri Lanka",
       "CategoryName": "Sri Lanka Tour of India 2026",
@@ -2672,6 +2828,46 @@
       "Team2Name": "Sri Lanka",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187756/image"
+    },
+    {
+      "EntityId": 4267,
+      "VideoName": "Keciorengucu vs Kocaelispor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-24 18:00:00",
+      "Description": "Watch Keciorengucu vs Kocaelispor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6366/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Keciorengucu",
+      "Team2Name": "Kocaelispor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/6366/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3065/image"
+    },
+    {
+      "EntityId": 4266,
+      "VideoName": "Gaziantep FK vs Balikesirspor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-24 16:00:00",
+      "Description": "Watch Gaziantep FK vs Balikesirspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/5138/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Gaziantep FK",
+      "Team2Name": "Balikesirspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/5138/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/37687/image"
     },
     {
       "EntityId": 20825,
@@ -2710,6 +2906,66 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187759/image"
     },
     {
+      "EntityId": 4265,
+      "VideoName": "Galatasaray vs Muş Spor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-23 23:30:00",
+      "Description": "Watch Galatasaray vs Muş Spor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3061/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Galatasaray",
+      "Team2Name": "Muş Spor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3061/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/422063/image"
+    },
+    {
+      "EntityId": 2,
+      "VideoName": "Al-Ahli vs Al-Nassr",
+      "CategoryName": "Saudi Super Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-23 22:00:00",
+      "Description": "Watch Al-Ahli vs Al-Nassr — Saudi Super Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/34469/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9693,
+      "UrlSlug": "saudi-super-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Al-Ahli",
+      "Team2Name": "Al-Nassr",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/23400/image"
+    },
+    {
+      "EntityId": 4264,
+      "VideoName": "Alanyaspor vs 1461 Trabzon",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-23 22:00:00",
+      "Description": "Watch Alanyaspor vs 1461 Trabzon — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6362/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Alanyaspor",
+      "Team2Name": "1461 Trabzon",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/6362/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/297098/image"
+    },
+    {
       "EntityId": 4138,
       "VideoName": "Hajer vs Damac FC",
       "CategoryName": "First Division (Saudi Arabia)",
@@ -2728,6 +2984,109 @@
       "Team2Name": "Damac FC",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8944",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/24241"
+    },
+    {
+      "EntityId": 4263,
+      "VideoName": "Fatih Karagümrük vs Caykur Rizespor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-23 20:00:00",
+      "Description": "Watch Fatih Karagümrük vs Caykur Rizespor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6072/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Fatih Karagümrük",
+      "Team2Name": "Caykur Rizespor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/6072/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3064/image"
+    },
+    {
+      "EntityId": 4262,
+      "VideoName": "Erzurumspor FK vs Antalyaspor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-23 19:00:00",
+      "Description": "Watch Erzurumspor FK vs Antalyaspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/55603/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Erzurumspor FK",
+      "Team2Name": "Antalyaspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/55603/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3063/image"
+    },
+    {
+      "EntityId": 1,
+      "VideoName": "D3 T20 vs D3 T20",
+      "CategoryName": "D3 T20 Trophy",
+      "StageName": "Upcoming",
+      "EventStartDate": "2026-12-23 18:30:00",
+      "Description": "Watch D3 T20 vs D3 T20 — D3 T20 Trophy. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://sportshype.xyz/sportshype/d3.png",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 9138,
+      "UrlSlug": "d3-t20-trophy",
+      "stream_url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
+      "sources": [
+        {
+          "label": "t sports hd",
+          "url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "t sports hd",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "t sports - aq",
+          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "t sports (1080p)",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "http://103.16.24.4:8083/19.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "D3 T20",
+      "Team2Name": "D3 T20",
+      "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
+      "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
     },
     {
       "EntityId": 4137,
