@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:04 PM 23-12-2026",
+    "LastUpdate": "07:05 PM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 5,
     "UpcomingCount": 143
   },
   "Matches": [
@@ -258,27 +258,6 @@
       "Team2Name": "Samsunspor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3076/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3053/image"
-    },
-    {
-      "EntityId": 20824,
-      "VideoName": "Adelaide Strikers vs Sydney Thunder",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-23 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The ADS vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 10th T20 is scheduled to be played on 23-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797631088540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797631088540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1421,
-      "UrlSlug": "ads-vs-sct-10th-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 50,
