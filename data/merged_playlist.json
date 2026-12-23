@@ -1,38 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:59 AM 23-12-2026",
+    "LastUpdate": "11:00 AM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 1,
+    "LiveCount": 0,
     "UpcomingCount": 134
   },
   "Matches": [
-    {
-      "EntityId": 1090560452,
-      "VideoName": "3rd ODI",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-23 04:03:18",
-      "Description": "Watch 3rd ODI live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798041139~acl=/*~id=21583210852730737535207666519918~hmac=560ec0496e76f8cb7d91ad9c18d2c32f12320a2c90d5ae299e6f3e880f1f94b7",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798041139~acl=/*~id=21583210852730737535207666519918~hmac=560ec0496e76f8cb7d91ad9c18d2c32f12320a2c90d5ae299e6f3e880f1f94b7"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1797976998
-    },
     {
       "EntityId": 50,
       "VideoName": "River Plate vs Inter Miami",
