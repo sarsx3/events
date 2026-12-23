@@ -1,15 +1,78 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:19 PM 23-12-2026",
+    "LastUpdate": "06:20 PM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
-    "UpcomingCount": 145
+    "LiveCount": 5,
+    "UpcomingCount": 144
   },
   "Matches": [
+    {
+      "EntityId": 1,
+      "VideoName": "D3 T20 vs D3 T20",
+      "CategoryName": "D3 T20 Trophy",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-23 18:30:00",
+      "Description": "Watch D3 T20 vs D3 T20 — D3 T20 Trophy. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://sportshype.xyz/sportshype/d3.png",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9138,
+      "UrlSlug": "d3-t20-trophy",
+      "stream_url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
+      "sources": [
+        {
+          "label": "t sports hd",
+          "url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "t sports hd",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "t sports - aq",
+          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "t sports (1080p)",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 1",
+          "url": "http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "http://103.16.24.4:8083/19.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "D3 T20",
+      "Team2Name": "D3 T20",
+      "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
+      "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
+    },
     {
       "EntityId": 4137,
       "VideoName": "Al Jabalain vs Al-Adalah",
@@ -2976,69 +3039,6 @@
       "Team2Name": "Antalyaspor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/55603/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3063/image"
-    },
-    {
-      "EntityId": 1,
-      "VideoName": "D3 T20 vs D3 T20",
-      "CategoryName": "D3 T20 Trophy",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-23 18:30:00",
-      "Description": "Watch D3 T20 vs D3 T20 — D3 T20 Trophy. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://sportshype.xyz/sportshype/d3.png",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9138,
-      "UrlSlug": "d3-t20-trophy",
-      "stream_url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
-      "sources": [
-        {
-          "label": "t sports hd",
-          "url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "t sports hd",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "t sports - aq",
-          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "t sports (1080p)",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 1",
-          "url": "http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "http://103.16.24.4:8083/19.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "D3 T20",
-      "Team2Name": "D3 T20",
-      "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
-      "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
     }
   ]
 }
