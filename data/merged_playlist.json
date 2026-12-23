@@ -1,15 +1,52 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:49 PM 23-12-2026",
+    "LastUpdate": "07:50 PM 23-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
-    "UpcomingCount": 143
+    "LiveCount": 6,
+    "UpcomingCount": 142
   },
   "Matches": [
+    {
+      "EntityId": 4263,
+      "VideoName": "Fatih Karagümrük vs Caykur Rizespor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-23 20:00:00",
+      "Description": "Watch Fatih Karagümrük vs Caykur Rizespor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6072/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798032096-0-0-bfd9599eb745590fb0c860492fcbe320",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Fatih Karagümrük",
+      "Team2Name": "Caykur Rizespor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/6072/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/3064/image"
+    },
     {
       "EntityId": 4262,
       "VideoName": "Erzurumspor FK vs Antalyaspor",
@@ -3046,43 +3083,6 @@
       "Team2Name": "Damac FC",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8944",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/24241"
-    },
-    {
-      "EntityId": 4263,
-      "VideoName": "Fatih Karagümrük vs Caykur Rizespor",
-      "CategoryName": "Turkish Cup",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-23 20:00:00",
-      "Description": "Watch Fatih Karagümrük vs Caykur Rizespor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/6072/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9121,
-      "UrlSlug": "turkish-cup",
-      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798032096-0-0-bfd9599eb745590fb0c860492fcbe320",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Fatih Karagümrük",
-      "Team2Name": "Caykur Rizespor",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/6072/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/3064/image"
     }
   ]
 }
