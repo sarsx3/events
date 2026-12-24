@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:49 PM 24-12-2026",
+    "LastUpdate": "09:50 PM 24-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
-    "UpcomingCount": 133
+    "LiveCount": 5,
+    "UpcomingCount": 132
   },
   "Matches": [
+    {
+      "EntityId": 4269,
+      "VideoName": "Trabzonspor vs Sebat Genclikspor",
+      "CategoryName": "Turkish Cup",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-24 22:00:00",
+      "Description": "Watch Trabzonspor vs Sebat Genclikspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3051/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9121,
+      "UrlSlug": "turkish-cup",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Trabzonspor",
+      "Team2Name": "Sebat Genclikspor",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3051/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/1080811/image"
+    },
     {
       "EntityId": 4268,
       "VideoName": "Goztepe vs Corum Belediyespor",
@@ -2817,26 +2837,6 @@
       "Team2Name": "Eskisehirspor",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3050/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/6364/image"
-    },
-    {
-      "EntityId": 4269,
-      "VideoName": "Trabzonspor vs Sebat Genclikspor",
-      "CategoryName": "Turkish Cup",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-24 22:00:00",
-      "Description": "Watch Trabzonspor vs Sebat Genclikspor — Turkish Cup. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3051/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9121,
-      "UrlSlug": "turkish-cup",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Trabzonspor",
-      "Team2Name": "Sebat Genclikspor",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3051/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/1080811/image"
     }
   ]
 }
