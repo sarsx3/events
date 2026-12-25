@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "04:08 PM 25-12-2026",
+    "LastUpdate": "04:09 PM 25-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -76,16 +76,16 @@
     {
       "EntityId": 50,
       "VideoName": "River Plate vs Inter Miami",
-      "CategoryName": "Club Friendlies",
+      "CategoryName": "International, Club Friendlies",
       "StageName": "Upcoming",
       "EventStartDate": "2027-01-19 23:00:00",
-      "Description": "Watch River Plate vs Inter Miami — Club Friendlies. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "Description": "Watch River Plate vs Inter Miami — International, Club Friendlies. Live streaming from Football event. Stream via app, web, or smart TV.",
       "ThumbnailStandard": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
       "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
-      "CategoryId": 9932,
-      "UrlSlug": "club-friendlies",
+      "CategoryId": 9815,
+      "UrlSlug": "international-club-friendlies",
       "stream_url": "",
       "sources": [],
       "Team1Name": "River Plate",
