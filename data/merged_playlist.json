@@ -1,15 +1,78 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:35 PM 25-12-2026",
+    "LastUpdate": "02:36 PM 25-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 0,
+    "LiveCount": 3,
     "UpcomingCount": 132
   },
   "Matches": [
+    {
+      "EntityId": 20408,
+      "VideoName": "Mohammedan SC Ltd vs Chattogram City FC",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-25 14:30:00",
+      "Description": "Watch Mohammedan SC Ltd vs Chattogram City FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Mohammedan SC Ltd vs Chattogram City FC match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010034540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798010034540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20404,
+      "VideoName": "Dhaka Wanderers Club vs Bangladesh Police FC",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-25 14:30:00",
+      "Description": "Watch Dhaka Wanderers Club vs Bangladesh Police FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Dhaka Wanderers Club vs Bangladesh Police FC match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009955540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798009955540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        }
+      ]
+    },
+    {
+      "EntityId": 20403,
+      "VideoName": "PWD Sports Club vs Bashundhara Kings",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 10",
+      "EventStartDate": "2026-12-25 14:30:00",
+      "Description": "Watch PWD Sports Club vs Bashundhara Kings in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The PWD Sports Club vs Bashundhara Kings match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009879540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798009879540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 50,
       "VideoName": "River Plate vs Inter Miami",
@@ -29,6 +92,22 @@
       "Team2Name": "Inter Miami",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729"
+    },
+    {
+      "EntityId": 20714,
+      "VideoName": "Australia vs New Zealand",
+      "CategoryName": "New Zealand Tour of Australia 2026/27",
+      "StageName": "4th Test",
+      "EventStartDate": "2027-01-04 05:30:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 06-Jan-2027 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932897540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932897540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1404,
+      "UrlSlug": "aus-vs-nz-4th-test-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4258,
@@ -331,6 +410,22 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/19111"
     },
     {
+      "EntityId": 21203,
+      "VideoName": "Qualifer Leg - Mechelen (BEL)",
+      "CategoryName": "Longines FEI Jumping World Cup 2026",
+      "StageName": "Race",
+      "EventStartDate": "2026-12-30 19:45:00",
+      "Description": "The Longines FEI Jumping World Cup North American League 2026 brings together elite riders and horses for high-level international show jumping competition. Featuring challenging courses, precise jumping, speed, skill, and intense competition, every event delivers exciting equestrian action. Watch Longines FEI Jumping World Cup NAL 2026 live in HD on tapmad via app, web, or Smart TV. Catch every round, jump, clear round, and thrilling finish live on tapmad.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798102981540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798102981540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 368,
+      "UrlSlug": "longines-fei-jumping-world-cup-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 4241,
       "VideoName": "Al-Wahda vs Hatta Club",
       "CategoryName": "UAE Pro League",
@@ -409,6 +504,22 @@
       "Team2Name": "Hajer",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/55669",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8944"
+    },
+    {
+      "EntityId": 20831,
+      "VideoName": "Perth Scorchers vs Sydney Thunder",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-30 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 17th T20 is scheduled to be played on 30-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798103310540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "per-vs-sct-17th-t20-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4246,
@@ -2598,54 +2709,6 @@
       "Team2Name": "D3 T20",
       "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
       "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
-    },
-    {
-      "EntityId": 20408,
-      "VideoName": "Mohammedan SC Ltd vs Chattogram City FC",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 10",
-      "EventStartDate": "2026-12-25 14:30:00",
-      "Description": "Watch Mohammedan SC Ltd vs Chattogram City FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Mohammedan SC Ltd vs Chattogram City FC match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010034540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798010034540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20404,
-      "VideoName": "Dhaka Wanderers Club vs Bangladesh Police FC",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 10",
-      "EventStartDate": "2026-12-25 14:30:00",
-      "Description": "Watch Dhaka Wanderers Club vs Bangladesh Police FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Dhaka Wanderers Club vs Bangladesh Police FC match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009955540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798009955540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20403,
-      "VideoName": "PWD Sports Club vs Bashundhara Kings",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 10",
-      "EventStartDate": "2026-12-25 14:30:00",
-      "Description": "Watch PWD Sports Club vs Bashundhara Kings in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The PWD Sports Club vs Bashundhara Kings match will take place on 25-Dec, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009879540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798009879540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "",
-      "sources": []
     }
   ]
 }
