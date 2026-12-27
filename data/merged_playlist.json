@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:59 PM 27-12-2026",
+    "LastUpdate": "02:00 PM 27-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 87
   },
   "Matches": [
@@ -80,29 +80,6 @@
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 1090560658,
-      "VideoName": "Auckland Aces vs Northern Brave",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-27 09:03:16",
-      "Description": "Watch Auckland Aces vs Northern Brave live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798394099~acl=/*~id=21103097290464295878016111843333~hmac=d9b1d4a4e2e1de75e8b360ebb4f8cef6e5cdcd696f153360ac4a1a7e4f972d89",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798394099~acl=/*~id=21103097290464295878016111843333~hmac=d9b1d4a4e2e1de75e8b360ebb4f8cef6e5cdcd696f153360ac4a1a7e4f972d89"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1798340596
     },
     {
       "EntityId": 4173,
