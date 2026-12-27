@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:18 PM 27-12-2026",
+    "LastUpdate": "09:19 PM 27-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 5,
-    "UpcomingCount": 83
+    "UpcomingCount": 82
   },
   "Matches": [
     {
@@ -2021,22 +2021,6 @@
       "Team2Name": "Nottingham Forest",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/35/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/14/image"
-    },
-    {
-      "EntityId": 18738,
-      "VideoName": "Al Nassr Club (KSA) vs Al Wasl FC (UAE)",
-      "CategoryName": "AFC Champions League Elite 2026/27",
-      "StageName": "MATCHDAY 3",
-      "EventStartDate": "2026-12-27 22:00:00",
-      "Description": "Watch Al Nassr Club vs Al Wasl FC live online on tapmad. The AFC Champions League Elite Al Nassr Club vs Al Wasl FC match is scheduled to take place on 27-Oct,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792489177540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1792489177540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 828,
-      "UrlSlug": "afc-champions-league-elite-Al Nassr Club vs Al Wasl FC",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4180,
