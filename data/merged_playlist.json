@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:37 PM 27-12-2026",
+    "LastUpdate": "02:38 PM 27-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -38,7 +38,7 @@
       "StageName": "Live",
       "EventStartDate": "2026-12-27 14:15:00",
       "Description": "Watch Sydney Thunder vs Melbourne Renegades — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187758/image",
+      "ThumbnailStandard": "https://img.sofascore.como/api/v1/team/187758/image",
       "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Live",
@@ -74,11 +74,25 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "willow - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd?|drmScheme=clearkey&drmLicense=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "willow - alt",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd?|drmScheme=clearkey&drmLicense=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Sydney Thunder",
       "Team2Name": "Melbourne Renegades",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
+      "Team1Logo": "https://img.sofascore.como/api/v1/team/187758/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187761/image"
     },
     {
