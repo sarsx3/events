@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:01 AM 28-12-2026",
+    "LastUpdate": "01:02 AM 28-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 1,
-    "UpcomingCount": 79
+    "UpcomingCount": 78
   },
   "Matches": [
     {
@@ -135,6 +135,20 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "fubo sports - alt",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd?|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Palace",
@@ -163,14 +177,14 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729"
     },
     {
-      "EntityId": 20714,
+      "EntityId": 20698,
       "VideoName": "Australia vs New Zealand",
       "CategoryName": "New Zealand Tour of Australia 2026/27",
       "StageName": "4th Test",
-      "EventStartDate": "2027-01-04 05:30:00",
-      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 06-Jan-2027 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932897540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932897540x302.jpg",
+      "EventStartDate": "2027-01-06 04:30:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 4th Test is scheduled to be played on 06-Jan-2027 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932841540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932841540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 1404,
@@ -479,22 +493,6 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/19111"
     },
     {
-      "EntityId": 21203,
-      "VideoName": "Qualifer Leg - Mechelen (BEL)",
-      "CategoryName": "Longines FEI Jumping World Cup 2026",
-      "StageName": "Race",
-      "EventStartDate": "2026-12-30 19:45:00",
-      "Description": "The Longines FEI Jumping World Cup North American League 2026 brings together elite riders and horses for high-level international show jumping competition. Featuring challenging courses, precise jumping, speed, skill, and intense competition, every event delivers exciting equestrian action. Watch Longines FEI Jumping World Cup NAL 2026 live in HD on tapmad via app, web, or Smart TV. Catch every round, jump, clear round, and thrilling finish live on tapmad.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798102981540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798102981540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 368,
-      "UrlSlug": "longines-fei-jumping-world-cup-2026",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4241,
       "VideoName": "Al-Wahda vs Hatta Club",
       "CategoryName": "UAE Pro League",
@@ -575,22 +573,6 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8944"
     },
     {
-      "EntityId": 20831,
-      "VideoName": "Perth Scorchers vs Sydney Thunder",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-30 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 17th T20 is scheduled to be played on 30-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798103310540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "per-vs-sct-17th-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4246,
       "VideoName": "Perth Scorchers vs Sydney Thunder",
       "CategoryName": "Big Bash League",
@@ -629,6 +611,22 @@
       "Team2Name": "England",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
+    },
+    {
+      "EntityId": 20787,
+      "VideoName": "Perth Scorchers vs Sydney Thunder",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-30 13:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 17th T20 is scheduled to be played on 30-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103258540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798103258540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "per-vs-sct-17th-t20-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4244,
@@ -1371,22 +1369,6 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/8349"
     },
     {
-      "EntityId": 20830,
-      "VideoName": "Hobart Hurricanes vs Melbourne Stars",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-29 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The HH vs STA brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 16th T20 is scheduled to be played on 29-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798013609540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798013610540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "hh-vs-sta-16th-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4207,
       "VideoName": "Hobart Hurricanes vs Melbourne Stars",
       "CategoryName": "Big Bash League",
@@ -1425,6 +1407,22 @@
       "Team2Name": "England",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
+    },
+    {
+      "EntityId": 20786,
+      "VideoName": "Hobart Hurricanes vs Melbourne Stars",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-29 13:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The HH vs STA brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 16th T20 is scheduled to be played on 29-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798013493540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798013493540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "hh-vs-sta-16th-t20-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4205,
@@ -1567,22 +1565,6 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/89752"
     },
     {
-      "EntityId": 20829,
-      "VideoName": "Brisbane Heat vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-28 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 15th T20 is scheduled to be played on 28-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936289540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936289540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "brh-vs-ads-15th-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4195,
       "VideoName": "Brisbane Heat vs Adelaide Strikers",
       "CategoryName": "Big Bash League",
@@ -1601,22 +1583,6 @@
       "Team2Name": "Adelaide Strikers",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187736/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187763/image"
-    },
-    {
-      "EntityId": 20706,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "England Tour of South Africa 2026/27",
-      "StageName": "2nd Test",
-      "EventStartDate": "2026-12-28 14:00:00",
-      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 26-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796035141540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1403,
-      "UrlSlug": "sa-vs-eng-2nd-test-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4176,
@@ -1698,6 +1664,38 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187757/image"
     },
     {
+      "EntityId": 20785,
+      "VideoName": "Brisbane Heat vs Adelaide Strikers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-28 13:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 15th T20 is scheduled to be played on 28-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936239540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936239540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "brh-vs-ads-15th-t20-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20690,
+      "VideoName": "South Africa vs England",
+      "CategoryName": "England Tour of South Africa 2026/27",
+      "StageName": "2nd Test",
+      "EventStartDate": "2026-12-28 13:00:00",
+      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 26-Dec-2026 at 01:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035095540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796035095540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1403,
+      "UrlSlug": "sa-vs-eng-2nd-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 1,
       "VideoName": "D3 T20 vs D3 T20",
       "CategoryName": "D3 T20 Trophy",
@@ -1773,22 +1771,6 @@
       "Team2Name": "D3 T20",
       "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
       "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
-    },
-    {
-      "EntityId": 20713,
-      "VideoName": "Australia vs New Zealand",
-      "CategoryName": "New Zealand Tour of Australia 2026/27",
-      "StageName": "3rd Test",
-      "EventStartDate": "2026-12-28 05:30:00",
-      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 26-Dec-2026 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932012540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1404,
-      "UrlSlug": "aus-vs-nz-3rd-test-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4173,
@@ -1874,6 +1856,22 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
+    },
+    {
+      "EntityId": 20697,
+      "VideoName": "Australia vs New Zealand",
+      "CategoryName": "New Zealand Tour of Australia 2026/27",
+      "StageName": "3rd Test",
+      "EventStartDate": "2026-12-28 04:30:00",
+      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 26-Dec-2026 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931963540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797931964540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1404,
+      "UrlSlug": "aus-vs-nz-3rd-test-live",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
