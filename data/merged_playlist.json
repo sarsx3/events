@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:04 PM 27-12-2026",
+    "LastUpdate": "02:05 PM 27-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 4,
-    "UpcomingCount": 87
+    "LiveCount": 5,
+    "UpcomingCount": 86
   },
   "Matches": [
+    {
+      "EntityId": 4187,
+      "VideoName": "Sydney Thunder vs Melbourne Renegades",
+      "CategoryName": "Big Bash League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-27 14:15:00",
+      "Description": "Watch Sydney Thunder vs Melbourne Renegades — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187758/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9036,
+      "UrlSlug": "big-bash-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Sydney Thunder",
+      "Team2Name": "Melbourne Renegades",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187761/image"
+    },
     {
       "EntityId": 4176,
       "VideoName": "South Africa vs England",
@@ -1931,26 +1951,6 @@
       "UrlSlug": "sct-vs-mlr-14th-t20-live",
       "stream_url": "",
       "sources": []
-    },
-    {
-      "EntityId": 4187,
-      "VideoName": "Sydney Thunder vs Melbourne Renegades",
-      "CategoryName": "Big Bash League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-27 14:15:00",
-      "Description": "Watch Sydney Thunder vs Melbourne Renegades — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187758/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9036,
-      "UrlSlug": "big-bash-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Sydney Thunder",
-      "Team2Name": "Melbourne Renegades",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187761/image"
     }
   ]
 }
