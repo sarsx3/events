@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "07:34 PM 28-12-2026",
+    "LastUpdate": "07:35 PM 28-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 6,
     "UpcomingCount": 79
   },
   "Matches": [
@@ -205,6 +205,27 @@
       "Team2Name": "D3 T20",
       "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
       "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
+    },
+    {
+      "EntityId": 20829,
+      "VideoName": "Brisbane Heat vs Adelaide Strikers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-28 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 15th T20 is scheduled to be played on 28-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936289540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936289540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1421,
+      "UrlSlug": "brh-vs-ads-15th-t20-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 4176,
@@ -1653,22 +1674,6 @@
       "sources": []
     },
     {
-      "EntityId": 20410,
-      "VideoName": "Bangladesh Police FC vs Arambagh Krira Shangha",
-      "CategoryName": "Federation Cup 2026/27",
-      "StageName": "MATCHDAY 10",
-      "EventStartDate": "2026-12-29 14:30:00",
-      "Description": "Watch Bangladesh Police FC vs Arambagh Krira Shangha in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bangladesh Police FC vs Arambagh Krira Shangha match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449266540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449266540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1106,
-      "UrlSlug": "federation-cup-football-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 20409,
       "VideoName": "Bashundhara Kings vs PWD Sports Club",
       "CategoryName": "Federation Cup 2026/27",
@@ -1677,6 +1682,22 @@
       "Description": "Watch Bashundhara Kings vs PWD Sports Club in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bashundhara Kings vs PWD Sports Club match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
       "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449187540x302.jpg",
       "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449187540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1106,
+      "UrlSlug": "federation-cup-football-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20410,
+      "VideoName": "Bangladesh Police FC vs Arambagh Krira Shangha",
+      "CategoryName": "Federation Cup 2026/27",
+      "StageName": "MATCHDAY 10",
+      "EventStartDate": "2026-12-29 14:30:00",
+      "Description": "Watch Bangladesh Police FC vs Arambagh Krira Shangha in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bangladesh Police FC vs Arambagh Krira Shangha match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449266540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449266540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
       "CategoryId": 1106,
