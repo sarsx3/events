@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:33 PM 28-12-2026",
+    "LastUpdate": "05:34 PM 28-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
     "LiveCount": 4,
-    "UpcomingCount": 80
+    "UpcomingCount": 82
   },
   "Matches": [
     {
@@ -250,6 +250,38 @@
       "Status": "Upcoming",
       "CategoryId": 1404,
       "UrlSlug": "aus-vs-nz-4th-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20707,
+      "VideoName": "South Africa vs England",
+      "CategoryName": "England Tour of South Africa 2026/27",
+      "StageName": "3rd Test",
+      "EventStartDate": "2027-01-03 14:30:00",
+      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455203540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798455203540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1403,
+      "UrlSlug": "sa-vs-eng-3rd-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20835,
+      "VideoName": "Sydney Thunder vs Perth Scorchers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2027-01-02 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs PER brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 21st T20 is scheduled to be played on 02-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798456097540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798456097540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "sct-vs-per-21st-t20-live",
       "stream_url": "",
       "sources": []
     },
