@@ -1,15 +1,35 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "12:34 AM 29-12-2026",
+    "LastUpdate": "12:35 AM 29-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 79
+    "LiveCount": 2,
+    "UpcomingCount": 78
   },
   "Matches": [
+    {
+      "EntityId": 4197,
+      "VideoName": "Gil Vicente vs Arouca",
+      "CategoryName": "Liga Portugal",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-29 00:45:00",
+      "Description": "Watch Gil Vicente vs Arouca — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3010/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9861,
+      "UrlSlug": "liga-portugal",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Gil Vicente",
+      "Team2Name": "Arouca",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/25777/image"
+    },
     {
       "EntityId": 4196,
       "VideoName": "Maritimo vs Braga",
@@ -1834,26 +1854,6 @@
       "Team2Name": "Nacional",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3013/image"
-    },
-    {
-      "EntityId": 4197,
-      "VideoName": "Gil Vicente vs Arouca",
-      "CategoryName": "Liga Portugal",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-29 00:45:00",
-      "Description": "Watch Gil Vicente vs Arouca — Liga Portugal. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/3010/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9861,
-      "UrlSlug": "liga-portugal",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Gil Vicente",
-      "Team2Name": "Arouca",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/25777/image"
     }
   ]
 }
