@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:09 PM 29-12-2026",
+    "LastUpdate": "06:10 PM 29-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 74
   },
   "Matches": [
@@ -115,70 +115,6 @@
           "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         }
       ]
-    },
-    {
-      "EntityId": 4207,
-      "VideoName": "Hobart Hurricanes vs Melbourne Stars",
-      "CategoryName": "Big Bash League",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-29 14:15:00",
-      "Description": "Watch Hobart Hurricanes vs Melbourne Stars — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187759/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9036,
-      "UrlSlug": "big-bash-league",
-      "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-      "sources": [
-        {
-          "label": "euro sports - aq",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "PTV SPORTS - AQ",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "TEN SPORTS - AQ",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Tapmad - (bd)",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "headers": {
-            "Referer": "https://www.tapmad.com/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - aq",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd|drmScheme=clearkey&drmLicense=ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "willow - alt",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd|drmScheme=clearkey&drmLicense=ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Hobart Hurricanes",
-      "Team2Name": "Melbourne Stars",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187759/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187762/image"
     },
     {
       "EntityId": 4176,
@@ -1786,8 +1722,17 @@
       "Status": "Upcoming",
       "CategoryId": 9562,
       "UrlSlug": "first-division-saudi-arabia",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "http://193.47.62.41/hls/DJJJA.m3u8",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "http://193.47.62.41/hls/DJJJA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Al-Akhdoud",
       "Team2Name": "Al Oruba",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v5/Competitors/55794",
@@ -1806,8 +1751,33 @@
       "Status": "Upcoming",
       "CategoryId": 9562,
       "UrlSlug": "first-division-saudi-arabia",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel16.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel16.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798543162-0-0-25276a618080e006b702b4332ea1543a",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.41/hls/DJJJ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Albukiryah",
       "Team2Name": "Al-Najma",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/55798",
