@@ -1,15 +1,97 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:49 AM 30-12-2026",
+    "LastUpdate": "01:50 AM 30-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 25,
-    "UpcomingCount": 44
+    "LiveCount": 27,
+    "UpcomingCount": 42
   },
   "Matches": [
+    {
+      "EntityId": 4222,
+      "VideoName": "Birmingham vs Cardiff",
+      "CategoryName": "Championship",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-30 02:00:00",
+      "Description": "Watch Birmingham vs Cardiff — Championship. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/9/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9096,
+      "UrlSlug": "championship",
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798568423-0-0-ae60e6b949ce4d88a5d719b888b185fa",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "http://193.47.62.50/hls/J222AA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Birmingham",
+      "Team2Name": "Cardiff",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/9/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/61/image"
+    },
+    {
+      "EntityId": 4235,
+      "VideoName": "Reading vs Peterborough",
+      "CategoryName": "League One",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-30 02:00:00",
+      "Description": "Watch Reading vs Peterborough — League One. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/28/image",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9940,
+      "UrlSlug": "league-one",
+      "stream_url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=03cb52672c6752186aa4101c32859e52&wsABSTime=1798611857",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=03cb52672c6752186aa4101c32859e52&wsABSTime=1798611857",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "http://193.47.62.41/hls/K555A.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
+      "Team1Name": "Reading",
+      "Team2Name": "Peterborough",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/28/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/54/image"
+    },
     {
       "EntityId": 4213,
       "VideoName": "West Brom vs Preston",
@@ -1987,88 +2069,6 @@
       "Team2Name": "West Ham",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/45/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/37/image"
-    },
-    {
-      "EntityId": 4222,
-      "VideoName": "Birmingham vs Cardiff",
-      "CategoryName": "Championship",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-30 02:00:00",
-      "Description": "Watch Birmingham vs Cardiff — Championship. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/9/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9096,
-      "UrlSlug": "championship",
-      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798568423-0-0-ae60e6b949ce4d88a5d719b888b185fa",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 3",
-          "url": "http://193.47.62.50/hls/J222AA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Birmingham",
-      "Team2Name": "Cardiff",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/9/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/61/image"
-    },
-    {
-      "EntityId": 4235,
-      "VideoName": "Reading vs Peterborough",
-      "CategoryName": "League One",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-30 02:00:00",
-      "Description": "Watch Reading vs Peterborough — League One. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/28/image",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9940,
-      "UrlSlug": "league-one",
-      "stream_url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=03cb52672c6752186aa4101c32859e52&wsABSTime=1798611857",
-      "sources": [
-        {
-          "label": "Server - 1",
-          "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=03cb52672c6752186aa4101c32859e52&wsABSTime=1798611857",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "label": "Server - 2",
-          "url": "http://193.47.62.41/hls/K555A.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ],
-      "Team1Name": "Reading",
-      "Team2Name": "Peterborough",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/28/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/54/image"
     }
   ]
 }
