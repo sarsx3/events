@@ -1,15 +1,55 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "06:44 PM 29-12-2026",
+    "LastUpdate": "06:45 PM 29-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 6,
-    "UpcomingCount": 72
+    "LiveCount": 8,
+    "UpcomingCount": 70
   },
   "Matches": [
+    {
+      "EntityId": 4202,
+      "VideoName": "Sharjah SC vs Al Nasr Dubai",
+      "CategoryName": "UAE Pro League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-29 18:55:00",
+      "Description": "Watch Sharjah SC vs Al Nasr Dubai — UAE Pro League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8351",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9413,
+      "UrlSlug": "uae-pro-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Sharjah SC",
+      "Team2Name": "Al Nasr Dubai",
+      "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8351",
+      "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/8349"
+    },
+    {
+      "EntityId": 4203,
+      "VideoName": "Dubai United vs Khor Fakkan",
+      "CategoryName": "UAE Pro League",
+      "StageName": "Live",
+      "EventStartDate": "2026-12-29 18:55:00",
+      "Description": "Watch Dubai United vs Khor Fakkan — UAE Pro League. Live streaming from Football event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/77221",
+      "ThumbnailTV": "",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 9413,
+      "UrlSlug": "uae-pro-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Dubai United",
+      "Team2Name": "Khor Fakkan",
+      "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/77221",
+      "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/11134"
+    },
     {
       "EntityId": 4200,
       "VideoName": "Al-Akhdoud vs Al Oruba",
@@ -1742,46 +1782,6 @@
       "Team2Name": "Jeddah Club",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/9976",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/267967/image"
-    },
-    {
-      "EntityId": 4202,
-      "VideoName": "Sharjah SC vs Al Nasr Dubai",
-      "CategoryName": "UAE Pro League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-29 18:55:00",
-      "Description": "Watch Sharjah SC vs Al Nasr Dubai — UAE Pro League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8351",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9413,
-      "UrlSlug": "uae-pro-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Sharjah SC",
-      "Team2Name": "Al Nasr Dubai",
-      "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8351",
-      "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/8349"
-    },
-    {
-      "EntityId": 4203,
-      "VideoName": "Dubai United vs Khor Fakkan",
-      "CategoryName": "UAE Pro League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2026-12-29 18:55:00",
-      "Description": "Watch Dubai United vs Khor Fakkan — UAE Pro League. Live streaming from Football event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/77221",
-      "ThumbnailTV": "",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 9413,
-      "UrlSlug": "uae-pro-league",
-      "stream_url": "",
-      "sources": [],
-      "Team1Name": "Dubai United",
-      "Team2Name": "Khor Fakkan",
-      "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/77221",
-      "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/11134"
     }
   ]
 }
