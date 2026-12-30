@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:00 PM 30-12-2026",
+    "LastUpdate": "01:01 PM 30-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 38
   },
   "Matches": [
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798657008~acl=/*~id=88290482443116806180731599150994~hmac=51fb756d6eb3136a1fccaf66c05c31a85a1e3149381c1c02107734f3d0fd2892",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798653371~acl=/*~id=95360551942566104129570605886659~hmac=08f558f28a26c3e80ae3dd4cc716bbcc53081fd49f9db265e920910512b83238",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798657008~acl=/*~id=88290482443116806180731599150994~hmac=51fb756d6eb3136a1fccaf66c05c31a85a1e3149381c1c02107734f3d0fd2892"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798653371~acl=/*~id=95360551942566104129570605886659~hmac=08f558f28a26c3e80ae3dd4cc716bbcc53081fd49f9db265e920910512b83238"
         }
       ],
       "Provider": "SonyLiv",
@@ -117,27 +117,6 @@
       "Team2Name": "New Zealand",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187755/image"
-    },
-    {
-      "EntityId": 20713,
-      "VideoName": "Australia vs New Zealand",
-      "CategoryName": "New Zealand Tour of Australia 2026/27",
-      "StageName": "3rd Test",
-      "EventStartDate": "2026-12-26 05:30:00",
-      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 26-Dec-2026 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932012540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1404,
-      "UrlSlug": "aus-vs-nz-3rd-test-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
     },
     {
       "EntityId": 50,
@@ -240,22 +219,6 @@
       "sources": []
     },
     {
-      "EntityId": 21273,
-      "VideoName": "Lorient vs Auxerre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 02:00:00",
-      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 21274,
       "VideoName": "Toulouse vs Angers",
       "CategoryName": "French Ligue 1 2026/27",
@@ -284,6 +247,22 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "troyes-vs-rennes-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21273,
+      "VideoName": "Lorient vs Auxerre",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
       "stream_url": "",
       "sources": []
     },
