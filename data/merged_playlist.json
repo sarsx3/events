@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "05:15 PM 30-12-2026",
+    "LastUpdate": "05:16 PM 30-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -136,22 +136,6 @@
       "sources": []
     },
     {
-      "EntityId": 21277,
-      "VideoName": "Paris FC vs Le Havre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 22:15:00",
-      "Description": "Watch Paris FC vs Le Havre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Paris FC vs Le Havre match will take place on 03-Jan, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527979540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798527979540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "paris fc-vs-le havre-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 21276,
       "VideoName": "Le Mans vs OL",
       "CategoryName": "French Ligue 1 2026/27",
@@ -164,6 +148,22 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "le mans-vs-ol-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21366,
+      "VideoName": "India vs Zimbabwe",
+      "CategoryName": "Zimbabwe Tour of India 2027",
+      "StageName": "1st ODI",
+      "EventStartDate": "2027-01-03 14:30:00",
+      "Description": "Watch Zimbabwe Tour of India 2027 live on tapmad. The IND vs ZIM brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch Zimbabwe Tour of India 2027live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798628340540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1533,
+      "UrlSlug": "ind-vs-zim-1st-odi-live",
       "stream_url": "",
       "sources": []
     },
