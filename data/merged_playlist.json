@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "03:01 PM 30-12-2026",
+    "LastUpdate": "03:02 PM 30-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 36
   },
   "Matches": [
@@ -98,29 +98,6 @@
       "Team2Name": "Sydney Thunder",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187735/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187758/image"
-    },
-    {
-      "EntityId": 1090560781,
-      "VideoName": "Northern Brave vs Central Stags",
-      "CategoryName": "Cricket",
-      "StageName": "Live",
-      "EventStartDate": "2026-12-30 11:01:19",
-      "Description": "Watch Northern Brave vs Central Stags live from Cricket. Enjoy live coverage with real-time action, key moments, and non-stop excitement. Stream Cricket online via app, web, or smart TV.",
-      "ThumbnailStandard": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
-      "ThumbnailTV": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 9460,
-      "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660643~acl=/*~id=64985321790534956419975699839757~hmac=ddc8d4d7575ad8324eb2e449196c3931a0a5c092ff22d5317532389f67dcd416",
-      "sources": [
-        {
-          "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660643~acl=/*~id=64985321790534956419975699839757~hmac=ddc8d4d7575ad8324eb2e449196c3931a0a5c092ff22d5317532389f67dcd416"
-        }
-      ],
-      "Provider": "SonyLiv",
-      "FirstSeenTs": 1798606879
     },
     {
       "EntityId": 50,
