@@ -1,15 +1,40 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:01 PM 30-12-2026",
+    "LastUpdate": "02:02 PM 30-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 1,
+    "LiveCount": 2,
     "UpcomingCount": 37
   },
   "Matches": [
+    {
+      "EntityId": 20831,
+      "VideoName": "Perth Scorchers vs Sydney Thunder",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2026-12-30 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 17th T20 is scheduled to be played on 30-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798103310540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 1421,
+      "UrlSlug": "per-vs-sct-17th-t20-live",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad 1",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+          "label": "Tapmad 2",
+          "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 1090560781,
       "VideoName": "Northern Brave vs Central Stags",
@@ -23,11 +48,11 @@
       "Status": "Live",
       "CategoryId": 9460,
       "UrlSlug": "cricket-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798657008~acl=/*~id=88290482443116806180731599150994~hmac=51fb756d6eb3136a1fccaf66c05c31a85a1e3149381c1c02107734f3d0fd2892",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660643~acl=/*~id=64985321790534956419975699839757~hmac=ddc8d4d7575ad8324eb2e449196c3931a0a5c092ff22d5317532389f67dcd416",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798657008~acl=/*~id=88290482443116806180731599150994~hmac=51fb756d6eb3136a1fccaf66c05c31a85a1e3149381c1c02107734f3d0fd2892"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660643~acl=/*~id=64985321790534956419975699839757~hmac=ddc8d4d7575ad8324eb2e449196c3931a0a5c092ff22d5317532389f67dcd416"
         }
       ],
       "Provider": "SonyLiv",
@@ -66,6 +91,22 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "losc-vs-strasbourg-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21277,
+      "VideoName": "Paris FC vs Le Havre",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 22:15:00",
+      "Description": "Watch Paris FC vs Le Havre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Paris FC vs Le Havre match will take place on 03-Jan, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527979540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798527979540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "paris fc-vs-le havre-ligue-one-live-match",
       "stream_url": "",
       "sources": []
     },
@@ -134,6 +175,22 @@
       "sources": []
     },
     {
+      "EntityId": 21273,
+      "VideoName": "Lorient vs Auxerre",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 21274,
       "VideoName": "Toulouse vs Angers",
       "CategoryName": "French Ligue 1 2026/27",
@@ -162,22 +219,6 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "troyes-vs-rennes-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21273,
-      "VideoName": "Lorient vs Auxerre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 02:00:00",
-      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
       "stream_url": "",
       "sources": []
     },
@@ -741,22 +782,6 @@
       "Team2Name": "D3 T20",
       "Team1Logo": "https://sportshype.xyz/sportshype/d3.png",
       "Team2Logo": "https://sportshype.xyz/sportshype/d3.png"
-    },
-    {
-      "EntityId": 20831,
-      "VideoName": "Perth Scorchers vs Sydney Thunder",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-30 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The PER vs SCT brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 17th T20 is scheduled to be played on 30-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798103310540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798103310540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "per-vs-sct-17th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4246,
