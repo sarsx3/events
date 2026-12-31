@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "01:32 PM 31-12-2026",
+    "LastUpdate": "01:33 PM 31-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -121,6 +121,22 @@
       "Team2Name": "Inter Miami",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729"
+    },
+    {
+      "EntityId": 21279,
+      "VideoName": "Lens vs PSG",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-04 01:45:00",
+      "Description": "Watch Lens vs PSG live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lens vs PSG match will take place on 04-Jan, Monday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530931540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530931540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "lens-vs-psg-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 21278,
@@ -405,22 +421,6 @@
       "Team2Name": "Al Feiha",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/34318/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/168094/image"
-    },
-    {
-      "EntityId": 20832,
-      "VideoName": "Adelaide Strikers vs Melbourne Stars",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2026-12-31 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The ADS vs STA brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 18th T20 is scheduled to be played on 31-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798440246540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798440246540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "ads-vs-sta-18th-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4259,
