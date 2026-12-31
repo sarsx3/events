@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "10:31 PM 31-12-2026",
+    "LastUpdate": "10:32 PM 31-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -96,6 +96,22 @@
       "Team2Name": "Inter Miami",
       "Team1Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729"
+    },
+    {
+      "EntityId": 21275,
+      "VideoName": "Monaco vs Nice",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Monaco vs Nice live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Monaco vs Nice match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530832540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530832540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "monaco-vs-nice-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 21310,
@@ -410,22 +426,6 @@
       "Status": "Upcoming",
       "CategoryId": 1421,
       "UrlSlug": "mlr-vs-sys-19th-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20684,
-      "VideoName": "Al-Ittihad vs Al-Taawoun",
-      "CategoryName": "Saudi Pro League 2026/27",
-      "StageName": "MATCHDAY 17",
-      "EventStartDate": "2026-12-31 23:00:00",
-      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Ittihad vs Al-Taawoun live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798707937540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798707937540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 799,
-      "UrlSlug": "saudi-pro-league--al-ittihad-vs-al-taawoun-live",
       "stream_url": "",
       "sources": []
     },
