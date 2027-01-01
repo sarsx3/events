@@ -1,15 +1,40 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "08:35 PM 01-01-2027",
+    "LastUpdate": "08:36 PM 01-01-2027",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 6,
     "UpcomingCount": 102
   },
   "Matches": [
+    {
+      "EntityId": 21307,
+      "VideoName": "NEOM vs Al Ahli",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 17",
+      "EventStartDate": "2027-01-01 20:00:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch NEOM vs Al Ahli live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798708224540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798708224540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--neom-vs-al-ahli-live",
+      "stream_url": "https://t-prod-bd.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad 1",
+          "url": "https://t-prod-bd.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+          "label": "Tapmad 2",
+          "url": "https://t-prod-bd.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ]
+    },
     {
       "EntityId": 4294,
       "VideoName": "NEOM SC vs Al Ahli",
@@ -386,54 +411,6 @@
       "Team2Logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729"
     },
     {
-      "EntityId": 20793,
-      "VideoName": "Melbourne Stars vs Melbourne Renegades",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2027-01-04 12:05:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The STA vs MLR brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 23rd T20 is scheduled to be played on 04-Jan-2027 at 12:05 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525557540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798525557540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sta-vs-mlr-23rd-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20698,
-      "VideoName": "Australia vs New Zealand",
-      "CategoryName": "New Zealand Tour of Australia 2026/27",
-      "StageName": "4th Test",
-      "EventStartDate": "2027-01-04 04:30:00",
-      "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 4th Test is scheduled to be played on 06-Jan-2027 at 04:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932841540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797932841540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1404,
-      "UrlSlug": "aus-vs-nz-4th-test-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21243,
-      "VideoName": "Lens vs PSG",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-04 00:45:00",
-      "Description": "Watch Lens vs PSG live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lens vs PSG match will take place on 04-Jan, Monday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530889540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530889540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "lens-vs-psg-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4348,
       "VideoName": "Racing Santander vs Ath. Bilbao",
       "CategoryName": "LaLiga",
@@ -654,38 +631,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3022/image"
     },
     {
-      "EntityId": 21241,
-      "VideoName": "Paris FC vs Le Havre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 21:15:00",
-      "Description": "Watch Paris FC vs Le Havre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Paris FC vs Le Havre match will take place on 03-Jan, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527931540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798527931540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "paris fc-vs-le havre-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21242,
-      "VideoName": "LOSC vs Strasbourg",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 21:15:00",
-      "Description": "Watch LOSC vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The LOSC vs Strasbourg match will take place on 03-Jan, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528799540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528799540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "losc-vs-strasbourg-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4347,
       "VideoName": "Real Madrid vs Getafe",
       "CategoryName": "LaLiga",
@@ -724,6 +669,22 @@
       "Team2Name": "Albacete",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2848/image"
+    },
+    {
+      "EntityId": 21276,
+      "VideoName": "Le Mans vs OL",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 20:00:00",
+      "Description": "Watch Le Mans vs OL live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Le Mans vs OL match will take place on 03-Jan, Sunday, at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528607540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528607540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "le mans-vs-ol-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4327,
@@ -824,22 +785,6 @@
       "Team2Name": "Lecce",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/2704/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2689/image"
-    },
-    {
-      "EntityId": 21240,
-      "VideoName": "Le Mans vs OL",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 19:00:00",
-      "Description": "Watch Le Mans vs OL live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Le Mans vs OL match will take place on 03-Jan, Sunday, at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528534540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528534540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "le mans-vs-ol-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4346,
@@ -962,6 +907,38 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2793/image"
     },
     {
+      "EntityId": 21366,
+      "VideoName": "India vs Zimbabwe",
+      "CategoryName": "Zimbabwe Tour of India 2027",
+      "StageName": "1st ODI",
+      "EventStartDate": "2027-01-03 14:30:00",
+      "Description": "Watch Zimbabwe Tour of India 2027 live on tapmad. The IND vs ZIM brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch Zimbabwe Tour of India 2027live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798628340540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1533,
+      "UrlSlug": "ind-vs-zim-1st-odi-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20707,
+      "VideoName": "South Africa vs England",
+      "CategoryName": "England Tour of South Africa 2026/27",
+      "StageName": "3rd Test",
+      "EventStartDate": "2027-01-03 14:30:00",
+      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455203540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798455203540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1403,
+      "UrlSlug": "sa-vs-eng-3rd-test-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 4360,
       "VideoName": "South Africa vs England",
       "CategoryName": "ICC Test Championship",
@@ -1002,6 +979,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187745/image"
     },
     {
+      "EntityId": 20836,
+      "VideoName": "Sydney Sixers vs Adelaide Strikers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2027-01-03 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SYS vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 22nd T20 is scheduled to be played on 03-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525249540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798525249540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "sys-vs-ads-22nd-t20-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 4359,
       "VideoName": "Sydney Sixers vs Adelaide Strikers",
       "CategoryName": "Big Bash League",
@@ -1022,54 +1015,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187763/image"
     },
     {
-      "EntityId": 20691,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "England Tour of South Africa 2026/27",
-      "StageName": "3rd Test",
-      "EventStartDate": "2027-01-03 13:30:00",
-      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455160540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798455160540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1403,
-      "UrlSlug": "sa-vs-eng-3rd-test-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21360,
-      "VideoName": "India vs Zimbabwe",
-      "CategoryName": "Zimbabwe Tour of India 2027",
-      "StageName": "1st ODI",
-      "EventStartDate": "2027-01-03 13:30:00",
-      "Description": "Watch Zimbabwe Tour of India 2027 live on tapmad. The IND vs ZIM brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch Zimbabwe Tour of India 2027live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628295540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798628295540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1533,
-      "UrlSlug": "ind-vs-zim-1st-odi-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 20792,
-      "VideoName": "Sydney Sixers vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2027-01-03 13:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SYS vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 22nd T20 is scheduled to be played on 03-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525198540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798525198540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sys-vs-ads-22nd-t20-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4343,
       "VideoName": "Sporting vs Santa Clara",
       "CategoryName": "Liga Portugal",
@@ -1088,6 +1033,70 @@
       "Team2Name": "Santa Clara",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/3001/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3011/image"
+    },
+    {
+      "EntityId": 21275,
+      "VideoName": "Monaco vs Nice",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Monaco vs Nice live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Monaco vs Nice match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530832540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530832540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "monaco-vs-nice-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21274,
+      "VideoName": "Toulouse vs Angers",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Toulouse vs Angers live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Toulouse vs Angers match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530711540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530711540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "toulouse-vs-angers-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21273,
+      "VideoName": "Lorient vs Auxerre",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21272,
+      "VideoName": "Troyes vs Rennes",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-03 02:00:00",
+      "Description": "Watch Troyes vs Rennes live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Troyes vs Rennes match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528446540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528446540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "troyes-vs-rennes-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4329,
@@ -1230,70 +1239,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2692/image"
     },
     {
-      "EntityId": 21236,
-      "VideoName": "Troyes vs Rennes",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 01:00:00",
-      "Description": "Watch Troyes vs Rennes live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Troyes vs Rennes match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528071540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528071540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "troyes-vs-rennes-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21237,
-      "VideoName": "Lorient vs Auxerre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 01:00:00",
-      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528685540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528685540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21238,
-      "VideoName": "Toulouse vs Angers",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 01:00:00",
-      "Description": "Watch Toulouse vs Angers live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Toulouse vs Angers match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530658540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530658540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "toulouse-vs-angers-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21239,
-      "VideoName": "Monaco vs Nice",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 01:00:00",
-      "Description": "Watch Monaco vs Nice live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Monaco vs Nice match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530778540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798530778540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "monaco-vs-nice-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4305,
       "VideoName": "Bournemouth vs Aston Villa",
       "CategoryName": "Premier League",
@@ -1374,6 +1319,22 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2801/image"
     },
     {
+      "EntityId": 21310,
+      "VideoName": "Al Qadsiah vs Al Khaleej",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 17",
+      "EventStartDate": "2027-01-02 22:30:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al Qadsiah vs Al Khaleej live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798708506540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798708506540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--al-qadsiah-vs-al-khaleej-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 4316,
       "VideoName": "Qadisiya vs Al Khaleej",
       "CategoryName": "Saudi League",
@@ -1392,6 +1353,22 @@
       "Team2Name": "Al Khaleej",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/56027/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/167228/image"
+    },
+    {
+      "EntityId": 21271,
+      "VideoName": "Brest vs Marseille",
+      "CategoryName": "French Ligue 1 2026/27",
+      "StageName": "MATCHDAY 15",
+      "EventStartDate": "2027-01-02 22:00:00",
+      "Description": "Watch Brest vs Marseille live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Brest vs Marseille match will take place on 02-Jan, Saturday, at 09:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527836540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798527836540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1115,
+      "UrlSlug": "brest-vs-marseille-ligue-one-live-match",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4309,
@@ -1472,22 +1449,6 @@
       "Team2Name": "Sabadell",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/24264/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/24335/image"
-    },
-    {
-      "EntityId": 21235,
-      "VideoName": "Brest vs Marseille",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-02 21:00:00",
-      "Description": "Watch Brest vs Marseille live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Brest vs Marseille match will take place on 02-Jan, Saturday, at 09:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527795540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798527795540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "brest-vs-marseille-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4300,
@@ -1648,6 +1609,22 @@
       "Team2Name": "Mansfield",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/63/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/70/image"
+    },
+    {
+      "EntityId": 21309,
+      "VideoName": "Diriyah vs Al Shabab",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 17",
+      "EventStartDate": "2027-01-02 20:55:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Diriyah vs Al Shabab live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798708419540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798708419540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--diriyah-vs-al-shabab-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4315,
@@ -1850,6 +1827,54 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2713/image"
     },
     {
+      "EntityId": 21395,
+      "VideoName": "Dhaka Wanderers Club vs Rahamatgonj MFS - Round 11",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 11",
+      "EventStartDate": "2027-01-02 14:30:00",
+      "Description": "Watch Dhaka Wanderers Club vs Rahamatgonj MFS in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Dhaka Wanderers Club vs Rahamatgonj MFS match will take place on 02-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716749540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716749540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21394,
+      "VideoName": "Abahani Ltd. Dhaka vs Fortis FC Ltd.",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 11",
+      "EventStartDate": "2027-01-02 14:30:00",
+      "Description": "Watch Abahani Ltd. Dhaka vs Fortis FC Ltd. in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Abahani Ltd. Dhaka vs Fortis FC Ltd. match will take place on 02-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716630540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716630540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20835,
+      "VideoName": "Sydney Thunder vs Perth Scorchers",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2027-01-02 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs PER brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 21st T20 is scheduled to be played on 02-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798456097540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798456097540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "sct-vs-per-21st-t20-live",
+      "stream_url": "",
+      "sources": []
+    },
+    {
       "EntityId": 4326,
       "VideoName": "Sydney Thunder vs Perth Scorchers",
       "CategoryName": "Big Bash League",
@@ -1868,22 +1893,6 @@
       "Team2Name": "Perth Scorchers",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187735/image"
-    },
-    {
-      "EntityId": 20791,
-      "VideoName": "Sydney Thunder vs Perth Scorchers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2027-01-02 13:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs PER brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 21st T20 is scheduled to be played on 02-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798456048540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798456048540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sct-vs-per-21st-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4298,
@@ -1924,6 +1933,22 @@
       "Team2Name": "Sheff Utd",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/6/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/15/image"
+    },
+    {
+      "EntityId": 21308,
+      "VideoName": "Al Nassr vs Al Hilal",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 17",
+      "EventStartDate": "2027-01-01 22:30:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al Nassr vs Al Hilal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798708306540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798708306540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--al-nassr-vs-al-hilal-live",
+      "stream_url": "",
+      "sources": []
     },
     {
       "EntityId": 4295,
@@ -2214,8 +2239,54 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel12.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel12.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798809901-0-0-11d7edb52a1dca3a3fd98e997b86d3e3",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niur.live/live/stream-9912041_lhd.m3u8?txSecret=810f2e5dd95cadcf95035b86ad31a1c7&txTime=6b37f12c",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel12.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "http://193.47.62.50/hls/IBBBA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Southampton",
       "Team2Name": "Cardiff",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/45/image",
@@ -2234,8 +2305,39 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=6ec3bbc35604584ab3cda8ecfd7239bc&wsABSTime=1798853011",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=6ec3bbc35604584ab3cda8ecfd7239bc&wsABSTime=1798853011",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel24.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://playback.livetl004.com/live/6aef22d1f72fb30b985aafbe.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "http://193.47.62.59/hls/LVVVA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Norwich",
       "Team2Name": "Lincoln",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/263/image",
@@ -2254,8 +2356,53 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=1e6e93abec3087bfbbc59b9365008a7f&wsABSTime=1798852972",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=1e6e93abec3087bfbbc59b9365008a7f&wsABSTime=1798852972",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1798808772-0-0-d0b459060ab2274f940ad44a799c7f25",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1798808832-0-0-e6862f9a27bf9222641c7986d970ecfa",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel22.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1798810212-0-0-24ce1700f17af05e2db62d56e331aece",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "http://193.47.62.44/hls/J888A.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Middlesbrough",
       "Team2Name": "Preston",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/36/image",
@@ -2274,8 +2421,54 @@
       "Status": "Upcoming",
       "CategoryId": 9096,
       "UrlSlug": "championship",
-      "stream_url": "",
-      "sources": [],
+      "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel22.flv",
+      "sources": [
+        {
+          "label": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel22.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798809646-0-0-9349ab7825d9cdd32beb3ef42db8e310",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 3",
+          "url": "https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=2eaa17785f30763c92680967a83dce62&txTime=6b380d4c",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 4",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel22.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 5",
+          "url": "https://playback.livetl004.com/live/6a0c7c4b1ae4d6db02433c48.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "Server - 6",
+          "url": "http://193.47.62.50/hls/IBBB.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ],
       "Team1Name": "Derby",
       "Team2Name": "Blackburn",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/27/image",
