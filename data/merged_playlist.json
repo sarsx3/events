@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:50 PM 01-01-2027",
+    "LastUpdate": "09:51 PM 01-01-2027",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -392,6 +392,13 @@
             "Referer": "http://www.fawanews.sc/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "label": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563801_gqzm.m3u8?auth_key=1798818796-0-0-3afbc6be2f622977d66fee4d3b8b8b24&token=14d0411150337729&device=4&platform=rrty",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
         }
       ],
       "Team1Name": "Southampton",
@@ -441,6 +448,13 @@
           "url": "http://193.47.62.59/hls/LVVVA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "label": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563798_gqzm.m3u8?auth_key=1798818795-0-0-1461a5bf10a846d1e7c2f629659d035a&token=7a832884974d413a&device=4&platform=rrty",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
           }
         }
