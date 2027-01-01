@@ -1,98 +1,34 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "02:04 PM 01-01-2027",
+    "LastUpdate": "02:05 PM 01-01-2027",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 8,
-    "UpcomingCount": 106
+    "LiveCount": 5,
+    "UpcomingCount": 105
   },
   "Matches": [
     {
-      "EntityId": 21393,
-      "VideoName": "Arambagh Krira Shangha vs PWD Sports Club",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 11",
-      "EventStartDate": "2027-01-01 14:30:00",
-      "Description": "Watch Arambagh Krira Shangha vs PWD Sports Club in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Arambagh Krira Shangha vs PWD Sports Club match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716512540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716512540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21392,
-      "VideoName": "Mohammedan SC Ltd vs Brothers Union Ltd",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 11",
-      "EventStartDate": "2027-01-01 14:30:00",
-      "Description": "Watch Mohammedan SC Ltd vs Brothers Union Ltd in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Mohammedan SC Ltd vs Brothers Union Ltd match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716452540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716452540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 21391,
-      "VideoName": "Bangladesh Police FC vs Bashundhara Kings",
-      "CategoryName": "Bangladesh Football League 2026/27",
-      "StageName": "Round 11",
-      "EventStartDate": "2027-01-01 14:30:00",
-      "Description": "Watch Bangladesh Police FC vs Bashundhara Kings in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Bangladesh Police FC vs Bashundhara Kings match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716387540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716387540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Live",
-      "CategoryId": 1105,
-      "UrlSlug": "bangladesh-football-league-2026",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
-        }
-      ]
-    },
-    {
-      "EntityId": 20834,
+      "EntityId": 4297,
       "VideoName": "Brisbane Heat vs Hobart Hurricanes",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
+      "CategoryName": "Big Bash League",
+      "StageName": "Live",
       "EventStartDate": "2027-01-01 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs HH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 20th T20 is scheduled to be played on 01-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798443473540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798443473540x302.jpg",
+      "Description": "Watch Brisbane Heat vs Hobart Hurricanes — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
+      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187736/image",
+      "ThumbnailTV": "",
       "IsFreeToWatch": false,
       "Status": "Live",
-      "CategoryId": 1421,
-      "UrlSlug": "brh-vs-hh-20th-t20-live",
-      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "sources": [
-        {
-          "label": "Tapmad",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
+      "CategoryId": 9036,
+      "UrlSlug": "big-bash-league",
+      "stream_url": "",
+      "sources": [],
+      "Team1Name": "Brisbane Heat",
+      "Team2Name": "Hobart Hurricanes",
+      "Team1Logo": "https://img.sofascore.com/api/v1/team/187736/image",
+      "Team2Logo": "https://img.sofascore.com/api/v1/team/187759/image"
     },
     {
       "EntityId": 1,
@@ -809,38 +745,6 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/2793/image"
     },
     {
-      "EntityId": 20707,
-      "VideoName": "South Africa vs England",
-      "CategoryName": "England Tour of South Africa 2026/27",
-      "StageName": "3rd Test",
-      "EventStartDate": "2027-01-03 14:30:00",
-      "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd Test is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798455203540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798455203540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1403,
-      "UrlSlug": "sa-vs-eng-3rd-test-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21366,
-      "VideoName": "India vs Zimbabwe",
-      "CategoryName": "Zimbabwe Tour of India 2027",
-      "StageName": "1st ODI",
-      "EventStartDate": "2027-01-03 14:30:00",
-      "Description": "Watch Zimbabwe Tour of India 2027 live on tapmad. The IND vs ZIM brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 03-Jan-2027 at 01:30 PM . Fans can watch Zimbabwe Tour of India 2027live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798628340540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798628340540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1533,
-      "UrlSlug": "ind-vs-zim-1st-odi-live",
-      "stream_url": "",
-      "sources": []
-    },
-    {
       "EntityId": 4360,
       "VideoName": "South Africa vs England",
       "CategoryName": "ICC Test Championship",
@@ -879,22 +783,6 @@
       "Team2Name": "Zimbabwe",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/187745/image"
-    },
-    {
-      "EntityId": 20836,
-      "VideoName": "Sydney Sixers vs Adelaide Strikers",
-      "CategoryName": "Big Bash League 2026/27",
-      "StageName": "Group Stage",
-      "EventStartDate": "2027-01-03 14:15:00",
-      "Description": "Watch Big Bash League 2026/27 live on tapmad. The SYS vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 22nd T20 is scheduled to be played on 03-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798525249540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798525249540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1421,
-      "UrlSlug": "sys-vs-ads-22nd-t20-live",
-      "stream_url": "",
-      "sources": []
     },
     {
       "EntityId": 4359,
@@ -965,38 +853,6 @@
       "Status": "Upcoming",
       "CategoryId": 1115,
       "UrlSlug": "toulouse-vs-angers-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21273,
-      "VideoName": "Lorient vs Auxerre",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 02:00:00",
-      "Description": "Watch Lorient vs Auxerre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs Auxerre match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528734540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "lorient-vs-auxerre-ligue-one-live-match",
-      "stream_url": "",
-      "sources": []
-    },
-    {
-      "EntityId": 21272,
-      "VideoName": "Troyes vs Rennes",
-      "CategoryName": "French Ligue 1 2026/27",
-      "StageName": "MATCHDAY 15",
-      "EventStartDate": "2027-01-03 02:00:00",
-      "Description": "Watch Troyes vs Rennes live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Troyes vs Rennes match will take place on 03-Jan, Sunday, at 01:00 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528446540x302.jpg",
-      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528446540x302.jpg",
-      "IsFreeToWatch": false,
-      "Status": "Upcoming",
-      "CategoryId": 1115,
-      "UrlSlug": "troyes-vs-rennes-ligue-one-live-match",
       "stream_url": "",
       "sources": []
     },
@@ -2349,24 +2205,84 @@
       "Team2Logo": "https://img.sofascore.com/api/v1/team/3/image"
     },
     {
-      "EntityId": 4297,
-      "VideoName": "Brisbane Heat vs Hobart Hurricanes",
-      "CategoryName": "Big Bash League",
-      "StageName": "Upcoming",
-      "EventStartDate": "2027-01-01 14:15:00",
-      "Description": "Watch Brisbane Heat vs Hobart Hurricanes — Big Bash League. Live streaming from Cricket event. Stream via app, web, or smart TV.",
-      "ThumbnailStandard": "https://img.sofascore.com/api/v1/team/187736/image",
-      "ThumbnailTV": "",
+      "EntityId": 21393,
+      "VideoName": "Arambagh Krira Shangha vs PWD Sports Club",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 11",
+      "EventStartDate": "2027-01-01 14:30:00",
+      "Description": "Watch Arambagh Krira Shangha vs PWD Sports Club in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Arambagh Krira Shangha vs PWD Sports Club match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716512540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716512540x302.jpg",
       "IsFreeToWatch": false,
       "Status": "Upcoming",
-      "CategoryId": 9036,
-      "UrlSlug": "big-bash-league",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
       "stream_url": "",
-      "sources": [],
-      "Team1Name": "Brisbane Heat",
-      "Team2Name": "Hobart Hurricanes",
-      "Team1Logo": "https://img.sofascore.com/api/v1/team/187736/image",
-      "Team2Logo": "https://img.sofascore.com/api/v1/team/187759/image"
+      "sources": []
+    },
+    {
+      "EntityId": 21392,
+      "VideoName": "Mohammedan SC Ltd vs Brothers Union Ltd",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 11",
+      "EventStartDate": "2027-01-01 14:30:00",
+      "Description": "Watch Mohammedan SC Ltd vs Brothers Union Ltd in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Mohammedan SC Ltd vs Brothers Union Ltd match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716452540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716452540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21391,
+      "VideoName": "Bangladesh Police FC vs Bashundhara Kings",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 11",
+      "EventStartDate": "2027-01-01 14:30:00",
+      "Description": "Watch Bangladesh Police FC vs Bashundhara Kings in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Bangladesh Police FC vs Bashundhara Kings match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716387540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716387540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 21390,
+      "VideoName": "Fakirerpool Young Mens Club vs Chattogram City FC",
+      "CategoryName": "Bangladesh Football League 2026/27",
+      "StageName": "Round 11",
+      "EventStartDate": "2027-01-01 14:30:00",
+      "Description": "Watch Fakirerpool Young Mens Club vs Chattogram City FC in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Fakirerpool Young Mens Club vs Chattogram City FC match will take place on 01-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716319540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716319540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1105,
+      "UrlSlug": "bangladesh-football-league-2026",
+      "stream_url": "",
+      "sources": []
+    },
+    {
+      "EntityId": 20834,
+      "VideoName": "Brisbane Heat vs Hobart Hurricanes",
+      "CategoryName": "Big Bash League 2026/27",
+      "StageName": "Group Stage",
+      "EventStartDate": "2027-01-01 14:15:00",
+      "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs HH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 20th T20 is scheduled to be played on 01-Jan-2027 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798443473540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798443473540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Upcoming",
+      "CategoryId": 1421,
+      "UrlSlug": "brh-vs-hh-20th-t20-live",
+      "stream_url": "",
+      "sources": []
     }
   ]
 }
