@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "11:04 PM 01-01-2027",
+    "LastUpdate": "11:05 PM 01-01-2027",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
   "Stats": {
-    "LiveCount": 22,
+    "LiveCount": 23,
     "UpcomingCount": 82
   },
   "Matches": [
@@ -1217,6 +1217,31 @@
       "Team2Name": "Peterborough",
       "Team1Logo": "https://img.sofascore.com/api/v1/team/71/image",
       "Team2Logo": "https://img.sofascore.com/api/v1/team/54/image"
+    },
+    {
+      "EntityId": 21307,
+      "VideoName": "NEOM vs Al Ahli",
+      "CategoryName": "Saudi Pro League 2026/27",
+      "StageName": "MATCHDAY 17",
+      "EventStartDate": "2027-01-01 20:00:00",
+      "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch NEOM vs Al Ahli live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+      "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798708224540x302.jpg",
+      "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798708224540x302.jpg",
+      "IsFreeToWatch": false,
+      "Status": "Live",
+      "CategoryId": 799,
+      "UrlSlug": "saudi-pro-league--neom-vs-al-ahli-live",
+      "stream_url": "https://t-prod-bd.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "sources": [
+        {
+          "label": "Tapmad 1",
+          "url": "https://t-prod-bd.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+          "label": "Tapmad 2",
+          "url": "https://t-prod-bd.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ]
     },
     {
       "EntityId": 50,
