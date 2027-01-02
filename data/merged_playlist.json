@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Tapmad Matches Metadata",
-    "LastUpdate": "09:59 AM 02-01-2027",
+    "LastUpdate": "10:00 AM 02-01-2027",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Albatr0sss"
   },
@@ -23,11 +23,11 @@
       "Status": "Live",
       "CategoryId": 9368,
       "UrlSlug": "tennis-live",
-      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798901581~acl=/*~id=31088389888990590807921390657125~hmac=6bf54243b88e0cd876de6abb20f1c77b72eb67e8dd49123365eef869d6fe775f",
+      "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798905215~acl=/*~id=23249218914111936486435998002805~hmac=e6bb23df948cde8d35b6af72fd7bbe7801d2802fd31e01c335213cc60e4b54d3",
       "sources": [
         {
           "label": "English",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798901581~acl=/*~id=31088389888990590807921390657125~hmac=6bf54243b88e0cd876de6abb20f1c77b72eb67e8dd49123365eef869d6fe775f"
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798905215~acl=/*~id=23249218914111936486435998002805~hmac=e6bb23df948cde8d35b6af72fd7bbe7801d2802fd31e01c335213cc60e4b54d3"
         }
       ],
       "Provider": "SonyLiv",
